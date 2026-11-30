@@ -1,0 +1,1121 @@
+{
+  "id": "the-handover-of-nagasaki",
+  "title": "The handover of Nagasaki",
+  "learnerQuestion": "When Nagasaki was a ten-year-old port in 1580, why did its lord give it to the Jesuits, what did the handover make of it, and who gained from the silk ship that called there?",
+  "sensitiveContentNotice": "One part of this Story, \"A domain converted by order\", tells of a lord ordering his people to change their religion, and of temples and shrines being burned.",
+  "sensitive": true,
+  "header": {
+    "whenLine": "1580 view · Events c. 1567–1633 · approximate",
+    "whereLine": "Nagasaki, Kyushu",
+    "whereLineClaimIds": [
+      "NG-C21"
+    ]
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "paragraphs": [
+        [
+          {
+            "text": "This view is of Nagasaki in 1580. Kyushu is an island of Japan, and Hizen is a region of it. The lands of a lord named Omura Sumitada lay in Hizen, and Nagasaki was in them. Its harbour had opened to Portuguese ships in 1570 or 1571.",
+            "claimIds": [
+              "NG-C01",
+              "NG-C02",
+              "NG-C10",
+              "NG-C21",
+              "NG-C40"
+            ]
+          },
+          {
+            "text": "On 9 June 1580 Omura and his son signed a deed. It gave Nagasaki, and a place nearby called Mogi, to the Society of Jesus 'for always'. The Jesuits, as its members are called, were Catholic missionary priests.",
+            "claimIds": [
+              "NG-C03",
+              "NG-C29"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The historian Jurgis Elisonas writes that the Jesuits were to have the ships' anchorage fees, the money a ship paid for the time it lay in the harbour. Omura kept the dues. In the deed's words these are 'the dues of the ship and of all the other ships'; Elisonas calls them the tariff duties on the goods that passed through the harbour.",
+            "claimIds": [
+              "NG-C03"
+            ]
+          },
+          {
+            "text": "No copy of the deed in Japanese survives. We have a summary in Spanish, sent to Rome by the Jesuit Alessandro Valignano, who accepted the handover for the Jesuits. An article by the Jesuit historian Diego Pacheco prints it in English.",
+            "claimIds": [
+              "NG-C03",
+              "NG-C04"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Ten years earlier, Pacheco writes, the site was a promontory covered with scrub. By 1580 a town of 400 houses stood on it.",
+            "claimIds": [
+              "NG-C14"
+            ]
+          },
+          {
+            "text": "Every account we have of Omura's reasons for the handover comes from a Jesuit's letter.",
+            "claimIds": [
+              "NG-C17"
+            ]
+          },
+          {
+            "text": "Why a lord gave his harbour to the Jesuits, what the handover made of Nagasaki, and what came after, is the Story.",
+            "claimIds": []
+          }
+        ]
+      ]
+    },
+    {
+      "id": "orient",
+      "paragraphs": [
+        [
+          {
+            "text": "From 1565 the Portuguese ships used Fukuda, a bay in the lands of Omura Sumitada. In 1567 the ship went instead to Kuchinotsu, in the lands of the Arima. Pacheco calls that 'a hard economic blow for Sumitada'.",
+            "claimIds": [
+              "NG-C38"
+            ]
+          },
+          {
+            "text": "Elisonas writes that by 1570 Fukuda was found not ideal as an anchorage. From 1571 the traders moved to Nagasaki, across the Inasa Hills to the east, where the Jesuits had been at work since 1568.",
+            "claimIds": [
+              "NG-C01"
+            ]
+          },
+          {
+            "text": "The Jesuit chronicler Luís Fróis wrote that the ship at Fukuda was exposed to dangers. The priest in charge wanted a safe port, so that the ship would keep coming to Omura's lands and the Christians there would be helped.",
+            "claimIds": [
+              "NG-C12"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Elisonas describes what Nagasaki was: a few small, desolate hamlets round the unprepossessing fort of Nagasaki Jinzaemon Sumikage, one of Omura's vassals (a man who served him), on a magnificent natural harbour.",
+            "claimIds": [
+              "NG-C02"
+            ]
+          },
+          {
+            "text": "Valignano, writing in 1598, called the place 'completely unknown and unpopulated', a promontory covered with wild thickets and brambles. A Jesuit letter of 1568 names 'a village where a few Christians lived' called Nagasaki. They may be two places. We do not settle it.",
+            "claimIds": [
+              "NG-C02"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Within a few years, Elisonas writes, Christians expelled from such places as Hirado and Yamaguchi settled there, and by 1573 it had rudimentary defences.",
+            "claimIds": [
+              "NG-C02"
+            ]
+          },
+          {
+            "text": "Fróis wrote that most of the first settlers were Christians exiled from various regions, some expelled by their lords, others driven out by the wars. He names Shimabara, Shiki, Gotō, Hirado, Yamaguchi and Hakata among their homes.",
+            "claimIds": [
+              "NG-C12"
+            ]
+          },
+          {
+            "text": "A Japanese historian, Mihoko Oka, writes that from 1570 merchants from all over Japan began to gather at Nagasaki, and that many local names come from Hakata.",
+            "claimIds": [
+              "NG-C13"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Pacheco dates the founding of the port in two steps. The bay was sounded between August and November 1570, and the town was planned in the spring of 1571.",
+            "claimIds": [
+              "NG-C10"
+            ]
+          },
+          {
+            "text": "Three tellings say who asked for the port.",
+            "claimIds": [
+              "NG-C11"
+            ]
+          }
+        ]
+      ],
+      "accounts": {
+        "voices": [
+          {
+            "id": "chronicle",
+            "label": "The Omura chronicle",
+            "note": [
+              {
+                "text": "Pacheco says it was copied in the closed-country years (Elisonas dates them 1639 to 1854), 'when it was more discreet to omit all reference to Christianity', and that it plays down Omura's part.",
+                "claimIds": [
+                  "NG-C11"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "frois",
+            "label": "Fróis",
+            "note": [
+              {
+                "text": "Pacheco notes that Fróis was in Kyoto at the time, and that he 'tends to simplify and abridge' events he did not see.",
+                "claimIds": [
+                  "NG-C11"
+                ]
+              }
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "id": "asked",
+            "label": "Who asked for the port",
+            "classBadgeClaimId": "NG-C11",
+            "cells": [
+              [
+                {
+                  "text": "A late chronicle of the house of Omura says the Portuguese asked, Omura refused 'for good reasons', his elder brother Arima Yoshisada asked for them, and Omura gave way.",
+                  "claimIds": [
+                    "NG-C11"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "Fróis wrote that Father Figueiredo explored the coast and made the agreements with Omura.",
+                  "claimIds": [
+                    "NG-C11"
+                  ]
+                }
+              ]
+            ],
+            "thirdVoice": {
+              "label": "Pacheco's reading",
+              "segments": [
+                {
+                  "text": "Pacheco's own reading is that Figueiredo was away from Omura's lands from 1565 to 1570, but for a fortnight, and so could not have made the agreements. He gives the idea to Father Cosme de Torres and says Omura carried it out. He calls the part given to Arima 'a defensive recourse on the part of the prudent chroniclers'.",
+                  "claimIds": [
+                    "NG-C11"
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "people",
+      "paragraphs": [
+        [
+          {
+            "text": "Elisonas writes that between 1572 and 1574 Omura was nearly destroyed by a league of enemies led by his brother-in-law. The Portuguese Great Ship of 1573, he writes, was lost at sea, and in 1574 four Portuguese ships came to Omura's help.",
+            "claimIds": [
+              "NG-C39"
+            ]
+          },
+          {
+            "text": "Elisonas writes that after this Omura 'decided to stake all on the Portuguese card'.",
+            "claimIds": [
+              "NG-C39"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Fróis wrote that Omura saw that only the Christians, though few, had stayed loyal to him in his time of greatest need. The Jesuit superior, Gaspar Coelho, urged him to repay his debt to God by ending 'the worship and veneration of the idols' in his lands and making all his vassals Christian.",
+            "claimIds": [
+              "NG-C15"
+            ]
+          },
+          {
+            "text": "Another Jesuit, Afonso de Lucena, wrote that Omura 'ordered and required all to become Christian, and those who did not want to do so should leave the land'.",
+            "claimIds": [
+              "NG-C15"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Elisonas writes that from November 1574 Buddhist temples and Shinto shrines were burned or demolished throughout the domain, and that in this way some sixty thousand of Omura's subjects 'were indeed made Christian'.",
+            "claimIds": [
+              "NG-C15"
+            ]
+          },
+          {
+            "text": "According to the Jesuit missionaries themselves, he writes, it took years before this mass of converts, 'who had been forcibly brought to baptism', could be made fit to receive the other sacraments.",
+            "claimIds": [
+              "NG-C15"
+            ]
+          },
+          {
+            "text": "The notes on that page of Elisonas name Fróis and Lucena for the plan and the order. They name no source for the burning or the figure.",
+            "claimIds": [
+              "NG-C15"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "No account from the people who were made to convert or to leave, or from the Buddhist and Shinto clergy, is given on these pages.",
+            "claimIds": [
+              "NG-C15"
+            ]
+          }
+        ]
+      ],
+      "sensitiveNotice": "This part describes a lord ordering his people to change their religion, and temples and shrines being burned. It gives one historian's figure for how many people were made Christian."
+    },
+    {
+      "id": "complicate",
+      "paragraphs": [
+        [
+          {
+            "text": "Ryūzōji Takanobu, the lord of Hizen, kept up the pressure. Elisonas writes that he invaded Omura's land in 1577 and 1578, and that by 1580 Omura could not hold out against him.",
+            "claimIds": [
+              "NG-C16"
+            ]
+          },
+          {
+            "text": "That year, on a date Elisonas does not give, Omura and his men went to Saga, Ryūzōji's fortress, and bound themselves to Ryūzōji as vassals. Pacheco adds that Omura had been made to hand over a son as hostage.",
+            "claimIds": [
+              "NG-C16"
+            ]
+          },
+          {
+            "text": "Neither Omura nor the Jesuits, Elisonas writes, could accept Ryūzōji, a 'pagan', taking Nagasaki. It was the base of the trade that sustained them both.",
+            "claimIds": [
+              "NG-C16"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Elisonas writes that Omura and Valignano worked out the answer together: the handover. Who thought of it is in dispute. The part \"What the handover made of Nagasaki\" sets the pages side by side.",
+            "claimIds": [
+              "NG-C37"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Valignano, who received the port for the Jesuits, wrote to the General of the Jesuits, the head of the order, that Omura 'asked me with much insistence to take this port for the Church', for three reasons.",
+            "claimIds": [
+              "NG-C17",
+              "NG-C37"
+            ]
+          },
+          {
+            "text": "First, Omura feared that Ryūzōji would ask him for the port. If he gave it he would lose the ships' dues, and if he refused he would have a war. Giving it to the Church would leave him the fees, and Ryūzōji would not ask.",
+            "claimIds": [
+              "NG-C17"
+            ]
+          },
+          {
+            "text": "Second, the profits of the ships would be safe for ever, because the Portuguese would never stop coming to a port that belonged to the Fathers. Third, the port would always be a refuge to which he could flee in any emergency.",
+            "claimIds": [
+              "NG-C17"
+            ]
+          },
+          {
+            "text": "Lorenzo Mexia, Valignano's secretary, wrote on 20 October 1580 that Omura also wished to thank the Fathers for 'the large quantity of gold and the services' they had given him.",
+            "claimIds": [
+              "NG-C17"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Valignano wrote that the Jesuits he consulted in western Kyushu, in Kyoto and in Bungo thought taking the port a good thing, and a necessary one. One or two held back.",
+            "claimIds": [
+              "NG-C18"
+            ]
+          },
+          {
+            "text": "Among the reasons he gave: the Christians would have 'a great sanctuary' when pagan lords wanted to make them give up the Faith. As many had done before, they could leave their homes and live there.",
+            "claimIds": [
+              "NG-C18"
+            ]
+          },
+          {
+            "text": "Another: a safe place for the money the Jesuits lived on, and for their own safety. Two years before they had lost more than 5,000 ducats in the silk the Portuguese ship carried for them.",
+            "claimIds": [
+              "NG-C18"
+            ]
+          },
+          {
+            "text": "Another: about a thousand ducats a year from the fees the Portuguese paid. One part was for the port's walls and repairs. One was to go to Christian and pagan lords 'so that they may favor and not impede the work of conversion'. One was for the upkeep of the Jesuit houses.",
+            "claimIds": [
+              "NG-C18"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Valignano accepted on one condition: that the Jesuits could leave whenever they wished. Japanese gifts, he wrote, are not like European ones, because the giver or his sons can take them back.",
+            "claimIds": [
+              "NG-C20"
+            ]
+          },
+          {
+            "text": "Elisonas writes that on 24 June 1580 Valignano ordered Nagasaki to be fortified, and that a solid wall and bulwarks stood there by 1581.",
+            "claimIds": [
+              "NG-C21"
+            ]
+          },
+          {
+            "text": "Elisonas writes that the Jesuits behaved 'de facto' as a small sovereign power on Kyushu soil, and calls that 'the seedbed of their subsequent difficulties'.",
+            "claimIds": [
+              "NG-C21"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "id": "connect",
+      "paragraphs": [
+        [
+          {
+            "text": "Michael Cooper, a historian, writes that Nagasaki 'was established in Japan primarily to serve the great carracks laded with silk', that is, big ships loaded with silk. He gives no source or date for it.",
+            "claimIds": [
+              "NG-C07"
+            ]
+          },
+          {
+            "text": "Pacheco reads it otherwise. The documents, he writes, state a double purpose: 'to provide a haven for the displaced Christians and a safe port for the Macao ship'. Nagasaki 'began as a sanctuary and as a free city open to all'.",
+            "claimIds": [
+              "NG-C07"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "By 1580 the ship mattered to everyone in the harbour. Valignano wrote that the town, 'and the revenue which it provides us, all depend on the Portuguese ships coming here'. If the ships failed to come for two or three years, he wrote, the people would have to leave.",
+            "claimIds": [
+              "NG-C20"
+            ]
+          },
+          {
+            "text": "The Jesuits sent silk on the ship. The Jesuit Manoel Dias wrote at Macao in 1610 that, after Macao's agreement, they sent 50 piculs, not the 90 their permission allowed. A picul is a weight, about 133 pounds. Cooper dates that agreement to 1578. Oka dates a contract for fifty picos, her word for the same unit, to 1559. They may be two contracts.",
+            "claimIds": [
+              "NG-C22"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "On the China side of the trade, the historian Ronald Toby writes that Japan's trading rights in China lapsed in 1547 and that Chinese law forbade Chinese to go to Japan. The trade, he writes, 'had been taken over by Europeans and Ryukyuans, and by Chinese and Japanese who met in non-Chinese ports'.",
+            "claimIds": [
+              "NG-C32"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The route of the ship, from Macao to Nagasaki and back, is told in the Story \"The ship from Macao\". That Story's map draws it, for about 1570 to 1590. This Story draws no second line.",
+            "claimIds": []
+          },
+          {
+            "text": "No Source we have read gives a figure for what the ship carried in 1580.",
+            "claimIds": []
+          }
+        ]
+      ],
+      "connectionId": "cn-the-macao-ship-and-the-port-of-nagasaki"
+    },
+    {
+      "id": "accounts",
+      "paragraphs": [
+        [
+          {
+            "text": "Two historians we have read, Jurgis Elisonas and Diego Pacheco, tell the handover of 1580 in different ways. Pacheco's article is of 1970 and Elisonas's chapter of 1991.",
+            "claimIds": [
+              "NG-C04"
+            ]
+          },
+          {
+            "text": "Both lean on Jesuit letters, above all Valignano's. Elisonas's notes, in the chapter we hold, do not name Pacheco.",
+            "claimIds": []
+          },
+          {
+            "text": "The deed, and Valignano's own words, are set beside them.",
+            "claimIds": [
+              "NG-C03",
+              "NG-C36"
+            ]
+          }
+        ]
+      ],
+      "accounts": {
+        "voices": [
+          {
+            "id": "elisonas",
+            "label": "Elisonas, 1991",
+            "note": [
+              {
+                "text": "A modern historian of Japan, writing a chapter of a many-author history from Jesuit letters and chronicles: Fróis, Lucena and Valignano. His chapter's own heading for this part is 'The Jesuit Colony of Nagasaki'. He writes that the Jesuits behaved 'de facto' as a small sovereign power. No page we hold gives him a stake in the question.",
+                "claimIds": [
+                  "NG-C04",
+                  "NG-C21"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "pacheco",
+            "label": "Pacheco, 1970",
+            "note": [
+              {
+                "text": "Diego Pacheco, a Jesuit (his earlier work is cited on the page as by 'Diego Pacheco, S.J.') and Director of the Museum of the Twenty-six Martyrs of Japan at Nagasaki. He works from Jesuit letters, and writes that the Japanese sources are late and of doubtful value because of the Tokugawa regime's anti-Christian policy. He argues against writers who make Valignano the one who imposed the handover, and calls Omura 'a loyal friend of the Jesuit missionaries'.",
+                "claimIds": [
+                  "NG-C04",
+                  "NG-C36"
+                ]
+              }
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "id": "what",
+            "label": "What was given",
+            "classBadgeClaimId": "NG-C04",
+            "cells": [
+              [
+                {
+                  "text": "The historian Jurgis Elisonas writes that Omura 'surrendered territorial sovereignty over the invaluable harbor'. The Jesuits were 'left with full administrative and judicial sovereignty'. Nagasaki 'never became a Portuguese colony. Instead, it was for a few years a Jesuit colony.'",
+                  "claimIds": [
+                    "NG-C04"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "The Jesuit historian Diego Pacheco writes that Nagasaki 'was given and was received, not as a concession of Japanese soil to foreigners nor as a colony, but as a revenue' by which Omura supported the missionaries. 'Nagasaki was not a colony. It was an open city, a sanctuary.'",
+                  "claimIds": [
+                    "NG-C04"
+                  ]
+                }
+              ]
+            ],
+            "thirdVoice": {
+              "label": "The deed, and Valignano",
+              "segments": [
+                {
+                  "text": "The deed, in Valignano's Spanish summary, lets the Fathers name whom they wish as captain of the place and remove him, and gives the man they choose authority 'to condemn to death'. It reserves to Omura 'the dues of the ship and of all the other ships'. Valignano wrote that the lord of the land, not the Jesuits, grants the nominated governor, a yakunin, the power of death. In his Apologia, his defence of the Jesuits written in 1598, he wrote that Omura kept 'the dominion and the trading dues'.",
+                  "claimIds": [
+                    "NG-C03",
+                    "NG-C36"
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "began",
+            "label": "Who began it",
+            "classBadgeClaimId": "NG-C37",
+            "cells": [
+              [
+                {
+                  "text": "The historian Jurgis Elisonas: 'It is difficult to say who took the initiative.'",
+                  "claimIds": [
+                    "NG-C37"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "The Jesuit historian Diego Pacheco, working from Valignano's letters and later writings, writes: 'The idea of the donation in 1580 came from the daimyo of Oomura.' Not once, he writes, did Valignano claim that the idea came from him.",
+                  "claimIds": [
+                    "NG-C37"
+                  ]
+                }
+              ]
+            ],
+            "thirdVoice": {
+              "label": "Valignano, who received the port",
+              "segments": [
+                {
+                  "text": "Valignano wrote that Omura 'asked me with much insistence to take this port for the Church; he gave it and wanted us to receive it'.",
+                  "claimIds": [
+                    "NG-C37",
+                    "NG-C17"
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "money",
+            "label": "The money",
+            "classBadgeClaimId": "NG-C19",
+            "figures": {
+              "columns": [
+                "To the Jesuits: anchorage fees",
+                "To Omura: dues on the goods"
+              ],
+              "rows": [
+                {
+                  "label": "Elisonas, 1991",
+                  "cells": [
+                    "'seven hundred to two thousand cruzados annually'",
+                    "'several thousand cruzados each year'"
+                  ]
+                },
+                {
+                  "label": "Valignano, in Pacheco, 1970",
+                  "cells": [
+                    "about a thousand ducats a year, from the Portuguese who stayed six months in the port",
+                    "'more than 3,000 ducats' a year"
+                  ]
+                },
+                {
+                  "label": "Oka, 2021",
+                  "cells": [
+                    "1,000 ducats per ship",
+                    null
+                  ]
+                }
+              ],
+              "emptyCellText": "No figure in this Claim.",
+              "claimIds": [
+                "NG-C19"
+              ]
+            }
+          }
+        ]
+      },
+      "provenanceLine": [
+        {
+          "text": "Every voice here but the historians' is a Jesuit's, or the deed as a Jesuit summed it. No Japanese chronicler's account of the handover itself is among the Sources we have read.",
+          "claimIds": []
+        }
+      ],
+      "closingParagraphs": [
+        [
+          {
+            "text": "The coins differ, cruzados and ducats, and the sums are of different kinds: so much a year to the Jesuits, so much a year to Omura, so much a ship. The Story does not convert them.",
+            "claimIds": [
+              "NG-C19"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Both historians give the date and the fact of the handover, and both give the deed's clause that lets the Jesuits name the captain. They differ on what the handover made of the place.",
+            "claimIds": [
+              "NG-C03",
+              "NG-C04"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "id": "resolve",
+      "paragraphs": [
+        [
+          {
+            "text": "This part goes beyond 1580. Each line says its own date. The first is 1587, seven years after the handover.",
+            "claimIds": []
+          }
+        ],
+        [
+          {
+            "text": "On 24 July 1587 the national ruler Hideyoshi issued an edict. Elisonas writes that it begins 'Japan is the Land of the Gods', calls Christianity a 'pernicious doctrine', and gives the Jesuit missionaries twenty days to leave Japan.",
+            "claimIds": [
+              "NG-C30"
+            ]
+          },
+          {
+            "text": "The edict exempts the Portuguese merchants. Its words for their ships are 'the Black Ships': 'the purpose of the Black Ships is trade, and that is a different matter.'",
+            "claimIds": [
+              "NG-C30"
+            ]
+          },
+          {
+            "text": "Hideyoshi's reasons, as Elisonas gives them from the edict and a notice of the day before: the Christians had destroyed shrines, 'something unheard of in previous ages'; forcing peasants and retainers to join was 'outrageous'; and the 'Bateren' (Elisonas glosses the word as 'padres', priests) were 'even more given to conjurations' than the Honganji, a Buddhist sect, whose followers had fought his predecessor Oda Nobunaga for ten years.",
+            "claimIds": [
+              "NG-C31"
+            ]
+          },
+          {
+            "text": "The Jesuits, in the reports they sent to Europe, said the charges were 'nothing other than the unprovoked product of a tyrannical rage'.",
+            "claimIds": [
+              "NG-C31"
+            ]
+          },
+          {
+            "text": "One more charge in that notice, about the sale of Japanese people abroad, is told in the Story \"The ship from Macao\", in the part \"The people on the ship\". That part carries a content notice.",
+            "claimIds": []
+          }
+        ],
+        [
+          {
+            "text": "After the edict, Elisonas writes, Hideyoshi confiscated Nagasaki and appointed his own intendant, a daikan, to run it. The Jesuits' influence over its Catholics 'was not erased, but it ceased being their colony'.",
+            "claimIds": [
+              "NG-C05"
+            ]
+          },
+          {
+            "text": "No page we have read gives the date of the confiscation.",
+            "claimIds": []
+          }
+        ],
+        [
+          {
+            "text": "Elisonas writes that none of the missionaries had to leave Japan for good because of the edict, and that Hideyoshi did not repeal it. He let them be 'so long as they remained discreet', 'most likely because he continued to view the Catholic priests as valuable intermediaries' with the Portuguese traders.",
+            "claimIds": [
+              "NG-C29"
+            ]
+          },
+          {
+            "text": "Pacheco writes that for a long time the rulers 'allowed the presence of the missionaries for fear of losing Portuguese trade'.",
+            "claimIds": [
+              "NG-C29"
+            ]
+          },
+          {
+            "text": "Cooper says the same of Hideyoshi and Ieyasu. Both, he writes, saw missionary work as a possible threat to Japan's rule and their own new power, and both put up with it for the profits of silk. He adds that it might be hard to prove either was personally against the religion. His support is two Jesuit letters, of 1591 and 1607.",
+            "claimIds": [
+              "NG-C06"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Dias, writing at Macao in 1610, says it had been the custom 'for many years' to sell the silk at Nagasaki by pancada. He says it began because of 'some injustices committed by the Japanese' in buying silk. The factor, whom Macao's three elected officers, the procurators, chose to go to Japan and sell the silk, agreed one price a picul with all the Japanese buyers, or their leaders, and they divided the silk among themselves. Dias says that fixing the price in this general way is what is called the pancada. He writes that up to 1603 no factor sold silk outside it.",
+            "claimIds": [
+              "NG-C08",
+              "NG-C24"
+            ]
+          },
+          {
+            "text": "Two historians describe the itowappu, a guild of merchants set up to buy the silk. The historian George Bryan Souza writes that in 1604 the shogunate ordered a guild of chosen merchants of Sakai, Kyoto and Nagasaki to buy the Portuguese raw silk at a fixed rate, and that the Portuguese called it the pancada. Mihoko Oka writes 'pancada (itowappu)', and that in 1633 the export of raw silk outside it was strictly prohibited. These pages do not say how the one became the other.",
+            "claimIds": [
+              "NG-C24"
+            ]
+          },
+          {
+            "text": "Dias calls the pancada just 'in these parts'. He wrote to the Jesuit General. Cooper reports that Dias's contemporaries thought him strongly biased against the Japanese mission, and finds no sign of it in this report.",
+            "claimIds": [
+              "NG-C08"
+            ]
+          },
+          {
+            "text": "Dias wrote that Macao's procurators told the factor to use the Fathers in Japan in the talks for the sale of the silk. The Fathers, he wrote, prevented quarrels with the Japanese merchants over price and weight.",
+            "claimIds": [
+              "NG-C09"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 1610 Dias wrote that Macao's procurators forbade the entry of any silver belonging to Japanese, and asked the bishop each year to publish an excommunication, a ban from the Church, of anyone who brought it. If it was found, the city and the captain seized it. In 1605, he wrote, an Augustinian friar who administered the diocese seized 2,000 taels he knew were Japanese.",
+            "claimIds": [
+              "NG-C25"
+            ]
+          },
+          {
+            "text": "Cooper adds that this rule 'underlines the dilemma of the Jesuits, who were repeatedly importuned by influential Japanese nobles to invest their silver in Macao'. He names no source for that on the page. Oka writes that the Jesuits rendered a 'fund consignment service' connected with a lord in western Japan.",
+            "claimIds": [
+              "NG-C28"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Oka prints a claim against the city of Macao, made by a group of merchants at Nagasaki. It is dated 3 April 1624 on its face; her own text and note say 1626. Oka's summary is that payment was held up by Macao's ban on the respondência, a form of loan. The signers say they 'suffered great losses', and ask Macao to send the debtor to Japan to settle.",
+            "claimIds": [
+              "NG-C35"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 1632, Oka writes, Macao's city council, deep in debt, ordered the factor who sailed to Japan to borrow up to 50,000 taels from Japanese subjects. The factor, Lobo, raised 66,000 taels on loans in Japan, as the council recorded in April 1633.",
+            "claimIds": [
+              "NG-C27"
+            ]
+          },
+          {
+            "text": "Two Japanese merchants, Nakano Hikobee and Takagi Gorōemon, lent 3,000 taels of it. Suetsugu Heizō, a Nagasaki merchant and its governor, sent 10,000 taels to Macao through Lobo.",
+            "claimIds": [
+              "NG-C27"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "These are two different things in two different years: a ban on Japanese-owned silver coming in, on Dias's account of 1610, and a council borrowing from Japanese lenders in 1632. These pages do not say how the one led to the other.",
+            "claimIds": [
+              "NG-C25",
+              "NG-C27"
+            ]
+          }
+        ]
+      ],
+      "paragraphDates": [
+        null,
+        "23 and 24 July 1587 · exact",
+        "1587 or after · approximate",
+        "1587 to 1614 · approximate",
+        "1604 to 1610 · disputed",
+        "1605 to 1610 · approximate",
+        "1624 or 1626 · disputed",
+        "1632 to 1633 · approximate",
+        null
+      ]
+    },
+    {
+      "id": "next",
+      "paragraphs": [
+        [
+          {
+            "text": "**Not yet researched.** This Story stops in 1580 and looks ahead as far as 1633. What the Jesuits did at Nagasaki between 1580 and 1587, how Hideyoshi's intendant ran the port, and what became of the Christians of Nagasaki after 1587 have not been researched, so none is offered as a researched path. When a path is researched, it will appear here with its own Claims and Evidence.",
+            "claimIds": []
+          }
+        ]
+      ]
+    }
+  ],
+  "mainstreamAccountClaimId": "NG-C06",
+  "momentLinks": [
+    {
+      "momentId": "macao-1590",
+      "label": "Another moment: Macao, 1590",
+      "honestyLine": "The other end of the same ship's route, ten years later. This Story is the port that received the ship; that Story is the ship, and what Europe's reports said of it. Between the two, after the edict of 1587, Hideyoshi took this port from the Jesuits. They share two Sources, Cooper and Oka.",
+      "featured": true,
+      "researched": true,
+      "connectionId": "cn-macao-ship-trades-chinese-silk-for-japanese-silver"
+    },
+    {
+      "momentId": "ayutthaya-1617",
+      "label": "Another moment: Ayutthaya, 1617",
+      "honestyLine": "The same port, thirty-seven years on. In this Story the Jesuits hold Nagasaki and then Hideyoshi takes it; in that one a Siamese ship arrives there in 1612. No researched Connection joins the two Stories. In that one no Source we have read names the port for 1617.",
+      "researched": false
+    }
+  ],
+  "editorialState": "draft",
+  "profile": {
+    "rulesVersion": "0.1-draft",
+    "mode": "draft-preview",
+    "statusLine": "Draft · not yet editorially reviewed. The counts below come from our working records; no historian has checked them yet. Rules version 0.1, draft.",
+    "warnings": [],
+    "components": [
+      {
+        "id": "diversity",
+        "name": "Source diversity",
+        "asks": "Do the Sources come in different forms and languages, from different places, and from people in different positions?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "0 primary documents and 0 scholarly books, in 2 languages as recorded",
+        "valueText": "0 primary documents and 0 scholarly books, in 2 languages as recorded",
+        "stateText": "No number yet · 3 of 4 kinds of information recorded",
+        "origin": "computed",
+        "counted": "Kinds of document: Scholarship (book chapter) 5, Scholarship (journal article) 2, Primary report by a Jesuit, in an English translation 1. Languages, as recorded: English 7, English, translated from Portuguese 1. Where each author stood: later scholarship 7, church 1.",
+        "notCounted": "We have not yet recorded where each Source was written, so that is not counted. Where each author stood is described in words on the Source's own card.",
+        "inputsRecorded": [
+          3,
+          4
+        ],
+        "verified": [
+          0,
+          8
+        ],
+        "completeness": "3 of the 4 kinds of detail are recorded for every Source; an editor has checked 0 of 8 Sources. A number appears only once the Story has been editorially reviewed and three of the four kinds of detail are recorded for every Source."
+      },
+      {
+        "id": "independence",
+        "name": "Source independence",
+        "asks": "How many of the Sources actually stand on their own, rather than drawing on one another?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "8 supporting Sources, in 0 separate groups once you trace who drew on whom; 8 not yet traceable",
+        "valueText": "8 supporting Sources, in 0 separate groups once you trace who drew on whom; 8 not yet traceable",
+        "stateText": "No number yet · 0 of 8 Sources traced",
+        "origin": "computed",
+        "counted": "89 supporting citations across 36 Claims and the Connection, from 8 Sources. Who drew on whom is as our working records have it; no editor has checked it yet.",
+        "notCounted": "",
+        "inputsRecorded": [
+          0,
+          8
+        ],
+        "verified": [
+          0,
+          8
+        ],
+        "completeness": "We know what 0 of 8 Sources draw on; an editor has checked 0 of 8. A number appears only once the Story has been editorially reviewed and we know, and an editor has checked, what every supporting Source draws on.",
+        "independence": {
+          "groups": [],
+          "notPlaced": [
+            {
+              "sourceId": "NG-S01",
+              "text": "Not placed — 8 Sources. Diego Pacheco NG-S01: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "NG-S02",
+              "text": "Not placed — 8 Sources. Jurgis Elisonas NG-S02: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "NG-S03",
+              "text": "Not placed — 8 Sources. Michael Cooper NG-S03: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "NG-S04",
+              "text": "Not placed — 8 Sources. Manoel Dias NG-S04: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "NG-S05",
+              "text": "Not placed — 8 Sources. Mihoko Oka NG-S05: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "NG-S06",
+              "text": "Not placed — 8 Sources. Mihoko Oka NG-S06: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "NG-S07",
+              "text": "Not placed — 8 Sources. Ronald P. Toby NG-S07: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "NG-S08",
+              "text": "Not placed — 8 Sources. George Bryan Souza NG-S08: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            }
+          ],
+          "rows": [
+            {
+              "sourceId": "NG-S01",
+              "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+              "group": "not placed",
+              "claimCount": 19,
+              "onConnection": true,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "NG-S02",
+              "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+              "group": "not placed",
+              "claimCount": 16,
+              "onConnection": true,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "NG-S03",
+              "citation": "Michael Cooper, \"The Mechanics of the Macao-Nagasaki Silk Trade\", *Monumenta Nipponica* 27:4 (1972), 423-433 (read pp. 423, 424, 426, 428 and n. 14, 430-433 and nn. 19, 20, 22). It prints Manoel Dias's report to the Jesuit General, Macao, 18 April 1610, in Cooper's translation.",
+              "group": "not placed",
+              "claimCount": 5,
+              "onConnection": true,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "NG-S04",
+              "citation": "Manoel Dias, \"Report Concerning the Armação or Agreement by Which the Citizens of Macao Send their Silk to Japan\", to the Jesuit General Claudio Aquaviva, Macao, 18 April 1610, in Michael Cooper's English translation (NG-S03, pp. 427-433). The original is in the Jesuit archives in Rome, Jap-Sin 14.",
+              "group": "not placed",
+              "claimCount": 4,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "NG-S05",
+              "citation": "Mihoko Oka, \"The Structure and Content of Namban Trade\", in *The Namban Trade: Merchants and Missionaries in 16th and 17th Century Japan* (Leiden: Brill, 2021), pp. 50-85, DOI 10.1163/9789004463875_005, open access CC BY 4.0 (read pp. 50, 54, 67, 70, 73).",
+              "group": "not placed",
+              "claimCount": 3,
+              "onConnection": true,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "NG-S06",
+              "citation": "Mihoko Oka, \"The Namban Trade and Nagasaki Merchants: Structure of Investment and Capital Injection\", ch. 3 of *The Namban Trade: Merchants and Missionaries in 16th and 17th Century Japan* (Leiden: Brill, 2021), pp. 86-114 (read pp. 86, 106, 108-111).",
+              "group": "not placed",
+              "claimCount": 5,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "NG-S07",
+              "citation": "Ronald P. Toby, *State and Diplomacy in Early Modern Japan: Asia in the Development of the Tokugawa Bakufu* (Princeton: Princeton University Press, 1984; reprinted Stanford: Stanford University Press, 1991), ch. II, \"Post-Hideyoshi Normalization\", pp. 23-52 (read p. 24).",
+              "group": "not placed",
+              "claimCount": 1,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "NG-S08",
+              "citation": "George Bryan Souza, *The Survival of Empire: Portuguese Trade and Society in China and the South China Sea, 1630–1754* (Cambridge: Cambridge University Press, 1986), ch. 4, \"Country traders and Crown monopoly\", pp. 46–86 (read pp. 46–59, here p. 59; the rest searched). The chapter number is taken from its table numbering, 4.1 to 4.6; we do not hold the contents page.",
+              "group": "not placed",
+              "claimCount": 1,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            }
+          ],
+          "byClaimSentence": "0 of the 36 Claims rest on a single group; 0 on two; 0 on three; for 36 we cannot tell (NG-C01, NG-C02, NG-C03, NG-C04, NG-C05, NG-C06, NG-C07, NG-C08, NG-C09, NG-C10, NG-C11, NG-C12, NG-C13, NG-C14, NG-C15, NG-C16, NG-C17, NG-C18, NG-C19, NG-C20, NG-C21, NG-C22, NG-C24, NG-C25, NG-C27, NG-C28, NG-C29, NG-C30, NG-C31, NG-C32, NG-C35, NG-C36, NG-C37, NG-C38, NG-C39, NG-C40). Eighty-nine citations are not eighty-nine confirmations. And independent does not mean reliable: this check counts how many Sources stand on their own, not how good any one of them is."
+        }
+      },
+      {
+        "id": "coverage",
+        "name": "Perspective coverage",
+        "asks": "Of the viewpoints this Story needs, how many have evidence we can actually use?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "An editor has not yet listed which viewpoints this Story needs",
+        "valueText": "An editor has not yet listed which viewpoints this Story needs",
+        "stateText": "No number yet · 1 of 2 things in place",
+        "origin": "computed",
+        "counted": "Nothing yet. Until an editor lists the viewpoints this Story needs, there is nothing to measure against.",
+        "notCounted": "The standpoints we do have among the supporting Sources: church, later scholarship.",
+        "inputsRecorded": [
+          1,
+          2
+        ],
+        "verified": [
+          0,
+          8
+        ],
+        "completeness": "1 of the 2 things this check needs are in place; an editor has checked 0 of 8 Sources. A number appears only once the Story has been editorially reviewed and an editor has listed the viewpoints this Story needs and every supporting Source has a standpoint recorded."
+      },
+      {
+        "id": "agreement",
+        "name": "Scholarly agreement",
+        "asks": "Do the historians who have studied this agree with one another?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "Not assessed",
+        "valueText": "Not assessed",
+        "stateText": "0 of 2 recorded",
+        "origin": "computed",
+        "counted": "We have not yet recorded what different historians make of this Story. The one mainstream account (`NG-C06`) does not yet say which field it comes from or when it was made. Agreement among historians is not proof. It shows where the field stands today, and fields move.",
+        "notCounted": "We have not yet recorded which historians accept the mainstream account.",
+        "inputsRecorded": [
+          0,
+          2
+        ],
+        "completeness": "0 of 2 recorded."
+      },
+      {
+        "id": "uncertainty",
+        "name": "Historical uncertainty",
+        "asks": "How sure are we about the key dates and places, how things worked, and who was involved?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "High uncertainty about the dates and places only; nothing else graded yet",
+        "valueText": "High uncertainty about the dates and places only; nothing else graded yet",
+        "stateText": "1 of 3 recorded",
+        "origin": "computed",
+        "counted": "How precisely the 36 Claims this Story cites are dated: to the year: 7; roughly: 24; to the century: 0; not tied to a date: 0; disputed or unknown: 5. The Event itself is dated 9 June 1580 · exact.",
+        "notCounted": "Nobody has yet assessed how things worked or who was involved.",
+        "inputsRecorded": [
+          1,
+          3
+        ],
+        "completeness": "1 of 3 recorded."
+      },
+      {
+        "id": "controversy",
+        "name": "Controversy",
+        "asks": "Is this account still being argued over, and does the argument change anything?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "Not assessed",
+        "valueText": "Not assessed",
+        "stateText": "0 of 1 recorded",
+        "origin": "computed",
+        "counted": "Nobody has yet recorded whether this account is argued over. \"Not assessed\" does not mean \"low\".",
+        "notCounted": "No editor has yet assessed how actively it is disputed.",
+        "inputsRecorded": [
+          0,
+          1
+        ],
+        "completeness": "0 of 1 recorded."
+      },
+      {
+        "id": "missing",
+        "name": "Missing Voices",
+        "asks": "Who was involved or affected, but barely shows up in the evidence?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "6 voices listed · we are still looking",
+        "valueText": "6 voices listed · we are still looking",
+        "stateText": "editor's list",
+        "origin": "editorial",
+        "counted": "Each voice below says why it is missing and which Claims it bears on.",
+        "notCounted": "A voice is listed only once we can say why it is missing and which Claim it bears on. Names we have not verified stay with the editor.",
+        "inputsRecorded": [
+          6,
+          6
+        ],
+        "completeness": "6 of 6 recorded.",
+        "voices": [
+          {
+            "voice": "Omura Sumitada, in his own words",
+            "reason": "Search not yet complete",
+            "basisClaimIds": [
+              "NG-C17",
+              "NG-C03"
+            ]
+          },
+          {
+            "voice": "Buddhist and Shinto priests and villagers of Omura",
+            "reason": "Search not yet complete",
+            "basisClaimIds": [
+              "NG-C15"
+            ]
+          },
+          {
+            "voice": "The people made Christian in 1574, and the exiles who settled at Nagasaki",
+            "reason": "Search not yet complete",
+            "basisClaimIds": [
+              "NG-C15",
+              "NG-C12"
+            ]
+          },
+          {
+            "voice": "The townspeople and Japanese merchants of Nagasaki in 1580",
+            "reason": "Search not yet complete",
+            "basisClaimIds": [
+              "NG-C13",
+              "NG-C14"
+            ]
+          },
+          {
+            "voice": "The Portuguese merchants and crews of the ship",
+            "reason": "Search not yet complete",
+            "basisClaimIds": [
+              "NG-C07",
+              "NG-C22"
+            ]
+          },
+          {
+            "voice": "Hideyoshi's intendant and the port officials after 1587",
+            "reason": "Search not yet complete",
+            "basisClaimIds": [
+              "NG-C05"
+            ]
+          }
+        ],
+        "closing": "A voice listed here is missing from the records we have gathered. Absence from the record is not absence from history."
+      }
+    ],
+    "compactLine": [
+      {
+        "kind": "missing-voices",
+        "text": "Some voices missing",
+        "strong": true
+      },
+      {
+        "kind": "highly-uncertain",
+        "text": "Highly uncertain",
+        "strong": true
+      },
+      {
+        "kind": "not-scored",
+        "text": "No number yet",
+        "strong": false
+      }
+    ]
+  }
+}

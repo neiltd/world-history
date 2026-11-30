@@ -528,6 +528,13 @@
       "label": "Another moment: Haicheng, 1602",
       "honestyLine": "Two ways silver reached China, twelve years apart: here in a Portuguese ship from Japan, there in Chinese ships from Manila. No researched Connection joins the two Stories. They share a Source, von Glahn.",
       "researched": false
+    },
+    {
+      "momentId": "nagasaki-1580",
+      "label": "Another moment: Nagasaki, 1580",
+      "honestyLine": "The other end of the same ship's route, ten years earlier. This Story is the ship; that Story is the port that received it, and the lord who gave it to the Jesuits in 1580. They share two Sources, Cooper and Oka.",
+      "researched": true,
+      "connectionId": "cn-macao-ship-trades-chinese-silk-for-japanese-silver"
     }
   ],
   "editorialState": "draft",
@@ -558,7 +565,7 @@
         "valueText": "2 primary documents and 0 scholarly books, in 4 languages as recorded",
         "stateText": "No number yet · 3 of 4 kinds of information recorded",
         "origin": "computed",
-        "counted": "Kinds of document: Scholarship (book chapter) 4, Scholarship (journal article) 4, Primary document, letter 1, Primary document, record of a church council, in a later French translation 1, Primary narrative, in an early English translation 1, Primary narrative, in an early English translation, with a nineteenth-century editor's notes 1, Primary narrative, in the English of its first printing 1, Primary treatise, a dialogue, in the Latin of the first printing 1, Primary treatise, in an early English translation (1599 spelling) 1. Languages, as recorded: English 12, French 1, Latin 1, Portuguese 1. Where each author stood: later scholarship 8, church 4, colonial elite 3.",
+        "counted": "Kinds of document: Scholarship (book chapter) 5, Scholarship (journal article) 5, Primary document, letter 1, Primary document, record of a church council, in a later French translation 1, Primary narrative, in an early English translation 1, Primary narrative, in an early English translation, with a nineteenth-century editor's notes 1, Primary narrative, in the English of its first printing 1, Primary treatise, a dialogue, in the Latin of the first printing 1, Primary treatise, in an early English translation (1599 spelling) 1. Languages, as recorded: English 14, French 1, Latin 1, Portuguese 1. Where each author stood: later scholarship 10, church 4, colonial elite 3.",
         "notCounted": "We have not yet recorded where each Source was written, so that is not counted. Where each author stood is described in words on the Source's own card.",
         "inputsRecorded": [
           3,
@@ -566,30 +573,30 @@
         ],
         "verified": [
           0,
-          15
+          17
         ],
-        "completeness": "3 of the 4 kinds of detail are recorded for every Source; an editor has checked 0 of 15 Sources. A number appears only once the Story has been editorially reviewed and three of the four kinds of detail are recorded for every Source."
+        "completeness": "3 of the 4 kinds of detail are recorded for every Source; an editor has checked 0 of 17 Sources. A number appears only once the Story has been editorially reviewed and three of the four kinds of detail are recorded for every Source."
       },
       {
         "id": "independence",
         "name": "Source independence",
         "asks": "How many of the Sources actually stand on their own, rather than drawing on one another?",
         "lastReview": "Not yet editorially reviewed",
-        "reading": "15 supporting Sources, in 1 separate group once you trace who drew on whom; 12 not yet traceable",
-        "valueText": "15 supporting Sources, in 1 separate group once you trace who drew on whom; 12 not yet traceable",
-        "stateText": "No number yet · 3 of 15 Sources traced",
+        "reading": "17 supporting Sources, in 1 separate group once you trace who drew on whom; 14 not yet traceable",
+        "valueText": "17 supporting Sources, in 1 separate group once you trace who drew on whom; 14 not yet traceable",
+        "stateText": "No number yet · 3 of 17 Sources traced",
         "origin": "computed",
-        "counted": "109 supporting citations across 33 Claims and the Connection, from 15 Sources. Who drew on whom is as our working records have it; no editor has checked it yet.",
+        "counted": "111 supporting citations across 33 Claims and the Connection, from 17 Sources. Who drew on whom is as our working records have it; no editor has checked it yet.",
         "notCounted": "",
         "inputsRecorded": [
           3,
-          15
+          17
         ],
         "verified": [
           0,
-          15
+          17
         ],
-        "completeness": "We know what 3 of 15 Sources draw on; an editor has checked 0 of 15. A number appears only once the Story has been editorially reviewed and we know, and an editor has checked, what every supporting Source draws on.",
+        "completeness": "We know what 3 of 17 Sources draw on; an editor has checked 0 of 17. A number appears only once the Story has been editorially reviewed and we know, and an editor has checked, what every supporting Source draws on.",
         "independence": {
           "groups": [
             {
@@ -605,51 +612,59 @@
           "notPlaced": [
             {
               "sourceId": "MA-S01",
-              "text": "Not placed — 12 Sources. De missione legatorum Iaponensium ad Romanam curiam MA-S01: we do not yet know what it draws on. It joins no group and is not counted as independent."
+              "text": "Not placed — 14 Sources. De missione legatorum Iaponensium ad Romanam curiam MA-S01: we do not yet know what it draws on. It joins no group and is not counted as independent."
             },
             {
               "sourceId": "MA-S02",
-              "text": "Not placed — 12 Sources. \"An excellent treatise of the kingdome of China ... Printed in Latine at Macao ... An. Dom. 1590\" MA-S02: we do not yet know what it draws on. It joins no group and is not counted as independent."
+              "text": "Not placed — 14 Sources. \"An excellent treatise of the kingdome of China ... Printed in Latine at Macao ... An. Dom. 1590\" MA-S02: we do not yet know what it draws on. It joins no group and is not counted as independent."
             },
             {
               "sourceId": "MA-S03",
-              "text": "Not placed — 12 Sources. Ralph Fitch MA-S03: we do not yet know what it draws on. It joins no group and is not counted as independent."
+              "text": "Not placed — 14 Sources. Ralph Fitch MA-S03: we do not yet know what it draws on. It joins no group and is not counted as independent."
             },
             {
               "sourceId": "MA-S04",
-              "text": "Not placed — 12 Sources. Cesare Federici (Caesar Frederick) MA-S04: we do not yet know what it draws on. It joins no group and is not counted as independent."
+              "text": "Not placed — 14 Sources. Cesare Federici (Caesar Frederick) MA-S04: we do not yet know what it draws on. It joins no group and is not counted as independent."
             },
             {
               "sourceId": "MA-S05",
-              "text": "Not placed — 12 Sources. The Voyage of John Huyghen van Linschoten to the East Indies. From the Old English Translation of 1598 MA-S05: we do not yet know what it draws on. It joins no group and is not counted as independent."
+              "text": "Not placed — 14 Sources. The Voyage of John Huyghen van Linschoten to the East Indies. From the Old English Translation of 1598 MA-S05: we do not yet know what it draws on. It joins no group and is not counted as independent."
             },
             {
               "sourceId": "MA-S06",
-              "text": "Not placed — 12 Sources. A. Kobata MA-S06: we do not yet know what it draws on. It joins no group and is not counted as independent."
+              "text": "Not placed — 14 Sources. A. Kobata MA-S06: we do not yet know what it draws on. It joins no group and is not counted as independent."
             },
             {
               "sourceId": "MA-S07",
-              "text": "Not placed — 12 Sources. William S. Atwell MA-S07: we do not yet know what it draws on. It joins no group and is not counted as independent."
+              "text": "Not placed — 14 Sources. William S. Atwell MA-S07: we do not yet know what it draws on. It joins no group and is not counted as independent."
             },
             {
               "sourceId": "MA-S08",
-              "text": "Not placed — 12 Sources. Kent G. Deng MA-S08: we do not yet know what it draws on. It joins no group and is not counted as independent."
+              "text": "Not placed — 14 Sources. Kent G. Deng MA-S08: we do not yet know what it draws on. It joins no group and is not counted as independent."
             },
             {
               "sourceId": "MA-S09",
-              "text": "Not placed — 12 Sources. Dennis O. Flynn MA-S09: we do not yet know what it draws on. It joins no group and is not counted as independent."
+              "text": "Not placed — 14 Sources. Dennis O. Flynn MA-S09: we do not yet know what it draws on. It joins no group and is not counted as independent."
             },
             {
               "sourceId": "MA-S10",
-              "text": "Not placed — 12 Sources. Luís Fróis MA-S10: we do not yet know what it draws on. It joins no group and is not counted as independent."
+              "text": "Not placed — 14 Sources. Luís Fróis MA-S10: we do not yet know what it draws on. It joins no group and is not counted as independent."
             },
             {
               "sourceId": "MA-S11",
-              "text": "Not placed — 12 Sources. Record of the consultation held by Bishop Luís Cerqueira with the Jesuit superiors MA-S11: we do not yet know what it draws on. It joins no group and is not counted as independent."
+              "text": "Not placed — 14 Sources. Record of the consultation held by Bishop Luís Cerqueira with the Jesuit superiors MA-S11: we do not yet know what it draws on. It joins no group and is not counted as independent."
             },
             {
               "sourceId": "MA-S14",
-              "text": "Not placed — 12 Sources. George Bryan Souza MA-S14: we do not yet know what it draws on. It joins no group and is not counted as independent."
+              "text": "Not placed — 14 Sources. George Bryan Souza MA-S14: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "MA-S18",
+              "text": "Not placed — 14 Sources. Michael Cooper MA-S18: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "MA-S19",
+              "text": "Not placed — 14 Sources. Mihoko Oka MA-S19: we do not yet know what it draws on. It joins no group and is not counted as independent."
             }
           ],
           "rows": [
@@ -787,9 +802,27 @@
               "onConnection": true,
               "subjectOnly": false,
               "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "MA-S18",
+              "citation": "Michael Cooper, \"The Mechanics of the Macao-Nagasaki Silk Trade\", *Monumenta Nipponica* 27:4 (1972), 423-433 (read pp. 423, 424, 426, 428, 430-433). It prints Manoel Dias's report to the Jesuit General, Macao, 18 April 1610, in Cooper's translation.",
+              "group": "not placed",
+              "claimCount": 1,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "MA-S19",
+              "citation": "Mihoko Oka, \"The Structure and Content of Namban Trade\", in *The Namban Trade: Merchants and Missionaries in 16th and 17th Century Japan* (Leiden: Brill, 2021), pp. 50-85, DOI 10.1163/9789004463875_005, open access CC BY 4.0 (read p. 67).",
+              "group": "not placed",
+              "claimCount": 1,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
             }
           ],
-          "byClaimSentence": "3 of the 33 Claims rest on a single group; 0 on two; 0 on three; for 30 we cannot tell (MA-C01, MA-C02, MA-C03, MA-C05, MA-C06, MA-C07, MA-C08, MA-C09, MA-C10, MA-C11, MA-C13, MA-C14, MA-C15, MA-C16, MA-C17, MA-C18, MA-C19, MA-C20, MA-C21, MA-C22, MA-C23, MA-C24, MA-C25, MA-C26, MA-C27, MA-C28, MA-C31, MA-C32, MA-C35, MA-C36). 109 citations are not 109 confirmations. And independent does not mean reliable: this check counts how many Sources stand on their own, not how good any one of them is."
+          "byClaimSentence": "3 of the 33 Claims rest on a single group; 0 on two; 0 on three; for 30 we cannot tell (MA-C01, MA-C02, MA-C03, MA-C05, MA-C06, MA-C07, MA-C08, MA-C09, MA-C10, MA-C11, MA-C13, MA-C14, MA-C15, MA-C16, MA-C17, MA-C18, MA-C19, MA-C20, MA-C21, MA-C22, MA-C23, MA-C24, MA-C25, MA-C26, MA-C27, MA-C28, MA-C31, MA-C32, MA-C35, MA-C36). 111 citations are not 111 confirmations. And independent does not mean reliable: this check counts how many Sources stand on their own, not how good any one of them is."
         }
       },
       {
@@ -809,9 +842,9 @@
         ],
         "verified": [
           0,
-          15
+          17
         ],
-        "completeness": "1 of the 2 things this check needs are in place; an editor has checked 0 of 15 Sources. A number appears only once the Story has been editorially reviewed and an editor has listed the viewpoints this Story needs and every supporting Source has a standpoint recorded."
+        "completeness": "1 of the 2 things this check needs are in place; an editor has checked 0 of 17 Sources. A number appears only once the Story has been editorially reviewed and an editor has listed the viewpoints this Story needs and every supporting Source has a standpoint recorded."
       },
       {
         "id": "agreement",
@@ -839,7 +872,7 @@
         "valueText": "Medium uncertainty about the dates and places only; nothing else graded yet",
         "stateText": "1 of 3 recorded",
         "origin": "computed",
-        "counted": "How precisely the 33 Claims this Story cites are dated: to the year: 11; roughly: 19; to the century: 3; not tied to a date: 0; disputed or unknown: 0. The Event itself is dated c. 1570–1590 · approximate.",
+        "counted": "How precisely the 33 Claims this Story cites are dated: to the year: 10; roughly: 20; to the century: 3; not tied to a date: 0; disputed or unknown: 0. The Event itself is dated c. 1570–1590 · approximate.",
         "notCounted": "Nobody has yet assessed how things worked or who was involved.",
         "inputsRecorded": [
           1,

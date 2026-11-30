@@ -1,0 +1,2104 @@
+{
+  "claims": [
+    {
+      "id": "NG-C01",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "By 1570 the Portuguese traders found the bay at Fukuda, in Omura Sumitada's lands, less than ideal as an anchorage. From 1571 they moved their trade to a better site across the Inasa Hills to the east, called Nagasaki, where the Jesuits had been at work since 1568. Other pages date the opening of the port to 1570 or 1571.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1570 to 1571 · approximate"
+      },
+      "notes": "Quote: \"Fukuda was by 1570 found to be less than an ideal anchorage for the Portuguese ships. Hence the traders from 1571 onward shifted their activities to a more suitable site that lay across the Inasa Hills to the east. The Jesuits had been active at that site since 1568\" (Elisonas, p. 326); \"In 1570, as merchants from all over Japan began to gather in Nagasaki, the port opened to Namban ships.\" (Oka, ch. 3, p. 86); \"the port of Fukuda, also situated in the lands of Oomura\" (Pacheco, p. 305)\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: Elisonas has 1571 for the move and 1568 for the Jesuits; Oka has 1570 for the opening. The difference is small and is shown as a range."
+      },
+      "independenceNote": "3 Sources cited; lineage as recorded: Elisonas; Oka; Pacheco.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Nagasaki · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-nagasaki-1580"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 326"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S06",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 86"
+            },
+            "citation": "Mihoko Oka, \"The Namban Trade and Nagasaki Merchants: Structure of Investment and Capital Injection\", ch. 3 of *The Namban Trade: Merchants and Missionaries in 16th and 17th Century Japan* (Leiden: Brill, 2021), pp. 86-114 (read pp. 86, 106, 108-111).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 305"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C02",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Nagasaki was then no more than a few small, desolate hamlets round the unprepossessing fort of Nagasaki Jinzaemon Sumikage, a vassal of Omura Sumitada, with the advantage of a magnificent natural harbour. A Jesuit letter of 1568 calls it a village where a few Christians lived. Valignano wrote in 1598 that the port was 'completely unknown and unpopulated', a promontory covered with wild thickets and brambles. These may be two places, and the Story does not settle it. Within a few years Christians expelled from such places as Hirado and Yamaguchi settled there, and by 1573 it had rudimentary defences.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "c. 1568 to 1573 · approximate"
+      },
+      "notes": "Quote: \"no more than a group of small and desolate hamlets clustered around the unprepossessing fort of Omura Sumitada's vassal Nagasaki Jinzaemon Sumikage. It had, however, the inestimable advantage of being located on a magnificent natural harbor. Within a few years, a settlement of Christians expelled from such places as Hirado and Yamaguchi grew up on this spot, and by 1573, that settlement was surrounded with rudimentary fortifications.\" (Elisonas, p. 326); \"to a village where a few Christians lived; it is called Nagasaki and the lord of the place is a vassal of Don Bartolomé\" (Pacheco, p. 303); \"completely unknown and unpopulated\" (Pacheco, p. 307); \"covered with wild thickets and brambles\" (Pacheco, p. 307); \"there was nothing but a promontory covered with thicket\" (Pacheco, p. 312)\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: the sources describe the site in two ways."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Elisonas; Pacheco.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Nagasaki · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-nagasaki-1580"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 326"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 303"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 307"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 312"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C03",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "On 9 June 1580 Omura Sumitada and his son gave Nagasaki and a place nearby, Mogi, to the Society of Jesus 'for always'. The Fathers could name whom they wished as captain of the place and remove him, and Omura gave the man they chose authority 'to condemn to death'. The Jesuits were to have the anchorage fees of the ships: in the deed, 'the money which the ship of the Portuguese is wont to pay for the time that it is in the said port'. Omura kept the ships' dues: 'the dues of the ship and of all the other ships' in the deed, and in Elisonas 'the tariff duties on the goods that passed through the harbor'. No Japanese copy of the deed survives. We have a Spanish summary, which Valignano sent to Rome.",
+      "temporal": {
+        "precision": "exact",
+        "label": "9 June 1580 · exact"
+      },
+      "notes": "Quote: \"to the Society of Jesus \"for always\" was signed by Omura Sumitada and his son Yoshiaki on Tensho 8.4.27 (June 9,1580)\" (Elisonas, p. 329); \"the Jesuits were to be given the ships' anchorage fees (seven hundred to two thousand cruzados annually), but Sumitada would continue to collect the tariff duties on the goods\" (Elisonas, p. 329); \"Padres of the Society may put as captain over the said place whomsoever they please, and remove him from his charge; and to whomever they select I give the faculty, that he may kill\" (Elisonas, p. 330); \"the translation of the Spanish rendering, which is all that has come down to us\" (Pacheco, p. 313); \"reserving for myself the dues of the ship and of all the other ships\" (Pacheco, p. 313); \"the 26th day of the fourth moon in the 8th year of Tenshō [9 June 1580]\" (Pacheco, p. 314); \"Valignano was the man who accepted the donation\" (Pacheco, p. 314); \"neither the date nor the fact is in doubt\" (Pacheco, p. 312); \"the money which the ship of the Portuguese is wont to pay for the time that it is in the said port\" (Pacheco, p. 313); \"the tariff duties on the goods that passed through the harbor\" (Elisonas, p. 329)\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: two pages agree on the Western day and differ by one on the lunar day (the 26th, the 27th). The Spanish summary is Valignano's, as the deed's outer note says."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Elisonas; Pacheco.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Nagasaki · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-nagasaki-1580"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 329"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 330"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 313"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 314"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 312"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C04",
+      "claimClass": "Disputed",
+      "sensitive": false,
+      "wording": "The historian Jurgis Elisonas writes that Omura 'surrendered territorial sovereignty over the invaluable harbor', that the Jesuits were 'left with full administrative and judicial sovereignty', and that Nagasaki, 'contrary to what is sometimes asserted, never became a Portuguese colony. Instead, it was for a few years a Jesuit colony.' The Jesuit historian Diego Pacheco writes that Nagasaki 'was given and was received, not as a concession of Japanese soil to foreigners nor as a colony, but as a revenue' by which Omura supported the missionaries, and that 'Nagasaki was not a colony. It was an open city, a sanctuary.' Pacheco adds that some modern authors present the cession as something Valignano imposed on Omura, on sources written much later.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "c. 1580 to 1587 · approximate"
+      },
+      "notes": "Quote: \"Omura surrendered territorial sovereignty over the invaluable harbor\" (Elisonas, p. 329); \"The Jesuits were left with full administrative and judicial sovereignty\" (Elisonas, p. 330); \"never became a Portuguese colony. Instead, it was for a few years a Jesuit colony.\" (Elisonas, p. 330); \"not as a concession of Japanese soil to foreigners nor as a colony, but as a revenue\" (Pacheco, p. 322); \"Nagasaki was not a colony. It was an open city, a sanctuary\" (Pacheco, p. 323); \"there is a tendency among some modern authors to present the cession of Nagasaki as something which Valignano imposed on Oomura Sumitada. The sources on which these writers base this theory are much later than the actual cession\" (Pacheco, p. 321 n. 56)\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Elisonas; Pacheco.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Nagasaki · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-nagasaki-1580"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 329"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 330"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 322"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 323"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 321 n. 56"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C05",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "After the edict of July 1587, Hideyoshi confiscated Nagasaki and appointed his own intendant, a daikan, to run the port. Elisonas writes that the Jesuits' influence over the Catholic community 'was not erased, but it ceased being their colony'. No page we have read gives the date of the confiscation.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1587 or after · approximate"
+      },
+      "notes": "Quote: \"In the aftermath of the edict of expulsion, Hideyoshi accordingly confiscated Nagasaki and appointed his own intendant (daikan) to administer the port city.\" (Elisonas, p. 363)\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Elisonas.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Nagasaki · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-nagasaki-1580"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 363"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C06",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Cooper writes that the Japanese authorities put up with the missionaries so as not to risk the silk trade with Macao. He says Hideyoshi and Ieyasu both saw missionary work as a possible threat to Japan's rule and to their own new power, and both tolerated it for the profits. He adds that it might be hard to prove either man was personally against the Christian religion. His sentence has no footnote; his support is two Jesuit letters, of 1591 and 1607. Elisonas (NG-C29) and Pacheco say much the same.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1587 to 1614 · approximate"
+      },
+      "notes": "Quote: \"the Japanese authorities were willing to put up with their presence in order not to jeopardize trade with Macao. Although it might be difficult to prove that either Toyotomi Hideyoshi or Tokugawa Ieyasu were personally averse to the Christian religion as such, both rulers looked upon missionary work as a potential threat to Japanese sovereignty and their own newly-won authority, but both were willing to tolerate it for the sake of the profits accruing from the silk trade.\" (Cooper, p. 423)\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Cooper.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Japan and Macao · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 423"
+            },
+            "citation": "Michael Cooper, \"The Mechanics of the Macao-Nagasaki Silk Trade\", *Monumenta Nipponica* 27:4 (1972), 423-433 (read pp. 423, 424, 426, 428 and n. 14, 430-433 and nn. 19, 20, 22). It prints Manoel Dias's report to the Jesuit General, Macao, 18 April 1610, in Cooper's translation.",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C07",
+      "claimClass": "Disputed",
+      "sensitive": false,
+      "wording": "Cooper writes that 'the corresponding port of Nagasaki was established in Japan primarily to serve the great carracks laded with silk'. He gives no source or date for it. Pacheco writes that 'the double purpose for which the new port was founded is explicitly stated in all the documents': 'to provide a haven for the displaced Christians and a safe port for the Macao ship'. He adds that Nagasaki 'began as a sanctuary and as a free city open to all'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "c. 1570 to 1571 · approximate"
+      },
+      "notes": "Check: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Cooper; Pacheco.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Nagasaki · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-nagasaki-1580"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 424"
+            },
+            "citation": "Michael Cooper, \"The Mechanics of the Macao-Nagasaki Silk Trade\", *Monumenta Nipponica* 27:4 (1972), 423-433 (read pp. 423, 424, 426, 428 and n. 14, 430-433 and nn. 19, 20, 22). It prints Manoel Dias's report to the Jesuit General, Macao, 18 April 1610, in Cooper's translation.",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 312"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C08",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "In 1610 the Jesuit Manoel Dias wrote at Macao to the head of his order that it had been the custom 'for many years' to sell Macao's silk at Nagasaki by pancada. The factor made a contract 'with them all, or with the leading ones whom they choose', to supply, say, 2,000 piculs of silk at so much the picul, and the Japanese buyers divided it among themselves. Dias gives the reason as 'some injustices committed by the Japanese in their country against the Portuguese in the purchase of this silk'. He calls the practice just 'in these parts' because of 'the many unjust accusations brought against the Portuguese by the natives of these parts' when the Portuguese sold in any other way.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "by 1610 · approximate"
+      },
+      "notes": "Quote: \"his contemporaries noted that Dias was, for some reason or other, strongly biased against the Japanese mission, this alleged prejudice does not appear in his report\" (Cooper, p. 426); \"The three elected men or Procurators of the city choose a factor to go to Japan to sell this silk\" (Cooper, p. 431); \"Fixing the price in this general way is called here the pancada\" (Cooper, p. 431)\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Dias; Cooper.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Macao and Nagasaki · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 431 to 432"
+            },
+            "citation": "Manoel Dias, \"Report Concerning the Armação or Agreement by Which the Citizens of Macao Send their Silk to Japan\", to the Jesuit General Claudio Aquaviva, Macao, 18 April 1610, in Michael Cooper's English translation (NG-S03, pp. 427-433). The original is in the Jesuit archives in Rome, Jap-Sin 14.",
+            "form": "Primary report by a Jesuit, in an English translation",
+            "language": "English, translated from Portuguese",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 426"
+            },
+            "citation": "Michael Cooper, \"The Mechanics of the Macao-Nagasaki Silk Trade\", *Monumenta Nipponica* 27:4 (1972), 423-433 (read pp. 423, 424, 426, 428 and n. 14, 430-433 and nn. 19, 20, 22). It prints Manoel Dias's report to the Jesuit General, Macao, 18 April 1610, in Cooper's translation.",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 431"
+            },
+            "citation": "Michael Cooper, \"The Mechanics of the Macao-Nagasaki Silk Trade\", *Monumenta Nipponica* 27:4 (1972), 423-433 (read pp. 423, 424, 426, 428 and n. 14, 430-433 and nn. 19, 20, 22). It prints Manoel Dias's report to the Jesuit General, Macao, 18 April 1610, in Cooper's translation.",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C09",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Dias wrote that Macao's procurators had always told the factor to use the Fathers in Japan in the talks for the sale of the silk, and that the Fathers 'rendered a very great service to this city', preventing quarrels with the Japanese merchants over price and weight. Many Portuguese, he wrote, declare it impossible to do the carrack's business in Japan 'if the Fathers do not help in arranging the pancada and settling the price'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "by 1610 · approximate"
+      },
+      "notes": "Check: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Dias.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Macao and Nagasaki · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 432 to 433"
+            },
+            "citation": "Manoel Dias, \"Report Concerning the Armação or Agreement by Which the Citizens of Macao Send their Silk to Japan\", to the Jesuit General Claudio Aquaviva, Macao, 18 April 1610, in Michael Cooper's English translation (NG-S03, pp. 427-433). The original is in the Jesuit archives in Rome, Jap-Sin 14.",
+            "form": "Primary report by a Jesuit, in an English translation",
+            "language": "English, translated from Portuguese",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C10",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Pacheco dates the founding of the port in two steps. The bay was sounded between August and November 1570, not in the spring of that year as the Japanese sources have it. The town was planned in the spring of 1571, by Tomonaga Tsushima under Omura's orders.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1570 to 1571 · approximate"
+      },
+      "notes": "Quote: \"the sounding took place between August and November 1570, and not in the spring of that year as the Japanese sources relate\" (Pacheco, p. 311); \"this took place under the direction of Tomonaga Tsushima in the spring of 1571\" (Pacheco, p. 311)\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Pacheco.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Nagasaki · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-nagasaki-1580"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 311"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C11",
+      "claimClass": "Disputed",
+      "sensitive": false,
+      "wording": "Three tellings say who asked for the port. A late chronicle of the house of Omura, which Pacheco says was copied in the closed-country years, says the Portuguese asked, Omura refused 'for good reasons', his elder brother Arima Yoshisada asked on their behalf, and Omura gave way. The Jesuit chronicler Fróis, who Pacheco notes was in Kyoto at the time, writes that Father Figueiredo explored the coast and made the agreements with Omura. Pacheco finds from the Jesuits' itineraries that Figueiredo was away from Omura's lands from December 1565 to August 1570, but for a fortnight, and so could not have made them. He gives the idea to Father Cosme de Torres, and says Omura carried it out; he still has Figueiredo and the ship's pilot sounding the bay in 1570. He calls the part given to Arima 'a defensive recourse on the part of the prudent chroniclers'.",
+      "temporal": {
+        "precision": "disputed",
+        "label": "1570 to 1571 · disputed"
+      },
+      "notes": "Quote: \"copied during the sakoku period\" (Pacheco, pp. 305 to 306); \"plays down the role\" (Pacheco, pp. 305 to 306); \"tends to simplify and abridge\" (Pacheco, p. 306); \"Frois was in Kyoto\" (Pacheco, p. 306); \"Figueiredo could not have been the man who made the negotiations with Oomura Sumitada\" (Pacheco, p. 310); \"how arbitrary are the Japanese sources that attribute permission to build the port to Arima Yoshisada\" (Pacheco, p. 310); \"merely a defensive recourse on the part of the prudent chroniclers\" (Pacheco, p. 311); \"The sounding was done by both men\" (Pacheco, p. 311); \"Cosme de Torres, who suggested the idea\" (Pacheco, p. 312); \"period of seclusion (1639-1854)\" (Elisonas, p. 326)\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Pacheco gives Figueiredo a part in the sounding, though not in the agreements; p. 310 holds the dates of his absence."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Pacheco; Elisonas.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Nagasaki · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-nagasaki-1580"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 305 to 306"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 306"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 307"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 310"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 311"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 312"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 326"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C12",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "The Jesuit chronicler Luís Fróis wrote that Fukuda was not a good port and that the ship there was exposed to various dangers, and that the priest in charge wished to find a safe port so that the ship would keep coming to Omura's lands and the Christians would be favoured and helped. Most of the first settlers, he wrote, were Christians exiled from various regions: some expelled by their lords or withdrawn so as not to give up the faith, others driven out by the wars. He names Shimabara, Shiki, Gotō, Hirado, Yamaguchi and Hakata, among others.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "c. 1565 to 1573 · approximate"
+      },
+      "notes": "Quote: \"because Fukuda was not a good port and the ship there was exposed to various dangers\" (Pacheco, p. 307); \"Most of these people were Christians exiled from various regions; some of them had been expelled by their lords or had withdrawn, not wishing to apostatize, while others had been exiled and separated from their homes as a result of the wars. Some of these people were from Shimabara, and others from Shiki, Gotō, Hirado, Yamaguchi, Hakata and other diverse kingdoms.\" (Pacheco, p. 307)\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Pacheco.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Nagasaki · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-nagasaki-1580"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 307"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C13",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "The historian Mihoko Oka writes that in 1570 merchants from all over Japan began to gather at Nagasaki, and that many local names in Nagasaki come from Hakata, which shows that the number of immigrants from Hakata was especially large.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1570 and after · approximate"
+      },
+      "notes": "Check: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Oka.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Nagasaki · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-nagasaki-1580"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S06",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 86"
+            },
+            "citation": "Mihoko Oka, \"The Namban Trade and Nagasaki Merchants: Structure of Investment and Capital Injection\", ch. 3 of *The Namban Trade: Merchants and Missionaries in 16th and 17th Century Japan* (Leiden: Brill, 2021), pp. 86-114 (read pp. 86, 106, 108-111).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C14",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Pacheco writes that what was given in 1570 was 'a promontory covered with scrub', but that by 1580 a town of 400 houses stood there.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1570 to 1580 · approximate"
+      },
+      "notes": "Quote: \"what was given in 1570 was 'a promontory covered with scrub'; but in 1580 a town of 400 houses existed there\" (Pacheco, p. 322)\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Pacheco.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Nagasaki · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-nagasaki-1580"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 322"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C15",
+      "claimClass": "Supported fact",
+      "sensitive": true,
+      "wording": "Elisonas writes that Omura saw, as Fróis noted, that only the Christians had stayed loyal to him in his time of greatest need, and that the Jesuit superior Gaspar Coelho urged him to 'extinguish totally the worship and veneration of the idols in his lands' and to make all his vassals Christian. The Jesuit Afonso de Lucena wrote that Omura 'ordered and required all to become Christian, and those who did not want to do so should leave the land'. Elisonas writes that from November 1574 Buddhist temples and Shinto shrines were burned or demolished throughout the Omura domain, and that in this way some sixty thousand of Omura's subjects 'were indeed made Christian'. According to the Jesuit missionaries themselves, he writes, it took years before this mass of converts, 'who had been forcibly brought to baptism', could be made fit to receive the other sacraments. The notes on that page name Fróis and Lucena for the plan and the order, and no source for the burning or the figure. No account from the people who were made to convert or to leave, or from the Buddhist and Shinto clergy, is given on these pages.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1574 and after · approximate"
+      },
+      "notes": "Quote: \"only the Christians, for all their small number, had stayed loyal to him in the hour of his greatest need\" (Elisonas, p. 327); \"extinguish totally the worship and veneration of the idols in his lands\" (Elisonas, p. 328); \"beginning in November 1574, Buddhist temples and Shinto shrines were burned or demolished throughout the Omura domain. In this way, some sixty thousand of Dom Bartolomeu's subjects were indeed made Christian.\" (Elisonas, p. 328); \"according to the Jesuit missionaries themselves, it took years before this mass of converts, who had been forcibly brought to baptism\" (Elisonas, p. 328)\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: the sentence that follows Lucena in Elisonas (\"Although neither Frois nor Lucena says so, these were the familiar, contemporary Iberian methods ...\") is his own inference and is left out. The burning and the figure stand on Elisonas alone."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Elisonas.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "The Omura domain, Hizen · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 327"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 328"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C16",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Elisonas writes that Ryūzōji Takanobu, the lord of Hizen, invaded Omura's land in 1577 and 1578, and that by 1580 Omura could not hold out against him and must submit. On a date in 1580 that Elisonas does not give, Omura and his retainers went to Saga and bound themselves to Ryūzōji as vassals. Pacheco writes that Omura, having submitted, had been made to hand over a son as hostage. Elisonas adds that neither Omura nor the Jesuits could accept the 'pagan' Ryūzōji taking Nagasaki, the base of the trade that sustained them both.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1577 to 1580 · approximate"
+      },
+      "notes": "Quote: \"kept up the pressure on Omura, whose territory he invaded in 1577 and 1578. By 1580, it had become apparent that Sumitada could not continue indefinitely to resist Ryuzoji's overwhelming force\" (Elisonas, p. 329); \"could countenance the 'pagan' Ryuzoji's taking possession of Nagasaki\" (Elisonas, p. 329); \"traveled to Saga, where they bound themselves in vassalage to Ryuzoji Takanobu\" (Elisonas, p. 330); \"he had submitted to him and had been obliged to hand over a son as hostage\" (Pacheco, p. 322); \"Ryūzōji Takanobu ... who almost always had in his power some of Sumitada's sons as hostages\" (Pacheco, p. 305); \"his fortress of Saga in northeastern Hizen\" (Elisonas, p. 327)\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high"
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Elisonas; Pacheco.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Hizen and Saga, Kyushu · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 329"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 330"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 322"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 305"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 327"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C17",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Valignano, who received the port for the Jesuits, wrote to the General of the Jesuits that Omura 'asked me with much insistence to take this port for the Church' for three reasons. First, he feared that Ryūzōji, a pagan, would ask him for the port. If he gave it he would lose the ships' dues, and if he refused he would have a war; giving it to the Church would leave him the fees, and Ryūzōji would not ask. Second, the profits of the ships would be safe for ever, because the Portuguese would never stop coming to a port that belonged to the Fathers. Third, the port would be a sanctuary to which he could flee in any emergency. Lorenzo Mexia, Valignano's secretary, wrote on 20 October 1580 that Omura also wished to thank the Fathers for 'the large quantity of gold and the services which they had rendered him', and feared a repeat of the year before, when the ship went to Kuchinotsu at the Fathers' insistence.",
+      "temporal": {
+        "precision": "year",
+        "label": "1580 · exact year"
+      },
+      "notes": "Quote: \"Mexia was Valignano's secretary and therefore in a good position to know the facts\" (Pacheco, p. 316 n. 43); \"Sumitada spoke from experience. In the revolt of 1563 and also later he had been stripped of all his possessions and had nowhere to take refuge.\" (Pacheco, p. 315 n. 42)\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: the page's order of reasons is Ryūzōji, the ship's profits, then Omura's own refuge; the fees are in the first."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Pacheco.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Nagasaki · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-nagasaki-1580"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 315"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 316 n. 43"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 315 n. 42"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C18",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Valignano wrote that, with the exception of one or two men, the Jesuits he consulted in western Kyushu, Kyoto and Bungo thought taking the port 'not only a good but also a necessary thing', and he gave their reasons. One: if the port fell to Ryūzōji he would take all of Omura's land and grow stronger against the Christians of the region. Two: the Christians would have 'a great sanctuary' when pagan lords wanted to make them renounce the Faith. Three: a secure place for the money the Jesuits lived on and for their safety; two years before they had lost more than 5,000 ducats in the silk the Portuguese ship carried for them. Four: about a thousand ducats a year from the fees the Portuguese paid, in three parts: the port's fortification and repairs; gifts to Christian and pagan lords 'so that they may favor and not impede the work of conversion'; and the upkeep of the residences. Five: a bishop would be needed one day, and the port might be very useful to him.",
+      "temporal": {
+        "precision": "year",
+        "label": "1580 · exact year"
+      },
+      "notes": "Quote: \"a thousand ducats every year from the fees paid by the Portuguese for staying six months in the port\" (Pacheco, p. 317)\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Pacheco.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Nagasaki · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-nagasaki-1580"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 316"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 317"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C19",
+      "claimClass": "Disputed",
+      "sensitive": false,
+      "wording": "The money is given three ways. Elisonas: the Jesuits were to have the ships' anchorage fees, 'seven hundred to two thousand cruzados annually', and Omura kept the tariff duties on the goods, 'several thousand cruzados each year'. Valignano, in Pacheco: about a thousand ducats a year in fees for the Jesuits, from the Portuguese who stayed six months in port, and 'more than 3,000 ducats' a year in dues for Omura. Oka: Omura entrusted the collection of the anchorage fees to the Jesuits, and the groundage at Nagasaki was 1,000 ducats per ship. These are different coins and different bases: a year to the Jesuits, a year to Omura, a ship. The Story does not convert them.",
+      "temporal": {
+        "precision": "year",
+        "label": "1580 · exact year"
+      },
+      "notes": "Quote: \"for each year these dues paid to him amount to more than 3,000 ducats\" (Pacheco, pp. 319 to 320); \"He entrusted the collection of anchorage fees to the Jesuits when he donated Nagasaki to them in 1580. The groundage at Nagasaki was 1,000 ducats per ship.\" (Oka, ch. 2, p. 73)\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "3 Sources cited; lineage as recorded: Elisonas; Pacheco; Oka.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Nagasaki · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-nagasaki-1580"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 329"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 317"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 319 to 320"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 73"
+            },
+            "citation": "Mihoko Oka, \"The Structure and Content of Namban Trade\", in *The Namban Trade: Merchants and Missionaries in 16th and 17th Century Japan* (Leiden: Brill, 2021), pp. 50-85, DOI 10.1163/9789004463875_005, open access CC BY 4.0 (read pp. 50, 54, 67, 70, 73).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C20",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Valignano wrote that he had accepted the donation on condition that the Jesuits could leave whenever they wished, without waiting for the General's reply. His reason: Japanese gifts are not like European ones, because the giver or his sons 'take back again whenever they wish what they gave as a gift'. Though it seemed that neither Omura nor his sons would take the port back, for fear of losing the other dues the ships paid him, he might change his mind, and 'we should do what he wants'. The upkeep of the town and port, 'and the revenue which it provides us, all depend on the Portuguese ships coming here'; if the ships failed to come for two or three years, 'the people would have to leave the place'.",
+      "temporal": {
+        "precision": "year",
+        "label": "1580 · exact year"
+      },
+      "notes": "Check: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Pacheco.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Nagasaki · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-nagasaki-1580"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 319 to 320"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C21",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Elisonas writes that on 24 June 1580 Valignano ordered Nagasaki to be fortified 'in a manner to withstand any attack', and that a solid wall and bulwarks had been built by 1581. He writes that the Jesuits 'behaved de facto as what they indeed were de jure: a sovereign power (even if a small power) on Kyushu soil', and calls this 'the seedbed of their subsequent difficulties'. He adds that Valignano's Apologia of 1598 admits earthworks armed with five or six pieces of light artillery.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1580 to 1581 · approximate"
+      },
+      "notes": "Check: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Elisonas.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Nagasaki · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-nagasaki-1580"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 330"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C22",
+      "claimClass": "Disputed",
+      "sensitive": false,
+      "wording": "Dias wrote in 1610 that the Jesuits used to send all the silk they could on the Macao ship, but that after the city's corporate agreement the Society agreed to send 50 piculs, not the 90 its permission allowed. If the Japanese did not buy it all, the Jesuit procurator in Japan was to be given 40 piculs at cost. Cooper's note dates the agreement to 1578 and names Valignano. Oka writes that in 1559 the Jesuits of Japan contracted to load fifty picos of raw silk into the captain-major's ships every year, so that the trade would give them a financial base for their mission. The two dates are 19 years apart and may be two contracts. The Story does not settle it.",
+      "temporal": {
+        "precision": "disputed",
+        "label": "1559 or 1578 · disputed"
+      },
+      "notes": "Quote: \"would not send 90 piculs of silk ... but only 50 piculs\" (Cooper, p. 428 and n. 14); \"The agreement was made in 1578 by the Jesuit Visitor Alessandro Valignano\" (Cooper, p. 428 and n. 14); \"in 1559 the Jesuits of Japan concluded a contract to load fifty picos of raw silk into the ships of the Capitão-mór every year, such that Namban trade would give them a financial basis for their missionary work\" (Oka, ch. 2, p. 50); \"the silk that the Portuguese ship left them for their upkeep\" (Pacheco, p. 316); \"The picul and quintal were equivalent to about 133 lbs\" (Cooper, p. 428 n. 13); \"2,000 picos\" (Oka, ch. 2, p. 70)\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "3 Sources cited; lineage as recorded: Cooper; Oka; Pacheco.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Macao and Nagasaki · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 428 and n. 14"
+            },
+            "citation": "Michael Cooper, \"The Mechanics of the Macao-Nagasaki Silk Trade\", *Monumenta Nipponica* 27:4 (1972), 423-433 (read pp. 423, 424, 426, 428 and n. 14, 430-433 and nn. 19, 20, 22). It prints Manoel Dias's report to the Jesuit General, Macao, 18 April 1610, in Cooper's translation.",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 50"
+            },
+            "citation": "Mihoko Oka, \"The Structure and Content of Namban Trade\", in *The Namban Trade: Merchants and Missionaries in 16th and 17th Century Japan* (Leiden: Brill, 2021), pp. 50-85, DOI 10.1163/9789004463875_005, open access CC BY 4.0 (read pp. 50, 54, 67, 70, 73).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 316"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 428 n. 13"
+            },
+            "citation": "Michael Cooper, \"The Mechanics of the Macao-Nagasaki Silk Trade\", *Monumenta Nipponica* 27:4 (1972), 423-433 (read pp. 423, 424, 426, 428 and n. 14, 430-433 and nn. 19, 20, 22). It prints Manoel Dias's report to the Jesuit General, Macao, 18 April 1610, in Cooper's translation.",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 70"
+            },
+            "citation": "Mihoko Oka, \"The Structure and Content of Namban Trade\", in *The Namban Trade: Merchants and Missionaries in 16th and 17th Century Japan* (Leiden: Brill, 2021), pp. 50-85, DOI 10.1163/9789004463875_005, open access CC BY 4.0 (read pp. 50, 54, 67, 70, 73).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C24",
+      "claimClass": "Disputed",
+      "sensitive": false,
+      "wording": "Dias, a Jesuit writing at Macao in 1610, says it had been the custom 'for many years' to sell Macao's silk at Nagasaki by pancada. The factor made a contract 'with them all, or with the leading ones whom they choose', for so much the picul, and the Japanese buyers divided the silk among themselves. He gives the reason as 'some injustices committed by the Japanese in their country against the Portuguese in the purchase of this silk'. He also writes that up to 1603 no factor sold silk outside the pancada, and that two who went in 1604 and 1605 did. Souza and Oka describe the itowappu. Souza writes that in 1604 the Bakufu, the shogunate, ordered the organisation of the Itowappu-nakama, a guild of selected merchants of Sakai, Kyoto and Nagasaki, allowed to monopolise the purchase of the Portuguese raw silk at a fixed rate; 'the pancada, as the Itowappu-nakama was known to the Portuguese, was a threat to high profit levels'. Oka writes 'pancada (itowappu)', and that in 1633 the export of raw silk outside the itowappu was strictly prohibited. These pages do not say how the one became the other.",
+      "temporal": {
+        "precision": "disputed",
+        "label": "1604 to 1610 · disputed"
+      },
+      "notes": "Quote: \"it has been the custom now for many years\" (Dias, pp. 431 to 432); \"Up to 1603 no factor nor any official of the armação ever did this\" (Dias, pp. 431 to 432); \"In 1604 the Bakufu ordered the organisation and imposition of the Itowappu-nakama\" (Souza, p. 59); \"pancada (itowappu)\" (Oka, ch. 3, p. 106); \"had been strictly prohibited\" (Oka, ch. 3, p. 106); \"it has been the custom now for many years to sell it there by pancada\" (Dias, p. 431)\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "3 Sources cited; lineage as recorded: Dias; Souza; Oka.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Macao, Nagasaki, Sakai and Kyoto · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 431 to 432"
+            },
+            "citation": "Manoel Dias, \"Report Concerning the Armação or Agreement by Which the Citizens of Macao Send their Silk to Japan\", to the Jesuit General Claudio Aquaviva, Macao, 18 April 1610, in Michael Cooper's English translation (NG-S03, pp. 427-433). The original is in the Jesuit archives in Rome, Jap-Sin 14.",
+            "form": "Primary report by a Jesuit, in an English translation",
+            "language": "English, translated from Portuguese",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S08",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 59"
+            },
+            "citation": "George Bryan Souza, *The Survival of Empire: Portuguese Trade and Society in China and the South China Sea, 1630–1754* (Cambridge: Cambridge University Press, 1986), ch. 4, \"Country traders and Crown monopoly\", pp. 46–86 (read pp. 46–59, here p. 59; the rest searched). The chapter number is taken from its table numbering, 4.1 to 4.6; we do not hold the contents page.",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S06",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 106"
+            },
+            "citation": "Mihoko Oka, \"The Namban Trade and Nagasaki Merchants: Structure of Investment and Capital Injection\", ch. 3 of *The Namban Trade: Merchants and Missionaries in 16th and 17th Century Japan* (Leiden: Brill, 2021), pp. 86-114 (read pp. 86, 106, 108-111).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 431"
+            },
+            "citation": "Manoel Dias, \"Report Concerning the Armação or Agreement by Which the Citizens of Macao Send their Silk to Japan\", to the Jesuit General Claudio Aquaviva, Macao, 18 April 1610, in Michael Cooper's English translation (NG-S03, pp. 427-433). The original is in the Jesuit archives in Rome, Jap-Sin 14.",
+            "form": "Primary report by a Jesuit, in an English translation",
+            "language": "English, translated from Portuguese",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C25",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Dias wrote in 1610 that Macao's elected procurators forbade the entry of any silver belonging to Japanese, so that no goods could be sent to Japan but those on the Portuguese carrack. The bishop was asked each year to publish an excommunication of anyone who brought it. If it was found, the city and the captain seized it; sometimes it was sent back to Japan, sometimes the captain invested it for the owner. In 1605, he wrote, an Augustinian friar who administered the diocese confiscated 2,000 taels that he knew belonged to Japanese.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1605 to 1610 · approximate"
+      },
+      "notes": "Quote: \"prohibit the entry of any silver belonging to Japanese into this place\" (Dias, pp. 430 to 431); \"confiscated 2,000 taels which he knew belonged to Japanese\" (Dias, pp. 430 to 431)\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Dias.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Macao and Nagasaki · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 430 to 431"
+            },
+            "citation": "Manoel Dias, \"Report Concerning the Armação or Agreement by Which the Citizens of Macao Send their Silk to Japan\", to the Jesuit General Claudio Aquaviva, Macao, 18 April 1610, in Michael Cooper's English translation (NG-S03, pp. 427-433). The original is in the Jesuit archives in Rome, Jap-Sin 14.",
+            "form": "Primary report by a Jesuit, in an English translation",
+            "language": "English, translated from Portuguese",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C27",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Oka writes that on 25 June 1632 Macao's city council, deep in debt, ordered the factor who sailed to Japan to borrow up to 50,000 taels from Japanese subjects. The factor, Lobo, raised 66,000 taels on loans in Japan, as the council recorded in April 1633. Oka names two merchants, Nakano Hikobee and Takagi Gorōemon, who lent 3,000 taels of it. She also writes that Suetsugu Heizō, a Nagasaki merchant and its governor, sent 10,000 taels to Macao through Lobo in 1632.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1632 to 1633 · approximate"
+      },
+      "notes": "Quote: \"Based on the entry dated June 25, 1632, in the Documents of Macao City Council\" (Oka, ch. 3, p. 108); \"Because this city has such a high debt\" (Oka, ch. 3, p. 108); \"Heizō, the governor of Nagasaki\" (Oka, ch. 3, p. 108); \"Heizō sent 10,000 taels to Macao through Lobo\" (Oka, ch. 3, p. 108); \"ordered to collect a maximum of 50,000 taels from the Japanese as a respondência agreement\" (Oka, ch. 3, p. 109); \"66,000 taels the Feitor A. Lobo borrowed under kaijō loan\" (Oka, ch. 3, p. 109); \"the 3,000 taels lent by Nakano and Takagi\" (Oka, ch. 3, p. 109)\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Oka.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Macao and Nagasaki · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S06",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 108"
+            },
+            "citation": "Mihoko Oka, \"The Namban Trade and Nagasaki Merchants: Structure of Investment and Capital Injection\", ch. 3 of *The Namban Trade: Merchants and Missionaries in 16th and 17th Century Japan* (Leiden: Brill, 2021), pp. 86-114 (read pp. 86, 106, 108-111).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S06",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 109"
+            },
+            "citation": "Mihoko Oka, \"The Namban Trade and Nagasaki Merchants: Structure of Investment and Capital Injection\", ch. 3 of *The Namban Trade: Merchants and Missionaries in 16th and 17th Century Japan* (Leiden: Brill, 2021), pp. 86-114 (read pp. 86, 106, 108-111).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C28",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Cooper writes that Macao's rule against Japanese silver 'underlines the dilemma of the Jesuits, who were repeatedly importuned by influential Japanese nobles to invest their silver in Macao'. He names no source for it on the page. Oka writes that the Jesuits 'rendered a fund consignment service from a local lord in western Japan', which she takes as a sign that the trade and the Jesuits were closely linked.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "by 1610 · approximate"
+      },
+      "notes": "Check: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Cooper; Oka.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Macao and Japan · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 426"
+            },
+            "citation": "Michael Cooper, \"The Mechanics of the Macao-Nagasaki Silk Trade\", *Monumenta Nipponica* 27:4 (1972), 423-433 (read pp. 423, 424, 426, 428 and n. 14, 430-433 and nn. 19, 20, 22). It prints Manoel Dias's report to the Jesuit General, Macao, 18 April 1610, in Cooper's translation.",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 50"
+            },
+            "citation": "Mihoko Oka, \"The Structure and Content of Namban Trade\", in *The Namban Trade: Merchants and Missionaries in 16th and 17th Century Japan* (Leiden: Brill, 2021), pp. 50-85, DOI 10.1163/9789004463875_005, open access CC BY 4.0 (read pp. 50, 54, 67, 70, 73).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C29",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Elisonas writes that none of the missionaries had to leave Japan for good because of the edict of 1587 and that Hideyoshi did not repeal it. He let them be 'so long as they remained discreet', 'most likely because he continued to view the Catholic priests as valuable intermediaries in his contacts with the Portuguese traders'. Pacheco writes that for a long time the rulers 'allowed the presence of the missionaries for fear of losing Portuguese trade'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "after 1587 · approximate"
+      },
+      "notes": "Check: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Elisonas; Pacheco.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Japan · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 363"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 323"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C30",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Elisonas writes that on 24 July 1587 Hideyoshi issued an edict that begins 'Japan is the Land of the Gods', condemns Christianity as a 'pernicious doctrine' and gives the Jesuit missionaries twenty days to leave Japan. The Portuguese merchants are exempted: 'the purpose of the Black Ships is trade, and that is a different matter.'",
+      "temporal": {
+        "precision": "exact",
+        "label": "24 July 1587 · exact"
+      },
+      "notes": "Check: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Elisonas.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Japan · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 360"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C31",
+      "claimClass": "Disputed",
+      "sensitive": false,
+      "wording": "Hideyoshi's reasons, as Elisonas gives them from the edict of 24 July and a notice of 23 July 1587: the Christians had destroyed shrines, 'something unheard of in previous ages'; forcing peasants and retainers to join was 'outrageous'; and the 'Bateren' were 'even more given to conjurations' than the Honganji sect, which had fought Oda Nobunaga for ten years. The Jesuits, in the reports they sent to Europe, maintained that the charges were 'nothing other than the unprovoked product of a tyrannical rage'.",
+      "temporal": {
+        "precision": "exact",
+        "label": "23 and 24 July 1587 · exact"
+      },
+      "notes": "Check: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one further charge in the notice, about the sale of Japanese people abroad, is not set out here. It is told in the Story \"The ship from Macao\", in the part \"The people on the ship\", which carries a content notice."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Elisonas.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Japan · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 360 to 362"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C32",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "The historian Ronald Toby writes that Japan's rights to trade in China lapsed in 1547, that Japanese were excluded from China and Chinese forbidden by Chinese law to go to Japan, and that the trade 'had been taken over by Europeans and Ryukyuans, and by Chinese and Japanese who met in non-Chinese ports'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "from 1547 · approximate"
+      },
+      "notes": "Check: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Toby.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "China and Japan · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 24"
+            },
+            "citation": "Ronald P. Toby, *State and Diplomacy in Early Modern Japan: Asia in the Development of the Tokugawa Bakufu* (Princeton: Princeton University Press, 1984; reprinted Stanford: Stanford University Press, 1991), ch. II, \"Post-Hideyoshi Normalization\", pp. 23-52 (read p. 24).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C35",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Oka prints part of a Portuguese-language claim against the city of Macao, made by a group of merchants at Nagasaki. The document is dated 'Nagasaki, April 3, 1624' on its face; Oka's own text and note give 1626. In a bracket that is Oka's own summary, payment from a man named Darrias had been delayed by Macao's prohibition of the respondência, a form of loan. The signers say they 'suffered great losses', and they ask Macao to send the debtor to Japan 'to reimburse and to complete his obligation'. Oka writes that Japanese records had shown no loan agreements between Nagasaki merchants and Macao before 1627, and that the signers include merchants of Nagasaki as well as merchants of the Hakata circle.",
+      "temporal": {
+        "precision": "disputed",
+        "label": "1624 or 1626 · disputed"
+      },
+      "notes": "Quote: \"There is to date no record in the Japanese sources proving that merchants from Nagasaki and Macao directly entered into kaijōgin agreements before 1627\" (Oka, ch. 3, p. 111); \"the content of a claim in 1626 against the city of Macao by a group based in Nagasaki\" (Oka, ch. 3, p. 111); \"we suffered great losses. We ask you, the authority of Macao, to agree that he will come to Japan to reimburse and to complete his obligation. [...] Nagasaki, April 3, 1624.\" (Oka, ch. 3, p. 111); \"Appeal by the merchants of Hakata to the city council of Macao, dated April 3, 1626.\" (Oka, ch. 3, p. 111)\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: the page is not consistent: the document says 1624, the text and note 86 say 1626, and the note says \"merchants of Hakata\" where the text says a group based in Nagasaki. The quoted passage has gaps and one bracket that is Oka's. The Claim shows the dates as disputed and says so."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Oka.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Nagasaki and Macao · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S06",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 111 and n. 86"
+            },
+            "citation": "Mihoko Oka, \"The Namban Trade and Nagasaki Merchants: Structure of Investment and Capital Injection\", ch. 3 of *The Namban Trade: Merchants and Missionaries in 16th and 17th Century Japan* (Leiden: Brill, 2021), pp. 86-114 (read pp. 86, 106, 108-111).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C36",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Valignano wrote that the Jesuits, once the port was theirs, were 'lords of its people according to the laws of Japan', with 'power of life and death', which they could not exercise. The remedy was a custom of Japan: the lord entrusts the governing of his land to a nobleman, a yakunin, who has the power of life and death. Omura drew up laws and granted to whomever the Fathers nominated as yakunin 'the power and authority to put to death and inflict all other punishment necessary'; 'it is not we but the lord of the land who grants him the power of death'. The Superior of Japan could reprove or change the yakunin. Defending the Jesuits against a charge, of about 1596, that they had wished to become owners of the city, Valignano replied in his Apologia that Omura kept 'the dominion and the trading dues', and that the Fathers and the town 'remained as obedient and subject to him as before'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "c. 1580 to 1598 · approximate"
+      },
+      "notes": "Quote: \"reserving for himself the dominion and the trading dues\" (Pacheco, p. 322); \"remained as obedient and subject to him as before\" (Pacheco, p. 322); \"In his Apologia written in 1598\" (Pacheco, p. 307)\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Pacheco.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Nagasaki · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-nagasaki-1580"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 317 to 318"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 322"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 307"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C37",
+      "claimClass": "Disputed",
+      "sensitive": false,
+      "wording": "Who began the handover of 1580? The historian Jurgis Elisonas: Omura and Valignano worked out the answer together, and 'it is difficult to say who took the initiative'. Valignano, who received the port for the Jesuits, wrote that Omura 'asked me with much insistence to take this port for the Church'. The Jesuit historian Diego Pacheco, working from Valignano's letters and later writings, writes that 'the idea of the donation in 1580 came from the daimyo of Oomura', and that 'not once did Valignano claim that the idea of donating the port had come from him'.",
+      "temporal": {
+        "precision": "disputed",
+        "label": "1580 · disputed"
+      },
+      "notes": "Quote: \"it is difficult to say who took the initiative\" (Elisonas, p. 329); \"the idea of the donation in 1580 came from the daimyo of Oomura\" (Pacheco, p. 321); \"not once did Valignano claim that the idea of donating the port had come from him\" (Pacheco, p. 321); \"In his later writings Valignano returned to this subject several times, always repeating the same ideas\" (Pacheco, p. 321); \"asked me with much insistence to take this port for the Church\" (Pacheco, p. 315); \"Valignano was the man who accepted the donation\" (Pacheco, p. 314)\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Elisonas; Pacheco.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Nagasaki · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-nagasaki-1580"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 329"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 321"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 315"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 314"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C38",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "From 1565 the Portuguese ships used Fukuda, in the lands of Omura. In 1567 the ship of Tristão Vaz de Veiga went instead to Kuchinotsu, in the lands of the Arima. Pacheco calls this 'a hard economic blow for Sumitada'. Whether the change was intended is not known. For the three years after, he writes, the Macao ship came back to Fukuda, while Nagasaki grew in importance.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1565 to 1570 · approximate"
+      },
+      "notes": "Check: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Pacheco.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Fukuda and Kuchinotsu, Kyushu · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 305"
+            },
+            "citation": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C39",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Elisonas writes that between 1572 and 1574 Omura was beleaguered and nearly destroyed by a confederation of enemies led by his brother-in-law, Saigō Sumitaka of Isahaya. The great ship of 1573 was lost at sea, robbing Omura of sorely needed support, and no fewer than four Portuguese ships came to his help in 1574. Elisonas writes that after this Omura 'decided to stake all on the Portuguese card'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1572 to 1574 · approximate"
+      },
+      "notes": "Check: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Elisonas.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Omura's lands, Kyushu · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 327"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "NG-C40",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Elisonas writes that Omura Sumitada's domain lay in the Sonogi district of Hizen, in Kyushu. After Hideyoshi's settlement of Kyushu in 1587 the Omura, with the Arima and the Matsuura, were confirmed in their possessions in Hizen.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "to 1587 · approximate"
+      },
+      "notes": "Quote: \"the maritime location of his domain in the Sonogi district of Hizen\" (Elisonas, p. 324); \"Hideyoshi imposed a completely new order on that island. Ryūzōji Masaie was left four districts in Hizen; also in Hizen, the Arima, the Omura, and the Matsuura all were confirmed in their possessions\" (Elisonas, p. 358)\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: Hizen is a region of Kyushu, as the second page has it; \"an island\" is Elisonas's word for Kyushu on p. 358."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Elisonas.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Hizen, Kyushu · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "NG-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 324"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "NG-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 358"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    }
+  ]
+}

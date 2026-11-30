@@ -1,0 +1,182 @@
+{
+  "sources": [
+    {
+      "id": "NG-S01",
+      "record": "Diego Pacheco, \"The Founding of the Port of Nagasaki and its Cession to the Society of Jesus\", *Monumenta Nipponica* 25:3-4 (1970), 303-323 (read the whole article).",
+      "form": "Scholarship (journal article)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.2307/2383539",
+      "perspective": "A Jesuit historian and the director of the museum of the Twenty-six Martyrs at Nagasaki. He works from Jesuit letters and treats the Japanese sources as late and of doubtful value, because they were copied under the Tokugawa ban on Christianity.",
+      "position": {
+        "proximity": "Appeared in 1970; the events are of 1568 to 1581",
+        "category": "later scholarship",
+        "focus": "The founding of the port in 1570-71 and its cession to the Jesuits in 1580.",
+        "note": "His note on p. 303 names him Director of the Museum of the Twenty-six Martyrs of Japan, Nagasaki; his earlier work is cited as by \"Diego Pacheco, S.J.\" (p. 306 n. 24). He argues against the reading that Valignano imposed the gift (p. 321 n. 56) and against calling Nagasaki a colony (pp. 322-323), and he calls Omura \"a loyal friend of the Jesuit missionaries\" (p. 320 n. 51). The deed is known only from Valignano's Spanish summary (p. 313), and the Omura chronicle only through his English (p. 306). The pages are a JSTOR scan with the right-hand ends of some lines cut in the text layer; every quote was taken from the image."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "NG-S02",
+      "record": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 324, 326–330, 358, 360–363).",
+      "form": "Scholarship (book chapter)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.1017/CHOL9780521223553.008",
+      "perspective": "A historian of Japan writing the chapter on Christianity and the daimyo for a multi-author history of early modern Japan.",
+      "position": {
+        "proximity": "Appeared in 1991",
+        "category": "later scholarship",
+        "focus": "Christianity in Japan under the daimyo, from Omura Sumitada and the Jesuit colony of Nagasaki to Hideyoshi's edict of 1587 and after.",
+        "note": "He translates Hideyoshi's edict and notice from Japanese. His notes on pp. 327-328 cite Fróis, Lucena and Valignano's Apologia, and name no source for the burning of temples or the figure of sixty thousand. He does not cite Pacheco. His heading for pp. 326-330 is \"The Jesuit Colony of Nagasaki\"."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "NG-S03",
+      "record": "Michael Cooper, \"The Mechanics of the Macao-Nagasaki Silk Trade\", *Monumenta Nipponica* 27:4 (1972), 423-433 (read pp. 423, 424, 426, 428 and n. 14, 430-433 and nn. 19, 20, 22). It prints Manoel Dias's report to the Jesuit General, Macao, 18 April 1610, in Cooper's translation.",
+      "form": "Scholarship (journal article)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.2307/2383821",
+      "perspective": "A historian who translated Dias's report and sets it out for English readers. The 1610 rule on Japanese-owned silver (pp. 430-431) is Dias's account, not Cooper's own finding.",
+      "position": {
+        "proximity": "Appeared in 1972; the report it translates is from 1610",
+        "category": "later scholarship",
+        "focus": "How the Macao-Nagasaki silk trade was run and priced.",
+        "note": "Dias was a Jesuit at Macao and describes the city's system as just; the article itself reports his reputed bias (p. 426). Cooper states some motives with no footnote (p. 423). His sentence on the rulers' motive (p. 423) has no footnote; his support is two Jesuit letters. His p. 424 line on why Nagasaki was founded has no source or date."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "NG-S04",
+      "record": "Manoel Dias, \"Report Concerning the Armação or Agreement by Which the Citizens of Macao Send their Silk to Japan\", to the Jesuit General Claudio Aquaviva, Macao, 18 April 1610, in Michael Cooper's English translation (NG-S03, pp. 427-433). The original is in the Jesuit archives in Rome, Jap-Sin 14.",
+      "form": "Primary report by a Jesuit, in an English translation",
+      "language": "English, translated from Portuguese",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "A Jesuit at Macao, writing to the head of his order to describe how the city sends its silk to Japan. He tells the city's system as a just one.",
+      "position": {
+        "proximity": "Contemporary; written at Macao in 1610",
+        "role": "Jesuit priest, twice Rector of the college at Macao (Cooper, p. 426)",
+        "audience": "The head of his order",
+        "interests": "He describes the pancada and the ban on Japanese-owned silver as just (pp. 430-431). The Portuguese side's own cheating is on his page too: two factors who sold outside the pancada, and a captain fined 400 taels (p. 432).",
+        "category": "church",
+        "note": "Cooper reports that Dias's contemporaries thought him strongly biased against the Japanese mission, and finds no sign of it in this report (p. 426). The copy printed is not in Dias's hand (p. 426 n. 9). He says nothing of the loss of the carrack at Nagasaki in January 1610 (p. 426)."
+      },
+      "lineage": {
+        "isRoot": true,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "NG-S05",
+      "record": "Mihoko Oka, \"The Structure and Content of Namban Trade\", in *The Namban Trade: Merchants and Missionaries in 16th and 17th Century Japan* (Leiden: Brill, 2021), pp. 50-85, DOI 10.1163/9789004463875_005, open access CC BY 4.0 (read pp. 50, 54, 67, 70, 73).",
+      "form": "Scholarship (book chapter)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.1163/9789004463875_005",
+      "perspective": "A Japanese historian of the Namban trade. On p. 67 she sets Fitch's line beside an undated Spanish memorandum of unknown author, and reads both as showing silver as the main product Japan sent out.",
+      "position": {
+        "proximity": "Appeared in 2021",
+        "category": "later scholarship",
+        "focus": "What the Portuguese and others carried to and from Japan in the Namban trade.",
+        "note": "Her Fitch is a modern rendering (\"export only silver\", n. 47), not Hakluyt's words. The memorandum has no date or author. Her 1559 contract for fifty picos (p. 50) and Cooper's agreement of 1578 may be two contracts. Her Iwami passage (p. 54) is about a silver mine, not Nagasaki."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "NG-S06",
+      "record": "Mihoko Oka, \"The Namban Trade and Nagasaki Merchants: Structure of Investment and Capital Injection\", ch. 3 of *The Namban Trade: Merchants and Missionaries in 16th and 17th Century Japan* (Leiden: Brill, 2021), pp. 86-114 (read pp. 86, 106, 108-111).",
+      "form": "Scholarship (book chapter)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.1163/9789004463875_006",
+      "perspective": "A Japanese historian of the Namban trade. She works from Japanese bonds and letters (the Suetsugu papers), Portuguese letters and the minutes of Macao's city council, and reads signatures that earlier scholars could not.",
+      "position": {
+        "proximity": "Appeared in 2021; most of the chapter is of the 1620s to 1640",
+        "category": "later scholarship",
+        "focus": "Merchants of Hakata and Nagasaki who lent silver to Chinese ships and to Macao.",
+        "note": "On p. 111 her dates differ: 3 April 1624 in the quoted document, 1626 in her text and in note 86, and the note calls it an appeal by merchants of Hakata where her text says a group based in Nagasaki. She reads \"pancada\" as the itowappu (p. 106). The Brill copy is licensed, not open access."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "NG-S07",
+      "record": "Ronald P. Toby, *State and Diplomacy in Early Modern Japan: Asia in the Development of the Tokugawa Bakufu* (Princeton: Princeton University Press, 1984; reprinted Stanford: Stanford University Press, 1991), ch. II, \"Post-Hideyoshi Normalization\", pp. 23-52 (read p. 24).",
+      "form": "Scholarship (book chapter)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.1515/9781503621015-006",
+      "perspective": "A historian of Japan's foreign relations. The chapter is about how the Tokugawa government handled Korea and the Ryukyu kingdom.",
+      "position": {
+        "proximity": "Appeared in 1984; reprinted 1991",
+        "category": "later scholarship",
+        "focus": "Tokugawa relations with Korea and Ryukyu; one page places them in the older Sino-Japanese trade.",
+        "note": "Used for one line (p. 24). The chapter gives nothing on Nagasaki or the Portuguese."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "NG-S08",
+      "record": "George Bryan Souza, *The Survival of Empire: Portuguese Trade and Society in China and the South China Sea, 1630–1754* (Cambridge: Cambridge University Press, 1986), ch. 4, \"Country traders and Crown monopoly\", pp. 46–86 (read pp. 46–59, here p. 59; the rest searched). The chapter number is taken from its table numbering, 4.1 to 4.6; we do not hold the contents page.",
+      "form": "Scholarship (book chapter)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.1017/cbo9780511563454.007",
+      "perspective": "A historian of the Portuguese at Macao, working from Portuguese and Dutch archives and from Boxer. His book is about the years after 1630; these pages reach back to the 1540s to set the scene. He counts sailings year by year and multiplies them by what earlier observers and Kobata said a year's silver was worth.",
+      "position": {
+        "proximity": "Appeared in 1986",
+        "category": "later scholarship",
+        "focus": "How much the Portuguese carried between Macao and Japan, and how their trade changed after 1600.",
+        "note": "His totals for the years before 1598 are not an independent count: they rest on one Jesuit's figure and on Kobata's estimate, which rests on Fitch and two Jesuits. He says his data are far from perfect, and that silver carried for others could not be counted. His table has two sailings in 1589; a later study says there was none and gives no source. The chapter's endnotes are not in our copy. He writes of the Portuguese after 1630; his pages on the pancada are short."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    }
+  ]
+}

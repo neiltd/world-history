@@ -366,17 +366,17 @@
       "id": "MA-C07",
       "claimClass": "Supported fact",
       "sensitive": false,
-      "wording": "Ralph Fitch, an English merchant, was at Malacca from 8 February to 29 March 1588. He reported that the Portuguese sent a great ship from Macao to Japan every year, carrying white silk, gold, musk and porcelain, and that it brought back nothing but silver.",
+      "wording": "Ralph Fitch, an English merchant, was at Malacca from 8 February to 29 March 1588. He reported that the Portuguese sent a great ship from Macao to Japan every year, carrying white silk, gold, musk and porcelain, and that it brought back nothing but silver. He wrote this at Malacca and did not sail on the ship. A Jesuit at Macao wrote in 1610 that the city forbade silver owned by Japanese to be brought into Macao. The historian Mihoko Oka reads an undated Spanish memorandum as showing silver as the one main product Japan sent.",
       "temporal": {
-        "precision": "year",
-        "label": "8 February to 29 March 1588 · year"
+        "precision": "approximate",
+        "label": "1588 to 1610 · approximate"
       },
-      "notes": "Quote: \"they carry much white silke, golde, muske, and porcelanes\" (Fitch, p. 498); \"and they bring from thence nothing but silver\" (Fitch, p. 498); \"came to Malacca the 8 of February\"; \"The 29 of March 1588, I returned from Malacca\" (Fitch, pp. 498, 500)\nCheck: Image",
+      "notes": "Quote: \"they carry much white silke, golde, muske, and porcelanes\" (Fitch, p. 498); \"and they bring from thence nothing but silver\" (Fitch, p. 498); \"came to Malacca the 8 of February\"; \"The 29 of March 1588, I returned from Malacca\" (Fitch, pp. 498, 500); \"prohibit the entry of any silver belonging to Japanese into this place\" (Dias, in Cooper, p. 430); \"shows that there was no main product except silver\" (Oka, p. 67)\nCheck: Image",
       "confidence": {
         "level": "high",
         "rationale": "high that he says it. He does not say who told him."
       },
-      "independenceNote": "1 Source cited; lineage as recorded: Fitch.",
+      "independenceNote": "3 Sources cited; lineage as recorded: Fitch; Dias, as translated by Cooper; Oka.",
       "editorialState": "draft",
       "spatial": {
         "precision": "not-place-bound",
@@ -419,6 +419,30 @@
             },
             "citation": "Ralph Fitch, \"The voyage of M. Ralph Fitch marchant of London by the way of Tripolis in Syria, to Ormus, and so to Goa in the East India ... begunne in the yeere of our Lord 1583, and ended 1591\", in Hakluyt, *Principal Navigations*, vol. 5 (Glasgow: James MacLehose and Sons, 1904), pp. 465–505 (read pp. 497–500).",
             "form": "Primary narrative, in the English of its first printing",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "MA-S18",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 430-431"
+            },
+            "citation": "Michael Cooper, \"The Mechanics of the Macao-Nagasaki Silk Trade\", *Monumenta Nipponica* 27:4 (1972), 423-433 (read pp. 423, 424, 426, 428, 430-433). It prints Manoel Dias's report to the Jesuit General, Macao, 18 April 1610, in Cooper's translation.",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "MA-S19",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 67"
+            },
+            "citation": "Mihoko Oka, \"The Structure and Content of Namban Trade\", in *The Namban Trade: Merchants and Missionaries in 16th and 17th Century Japan* (Leiden: Brill, 2021), pp. 50-85, DOI 10.1163/9789004463875_005, open access CC BY 4.0 (read p. 67).",
+            "form": "Scholarship (book chapter)",
             "language": "English",
             "accessLevel": "excerpt reviewed"
           }

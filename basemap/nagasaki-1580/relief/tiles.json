@@ -1,0 +1,75 @@
+{
+  "viewBox": [
+    1866,
+    936
+  ],
+  "tilePx": 512,
+  "cols": 4,
+  "rows": 2,
+  "tiles": [
+    {
+      "col": 0,
+      "row": 0,
+      "file": "0_0.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 64150
+    },
+    {
+      "col": 1,
+      "row": 0,
+      "file": "1_0.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 35412
+    },
+    {
+      "col": 2,
+      "row": 0,
+      "file": "2_0.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 34472
+    },
+    {
+      "col": 3,
+      "row": 0,
+      "file": "3_0.webp",
+      "width": 330,
+      "height": 512,
+      "bytes": 4902
+    },
+    {
+      "col": 0,
+      "row": 1,
+      "file": "0_1.webp",
+      "width": 512,
+      "height": 424,
+      "bytes": 86516
+    },
+    {
+      "col": 1,
+      "row": 1,
+      "file": "1_1.webp",
+      "width": 512,
+      "height": 424,
+      "bytes": 6754
+    },
+    {
+      "col": 2,
+      "row": 1,
+      "file": "2_1.webp",
+      "width": 512,
+      "height": 424,
+      "bytes": 1484
+    },
+    {
+      "col": 3,
+      "row": 1,
+      "file": "3_1.webp",
+      "width": 330,
+      "height": 424,
+      "bytes": 150
+    }
+  ]
+}

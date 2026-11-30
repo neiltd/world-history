@@ -350,6 +350,50 @@
         "recorded": true
       },
       "editorialState": "draft"
+    },
+    {
+      "id": "MA-S18",
+      "record": "Michael Cooper, \"The Mechanics of the Macao-Nagasaki Silk Trade\", *Monumenta Nipponica* 27:4 (1972), 423-433 (read pp. 423, 424, 426, 428, 430-433). It prints Manoel Dias's report to the Jesuit General, Macao, 18 April 1610, in Cooper's translation.",
+      "form": "Scholarship (journal article)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.2307/2383821",
+      "perspective": "A historian who translated Dias's report and sets it out for English readers. The 1610 rule on Japanese-owned silver (pp. 430-431) is Dias's account, not Cooper's own finding.",
+      "position": {
+        "proximity": "Appeared in 1972; the report it translates is from 1610",
+        "category": "later scholarship",
+        "focus": "How the Macao-Nagasaki silk trade was run and priced.",
+        "note": "Dias was a Jesuit at Macao and describes the city's system as just; the article itself reports his reputed bias (p. 426). Cooper states some motives with no footnote (p. 423)."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "MA-S19",
+      "record": "Mihoko Oka, \"The Structure and Content of Namban Trade\", in *The Namban Trade: Merchants and Missionaries in 16th and 17th Century Japan* (Leiden: Brill, 2021), pp. 50-85, DOI 10.1163/9789004463875_005, open access CC BY 4.0 (read p. 67).",
+      "form": "Scholarship (book chapter)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.1163/9789004463875_005",
+      "perspective": "A Japanese historian of the Namban trade. On p. 67 she sets Fitch's line beside an undated Spanish memorandum of unknown author, and reads both as showing silver as the main product Japan sent out.",
+      "position": {
+        "proximity": "Appeared in 2021",
+        "category": "later scholarship",
+        "focus": "What the Portuguese and others carried to and from Japan in the Namban trade.",
+        "note": "Her Fitch is a modern rendering (\"export only silver\", n. 47), not Hakluyt's words. The memorandum has no date or author."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
     }
   ]
 }

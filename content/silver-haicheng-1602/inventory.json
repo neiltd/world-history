@@ -721,6 +721,10 @@
       "ayutthaya-1617": {
         "name": "Ayutthaya, 1617",
         "action": "Go to this moment."
+      },
+      "nagasaki-1580": {
+        "name": "Nagasaki, 1580",
+        "action": "Go to this moment."
       }
     },
     "indexNoMarkerMeta": "Place · at Haicheng's marker · not drawn separately at this scale",
