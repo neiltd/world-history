@@ -1,7 +1,7 @@
-source-commit: 5ea2e46fa9c475e6efbb40f4088c46874d08389d
+source-commit: e19524671b0eeef431f918e21998c9edf929a787
 source-tree: clean
-build-date: 2026-11-30T20:35:35Z
-commit: 5ea2e46fa9c475e6efbb40f4088c46874d08389d
+build-date: 2026-12-01T04:59:42Z
+commit: e19524671b0eeef431f918e21998c9edf929a787
 vitest: pass
 audit: clean
 playwright: pass

@@ -154,6 +154,12 @@
             ]
           }
         ]
+      ],
+      "figures": [
+        {
+          "pictureId": "potosi-guaman-poma-1065",
+          "afterParagraph": 2
+        }
       ]
     },
     {
@@ -195,6 +201,68 @@
           }
         ]
       ]
+    }
+  ],
+  "pictures": [
+    {
+      "id": "potosi-guaman-poma-1065",
+      "kind": "drawing",
+      "file": "potosi-guaman-poma-1065",
+      "folder": "issue-01",
+      "width": 830,
+      "height": 1146,
+      "title": "The rich imperial town of Potosí, where the crown and the church are defended by the Inka and his four kings",
+      "titleBy": "holder",
+      "medium": "Pen drawing",
+      "maker": "Felipe Guaman Poma de Ayala",
+      "makerRole": "an Andean author",
+      "placeInWork": "Page 1057 [1065] of *El primer nueva corónica y buen gobierno*",
+      "made": {
+        "precision": "approximate",
+        "label": "c. 1615 · approximate"
+      },
+      "madeRange": {
+        "from": 1615,
+        "to": 1615
+      },
+      "eventRange": {
+        "from": 1572,
+        "to": 1575
+      },
+      "holder": "Royal Danish Library",
+      "holderKind": "library",
+      "holderCity": "Copenhagen",
+      "shelfmark": "GKS 2232 4º",
+      "holderUrl": "https://poma.kb.dk/permalink/2006/poma/1065/en/text/",
+      "holderLinkKind": "page",
+      "holderLinkName": "the Royal Danish Library",
+      "licence": "public-domain",
+      "licenceReadAt": "https://poma.kb.dk/permalink/2006/poma/info/en/project/project.htm",
+      "licenceReadOn": "2026-11-30",
+      "fetchedFrom": "https://img.kb.dk/ha/manus/POMA/poma550/POMA1065v.jpg",
+      "fetchedOn": "2026-11-30",
+      "originalSha256": "6d11aad2dbacf590fbae73081d8f935bd5835786cbbce679b7f3b43003937ab8",
+      "changes": "none",
+      "alt": "Ink drawing. Four figures in Andean dress stand on a mountain and hold up two pillars and a crowned coat of arms. Below, a town of towers and domes.",
+      "altSeen": true,
+      "limitLine": {
+        "text": "Drawn roughly forty years after 1573, in a work written in a petitionary mode. We do not use it as evidence for how Potosí looked in 1573.",
+        "claimIds": [
+          "C13"
+        ]
+      },
+      "claimIds": [
+        "C13"
+      ],
+      "sourceId": "S04",
+      "sensitiveReview": {
+        "by": "Kai and the PM",
+        "on": "2026-11-30",
+        "note": "two small details considered: figures on the mine path, a figure with a lance in the square; neither shows harm",
+        "clear": true
+      },
+      "editorialState": "draft",
+      "time": "later"
     }
   ],
   "mainstreamAccountClaimId": "C06",
