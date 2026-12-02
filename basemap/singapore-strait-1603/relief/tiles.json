@@ -1,0 +1,131 @@
+{
+  "viewBox": [
+    2219,
+    1152
+  ],
+  "tilePx": 512,
+  "cols": 5,
+  "rows": 3,
+  "tiles": [
+    {
+      "col": 0,
+      "row": 0,
+      "file": "0_0.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 2998
+    },
+    {
+      "col": 1,
+      "row": 0,
+      "file": "1_0.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 32824
+    },
+    {
+      "col": 2,
+      "row": 0,
+      "file": "2_0.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 6414
+    },
+    {
+      "col": 3,
+      "row": 0,
+      "file": "3_0.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 22992
+    },
+    {
+      "col": 4,
+      "row": 0,
+      "file": "4_0.webp",
+      "width": 171,
+      "height": 512,
+      "bytes": 11850
+    },
+    {
+      "col": 0,
+      "row": 1,
+      "file": "0_1.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 530
+    },
+    {
+      "col": 1,
+      "row": 1,
+      "file": "1_1.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 40214
+    },
+    {
+      "col": 2,
+      "row": 1,
+      "file": "2_1.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 34894
+    },
+    {
+      "col": 3,
+      "row": 1,
+      "file": "3_1.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 53002
+    },
+    {
+      "col": 4,
+      "row": 1,
+      "file": "4_1.webp",
+      "width": 171,
+      "height": 512,
+      "bytes": 7822
+    },
+    {
+      "col": 0,
+      "row": 2,
+      "file": "0_2.webp",
+      "width": 512,
+      "height": 128,
+      "bytes": 44
+    },
+    {
+      "col": 1,
+      "row": 2,
+      "file": "1_2.webp",
+      "width": 512,
+      "height": 128,
+      "bytes": 354
+    },
+    {
+      "col": 2,
+      "row": 2,
+      "file": "2_2.webp",
+      "width": 512,
+      "height": 128,
+      "bytes": 11446
+    },
+    {
+      "col": 3,
+      "row": 2,
+      "file": "3_2.webp",
+      "width": 512,
+      "height": 128,
+      "bytes": 938
+    },
+    {
+      "col": 4,
+      "row": 2,
+      "file": "4_2.webp",
+      "width": 171,
+      "height": 128,
+      "bytes": 210
+    }
+  ]
+}

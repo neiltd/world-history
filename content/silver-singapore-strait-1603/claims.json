@@ -1,0 +1,2306 @@
+{
+  "claims": [
+    {
+      "id": "JS-C01",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Jakob van Heemskerck was 'employed and equipped by the Oude Amsterdamsche Compagnie', one of the voorcompagniën, the companies that came before the United Dutch East India Company (the VOC). Prince Maurice of Orange told such captains to 'defend' themselves against any party that tried to block their voyage or harm them, and to seek payment for damages. Borschberg says the attack on the Santa Catarina should be understood against these instructions.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "by 1603 · approximate"
+      },
+      "notes": "Quote: B02 p. 50, \"Dutch captains of the voorcompagniën (the VOC's predecessors), such as Heemskerk who was employed and equipped by the Oude Amsterdamsche Compagnie, were issued express instructions from Stadholder Prince Maurice of Orange to 'defend' themselves against any party that might seek to impede their voyage or inflict harm, and to seek reparations for damages suffered. The attack on the Sta. Catarina should also be understood against the background of these instructions\". B02 p. 57, \"one of the so-called voorcompagniën that were amalgamated into the United Dutch East India Company in 1602\".\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: One company name, from one page (Borschberg's)."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "The Netherlands · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 50"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 57"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C02",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "The pre-VOC companies were merged into the United Dutch East India Company in 1602. Before that, Dutch ships were told to fight only in self-defence. Borschberg writes that while Heemskerck was away the line against Portugal 'hardened noticeably'. Article 37 of the VOC's charter names Portugal together with Spain as an enemy of the state, so that their interests could be attacked and seized as booty of war.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1602 to 1604 · approximate"
+      },
+      "notes": "Quote: B02 p. 55, \"Prior to the formation of the VOC, Dutch vessels had been instructed to engage in combat only for the purpose of self-defence. During Heemskerk's absence from Europe, however, the line against Portugal hardened noticeably. Article 37 of the VOC's charter names Portugal together with Spain as an enemy of state, rendering their interests liable to attack and seizure as booty of war.\" B02 p. 57, \"amalgamated into the United Dutch East India Company in 1602\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "The Netherlands · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 55"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 57"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C03",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "In September 1601 Admiral Jacob van Neck's ships, Borschberg writes, 'reportedly landed off the coast of Canton in search of supplies and in the hope of engaging in some trade with the Chinese'. Twenty of his men were accused by the Portuguese of robbery and piracy. Heemskerck reports that the Portuguese, 'hastily and in a miscarriage of justice', condemned seventeen men to death by hanging and strangulation. Van Neck's own testimony counts twenty-one taken and condemned to death by hanging and drowning, all but one, Marten Apius, who was used by the Portuguese 'as a source of information on Dutch activities in the East Indies'. Apius and two youths were taken to Goa as prisoners. Wills, from other sources, also has seventeen of twenty executed.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "September 1601 · approximate"
+      },
+      "notes": "Quote: B02 p. 44, \"In September 1601, van Neck and his ships reportedly landed off the coast of Canton in search of supplies and in the hope of engaging in some trade with the Chinese. Van Neck's crew were ambushed on two occasions and twenty members were accused by the Portuguese of robbery and piracy.\"; \"Heemskerk reports that the Portuguese hastily and in a miscarriage of justice, condemned seventeen men to death by hanging and strangulation.\" B02 p. 45, \"The remaining three members of the crew, consisting of two youths and the fiscaal, Marten Apius, were brought back to Goa as prisoners. In the testimony of Admiral Jakob Corneliszoon van Neck, a total of twenty-one persons had been taken captive and condemned to death by hanging and drowning, with the sole exception of Apius\". WIL p. 46, \"executed seventeen of the twenty Dutch captives\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Seventeen executed and three taken make twenty (Heemskerck, Wills). Van Neck counts twenty-one. The Claim shows both. Wills gives another reason for the ship's being there: it 'sent to sound the coastal waters' (p. 46) and was 'blown past Patani' (p. 67). The Story uses Borschberg's."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Borschberg; Wills.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Canton and Macao · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 44"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 45"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 46"
+            },
+            "citation": "John E. Wills, Jr., \"Maritime Europe and the Ming\", in John E. Wills, Jr. (ed.), *China and Maritime Europe, 1500–1800* (Cambridge: Cambridge University Press, 2010), ch. 1 (read pp. 40–41, 46, 53–58, 67–68).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C04",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Borschberg writes that Heemskerck and Grotius 'report favourably on the Chief Magistrate of Canton', who dispatched a eunuch to intervene in favour of the Dutch, and that the Portuguese acted swiftly to execute the captured men to 'thwart the success of official intervention'. A note says Grotius identifies 'Capado' as the chief magistrate of Canton. Wills writes that, according to the Ming Shi, one captive was questioned by the eunuch tax commissioner. These pages do not say whether the two eunuchs are one man. No Chinese record we have read says the magistrate acted.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "September 1601 · approximate"
+      },
+      "notes": "Quote: B02 p. 44, \"Heemskerk and Grotius report favourably on the Chief Magistrate of Canton. He dispatched a eunuch (capado) to intervene in favour of the Dutch. To thwart the success of official intervention, the Portuguese swiftly took action to execute the captured members of van Neck's crew.\" B02 p. 45 n. 67, \"Grotius identifies 'Capado' as the chief magistrate of Canton (p. 199)\". WIL p. 67, \"One of them, according to the Ming Shi, was questioned by the eunuch tax commissioner Li Dao.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: A Dutch report of a Chinese official's act. The name 'Li Dao' is Wills's p. 67; his p. 45 has a commissioner 'Li Feng' in another matter. The Claim leaves the name out."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Borschberg; Wills.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Canton · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 44"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 45 n. 67"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 67"
+            },
+            "citation": "John E. Wills, Jr., \"Maritime Europe and the Ming\", in John E. Wills, Jr. (ed.), *China and Maritime Europe, 1500–1800* (Cambridge: Cambridge University Press, 2010), ch. 1 (read pp. 40–41, 46, 53–58, 67–68).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C05",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Wills writes that in 1601 the first Dutch ship to appear in Chinese waters anchored near Macao, and that the Portuguese captured a party sent ashore and executed seventeen of the twenty Dutch captives. The Dutch probe, he writes, is noted in the Ming records, and, according to the Ming Shi, one captive was questioned by the eunuch tax commissioner. The Ming authorities did not conclude that the Portuguese presence at Macao would draw conflicts among foreigners to their coasts: 'Macao was controllable when necessary, and perhaps even of some use in controlling other foreigners'.",
+      "temporal": {
+        "precision": "year",
+        "label": "1601 · year"
+      },
+      "notes": "Quote: WIL p. 46, \"In 1601, when the first Dutch ship to appear in Chinese waters anchored near Macao, the Portuguese captured a party sent to sound the coastal waters and executed seventeen of the twenty Dutch captives. The Ming authorities might have concluded from this and the El Piñal episode that the Portuguese presence at Macao was likely to draw conflicts among foreigners to their coasts. They did not; Macao was controllable when necessary, and perhaps even of some use in controlling other foreigners. The Dutch probe is noted in Ming records\". WIL p. 67, \"That such a small disturbance should be noted in the Ming Shi should remind us that the relatively rich Chinese documentation of European relations in the decade 1600–1610 is a by-product of the elite's preoccupation with its struggles against the eunuch mine and tax commissioners\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: The one Chinese record in the Story, and it is about 1601 and Macao, not the strait in 1603. Wills's note 115 names his sources: Groeneveldt and Zhang Weihua."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Wills.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Macao · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 46"
+            },
+            "citation": "John E. Wills, Jr., \"Maritime Europe and the Ming\", in John E. Wills, Jr. (ed.), *China and Maritime Europe, 1500–1800* (Cambridge: Cambridge University Press, 2010), ch. 1 (read pp. 40–41, 46, 53–58, 67–68).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 67"
+            },
+            "citation": "John E. Wills, Jr., \"Maritime Europe and the Ming\", in John E. Wills, Jr. (ed.), *China and Maritime Europe, 1500–1800* (Cambridge: Cambridge University Press, 2010), ch. 1 (read pp. 40–41, 46, 53–58, 67–68).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C06",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Borschberg writes that Heemskerck's testimony, and a letter he received from Governor Albuquerque after the seizure, show that the atrocities against van Neck's men at Canton and Macao 'played a significant role in fuelling the anger of Heemskerk and his crew against the Portuguese', and that the attack was 'partially in revenge'. On 4 December 1602 Heemskerck's naval council decided to attack the Portuguese China fleet arriving from Macao. The decision, he writes, was 'reportedly inspired, along with the invitation of the Johor monarch, by news of the fate of van Neck's crew in Macao'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1601 to 1603 · approximate"
+      },
+      "notes": "Quote: B02 p. 45, \"it was particularly the atrocities committed against the members of Admiral van Neck's men in Canton and Macao that played a significant role in fuelling the anger of Heemskerk and his crew against the Portuguese. In this sense, the attack on the Sta. Catarina was partially in revenge\". B02 pp. 45 to 46, \"A decision cast by Heemskerk's naval council on 4 December 1602 fell in favour of attacking the Portuguese China fleet arriving from Macao. This decision was reportedly inspired, along with the invitation of the Johor monarch, by news of the fate of van Neck's crew in Macao.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Canton, Macao and Johor · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 45"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 45–46"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C07",
+      "claimClass": "Disputed",
+      "sensitive": false,
+      "wording": "Borschberg reports two explanations of why the Portuguese executed van Neck's men, and notes that Albuquerque's later letter does not support the first. Fruin and Boxer suggested it was retaliation for the Dutch's earlier attack on Portuguese targets at Tidore; he says Albuquerque's letter to Heemskerck does not support Fruin's position. Blussé 'rightly' dismisses that in favour of 'a more complex explanation focussing on the impact the Portuguese could expect in the event that the Dutch should successfully penetrate the China market'.",
+      "temporal": {
+        "precision": "year",
+        "label": "1601 · year"
+      },
+      "notes": "Quote: B02 pp. 44 to 45, \"It has been suggested by Fruin and Boxer that the execution of the Dutch sailors was in retaliation for their earlier attack on Portuguese targets in Tidore. Albuquerque's letter to Heemskerk does not support Fruin's position, and it is also rightly dismissed by Leonard Blussé in favour of a more complex explanation focussing on the impact the Portuguese could expect in the event that the Dutch should successfully penetrate the China market.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Two explanations of why Macao's Portuguese killed the Dutch. Borschberg sides with Blussé. Albuquerque's own regret is a third point, in JS-C42, and says how he spoke of it afterwards, not what moved those who ordered it. Blussé's own pages are not held."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Macao and Tidore · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 44–45"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C08",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "On learning that the King of Johor had opened his territory to the Dutch for trade, the Portuguese in Melaka sent an ambassador. The envoy told the king the Dutch were thieves and that, if he made peace with them, he could count on 'having the Portuguese as his arch-enemy'. The king replied that he had not experienced the Dutch in the ways described to him, that if the Portuguese had problems with the Dutch it was none of his business, and that the Portuguese had no business telling him what to do and were 'squatting on land that was rightfully his own'. Borschberg's note gives parallel accounts in Grotius and in Coolhaas. Shortly after, Portugal sent three warships and five pinnaces to the mouth of the Johor River as a punishment, and the armada is 'reported to have inflicted serious damage to coastal settlements and harassed the King's subjects'. In early December 1602 an envoy of the king, arriving from Patani, found Heemskerck near the island of Tioman and 'requested by letter of the King the assistance of the Dutch in dealing with the Portuguese menace'.",
+      "temporal": {
+        "precision": "year",
+        "label": "1602 · year"
+      },
+      "notes": "Quote: B02 p. 45, \"On learning that the King of Johor had opened his territory to the Dutch for trade, the Portuguese in Melaka dispatched an ambassador to Johor. [...] The King replied to the Melaka envoy that he had not experienced the Dutch in the ways described to him and that if the Portuguese had problems with the Dutch, it was none of his business. The Portuguese, the King further contended, had no business in telling him what he could do or not do, but on the contrary, should rather abide by his laws since they were squatting on land that was rightfully his own.\" \"Shortly after this diplomatic skirmish the Portuguese sent three warships and five pinnaces to the mouth of the Johor River as a punishment for the King's intransigence. The small Portuguese armada is reported to have inflicted serious damage to coastal settlements and harassed the King's subjects. It is at this stage, in early December 1602, that an envoy of the Johor King approached Heemskerk.\" Note 70, \"Parallel accounts are in ibid., p. 213, and Coolhaas\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: All Dutch sources. The king's reply is not in his words. Pinto reads the sultan differently (JS-C34)."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Johor and Melaka · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 45"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C09",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "The Santa Catarina was a Portuguese carrack, in the Portuguese word a nao ('great ship'), on her way from Macao to Melaka and on to Goa. According to the sources she weighed 700 last, which Borschberg puts at about 1,400 tonnes, and drew 32 feet. The leg from Macao to Melaka could be covered in about three weeks. Ships followed the old junk route, called at Tioman for fresh water, and passed through the Tebrau Straits, around Bintan and the Riau Archipelago, or directly through the Straits of Singapore.",
+      "temporal": {
+        "precision": "year",
+        "label": "1603 · year"
+      },
+      "notes": "Quote: B02 p. 34, \"The Sta. Catarina is described as a carrack on its way from Macao to Melaka and on to Goa.\" B02 p. 35 and n. 16, \"the Sta. Catarina can be classified as a late sixteenth-century Portuguese nao. According to extant sources, it is clear that the Sta. Catarina weighed 700 last and pulled a draught of 32 feet\"; \"The Portuguese name nao should be translated into English as 'great ship', but in early-modern as well as modern sources, the term 'carrack' is often applied\"; \"A weight of 700 last is equivalent to about 1,400 tonnes\". B02 p. 36, \"The leg between Macao and Melaka could be covered in approximately three weeks.\"; \"Ships usually called on Tioman in order to replenish fresh water reserves.\"; \"directly through the Straits of Singapore\".\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Macao to Melaka and Goa · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 34"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 35, n. 16"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 36"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C10",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "The sources say the Santa Catarina carried approximately seven hundred soldados, 'together with between eighty and one hundred women, children and an unspecified number of merchants'. Borschberg's note says soldados can be understood as 'men eligible to bear arms', as soldiers, or 'just simply as unmarried men'. He writes that on such ships the officers were Portuguese and the sailors and soldiers of other peoples. On Carletti's own vessel on the run from Macao to Melaka the sailors were 'chiefly' Arabs, Indians, Turks and Bengalis. The ethnicity of the merchants, Borschberg writes, 'is not disclosed'.",
+      "temporal": {
+        "precision": "year",
+        "label": "1603 · year"
+      },
+      "notes": "Quote: B02 p. 34 and n. 11, \"approximately seven hundred soldados, together with between eighty and one hundred women, children and an unspecified number of merchants\"; \"The term soldados can be understood as 'men eligible to bear arms' (translated into German as wehrhafte Männer, Grotius, DJP, p. 377), 'soldiers' or just simply as 'unmarried men'.\" B02 p. 42, \"According to Carletti, who sailed on the annual run from Macao to Melaka, the key officers on his vessel were Portuguese, while the sailors consisted chiefly of Arabs, Indians, Turks and Bengalis. In contrast to the soldiers, the ethnicity of the merchants — European, mestiço, or Asian — is not disclosed.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Carletti's ship was another ship. The Claim says so."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Macao to Melaka · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 34, n. 11"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 42"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C11",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Levinus Hulsius listed the cargo as 1,200 bales of raw Chinese silk; chests filled with coloured damask, atlas (a type of polished silk), taffetas and silk; large amounts of gold thread; cloth woven with gold thread; silk bedcovers; linen and cotton cloth; thirty last (about sixty tonnes) of porcelain; sugar, spices, gum and musk; wooden beds and boxes; and 'a thousand other things, that are produced in China'. A Dutch pamphlet of 1604 calls one item, a 'royal throne' inlaid with precious stones, 'a wonder'. Padre Fernão Guerreiro of Macao called the cargo 'one of the richest for many years'.",
+      "temporal": {
+        "precision": "year",
+        "label": "1603 · year"
+      },
+      "notes": "Quote: B02 p. 38, \"1,200 bales of raw Chinese silk; chests filled with coloured damask, atlas (a type of polished silk), tafettas and silk; large amounts of gold thread or spun gold; cloth woven with gold thread; robes and bed canopies spun with gold; silk bedcovers and bedspreads; linen and cotton cloth, thirty last (approximately sixty tonnes) of porcelain comprising dishes 'of every sort and kind'; substantial quantities of sugar, spices, gum, musk (also known as bisem); wooden beds and boxes, some of them beautifully ornate with gold; and a 'thousand other things, that are produced in China'.\"; \"One special item of the Sta. Catarina's cargo is described as a 'royal throne' that was inlayed with precious stones; Corte … Beschryvinghe labels it 'a wonder'.\" B02 p. 32, \"In the words of a contemporary, Padre Fernão Guerreiro of Macao, the cargo of the Sta. Catarina was 'one of the richest for many years'.\" B02 p. 32 n. 4, the pamphlet printed at Middelburg, 1604.\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Guerreiro is reached through Boxer and Botelho e Sousa (n. 3). Beside JS-C12 it is a small both-sides: Macao's priest says rich, Borschberg says ordinary."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "China and Macao · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 38"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 32"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 32 n. 4"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C12",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Borschberg writes that a comparison of the Santa Catarina's cargo with the freight of other ships leaving the south China coast at the turn of the seventeenth century 'reveals nothing out of the ordinary'; her load is 'almost identical' to a list of marketable goods compiled by António de Morga. He thinks 'it can be safely assumed that the large silk load of the Sta. Catarina was not destined for further export to Europe, but was to be sold in Portugal's Asian markets, such as Melaka or Goa'.",
+      "temporal": {
+        "precision": "year",
+        "label": "1603 · year"
+      },
+      "notes": "Quote: B02 p. 38, \"a comparison of the Sta. Catarina's cargo with the freight carried by other vessels departing from the Southern Chinese coast at the turn of the seventeenth century reveals nothing out of the ordinary. In fact, the Sta. Catarina's load is almost identical to the list of marketable goods compiled by the Spanish historian and politician, António de Morga\". B02 p. 39, \"it can be safely assumed that the large silk load of the Sta. Catarina was not destined for further export to Europe, but was to be sold in Portugal's Asian markets, such as Melaka or Goa.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Macao, Melaka and Goa · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 38"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 39"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C13",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "By the late sixteenth century the right to organise the voyage from Macao to Melaka was sold or leased to a captain-major, who took money from other merchants or let out space on the vessel. Borschberg writes it is certain the Santa Catarina was such a private venture, and that the merchants were the owners of the cargo. Sailors and soldiers also stored private goods on board, called caixas de liberdade, and many 'fatally overloaded the vessel, or even cluttered the deck to the extent that the ship could not be manoeuvred properly'.",
+      "temporal": {
+        "precision": "year",
+        "label": "1603 · year"
+      },
+      "notes": "Quote: B02 p. 42, \"the right to organise the voyage-venture was either sold or leased to a so-called capitão-mór (captain-major)\"; \"It is certain that the Sta. Catarina represented such a private venture under the Portuguese crown, as it is reported that the merchants were the owners of the cargo on board the Sta. Catarina.\" B02 p. 43, \"sailors and soldiers customarily stored their private 'luggage' on board, commonly known as caixas de liberdade\"; \"many tended to flout the rules and fatally overloaded the vessel, or even cluttered the deck to the extent that the ship could not be manoeuvred properly\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Macao to Melaka · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 42"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 43"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C14",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": true,
+      "wording": "Borschberg writes that 'the presence of one hundred women and probably also children on board' the Santa Catarina 'is indicative of two possible scenarios'. In the first, because skilled sailors were scarce, the Portuguese authorities regularly made exceptions so that Asians could bring their wives, concubines and children on board. In the second, the presence of women and possibly children 'can also be taken as evidence that the Portuguese were actively involved in shipping human cargo out of China'. Of this second reading he makes two points. One is a debt (p. 43): it was common for vessels leaving China to carry emigrants, and such 'passengers' 'would have indentured themselves for the price of the voyage'. The other is a sale (p. 44): the case 'could very well provide concrete evidence that the Portuguese seized, purchased and sold women and children for the Macao élite and also shipped them to other destinations in Asia', and 'one may perhaps safely assume' that these young and female 'units of human cargo' 'were destined to be sold as concubines or slaves in Melaka'. He names no woman and no buyer.",
+      "temporal": {
+        "precision": "year",
+        "label": "1603 · year"
+      },
+      "notes": "Quote: B02 p. 43, \"The presence of one hundred women and probably also children on board the Sta. Catarina, however, is indicative of two possible scenarios. First, in view of the severe shortage of skilled personnel to man the vessels, the Portuguese authorities regularly made exceptions so that Asians could bring their wives, concubines and children on board.\"; \"Second, the presence of women and possibly children can also be taken as evidence that the Portuguese were actively involved in shipping human cargo out of China. It was common practice for vessels departing from China to carry emigrants to other destinations in Asia. These 'passengers' would have indentured themselves for the price of the voyage.\" B02 p. 44, \"the case of the Sta. Catarina could very well provide concrete evidence that the Portuguese seized, purchased and sold women and children for the Macao élite and also shipped them to other destinations in Asia. One may perhaps safely assume that these young and female 'units of human cargo' were destined to be sold as concubines or slaves in Melaka, as the Portuguese did with captured peoples from other parts of island Southeast Asia.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Both readings are one scholar's. The second is hedged ('could very well', 'perhaps safely'). 'Slaves' appears only in the last, hedged sentence, and the Story quotes that sentence whole. The page's own notes: n. 63 (Blussé, on emigrant passengers) and n. 65 (Fok; Tiele; Meilink-Roelofsz; Carletti's price of a child)."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "China and Melaka · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 43"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 44"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C15",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": true,
+      "wording": "Tatiana Seijas, writing on the Portuguese slave trade to Spanish Manila, writes that VOC records 'provide some glimpses of the trade's volume. For instance, the Santa Catarina had \"100 women\" on board when it was captured by the Dutch in 1603.' Her note reports Borschberg's second reading, that the records can 'be taken as evidence that the Portuguese were actively involved in shipping human cargo out of China' to sell in Macao and 'other destinations in Asia', and cites his page 43. It does not give his first reading.",
+      "temporal": {
+        "precision": "year",
+        "label": "1603 · year"
+      },
+      "notes": "Quote: SEI p. 23, \"VOC records, however, provide some glimpses of the trade's volume. For instance, the Santa Catarina had '100 women' on board when it was captured by the Dutch in 1603.\" SEI p. 34 n. 45, \"According to historian Peter Borschberg, these records can 'be taken as evidence that the Portuguese were actively involved in shipping human cargo out of China' to sell in Macao and 'other destinations in Asia'; see Borschberg, 'The Seizure of the Sta. Catarina Revisited', 43.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Seijas is not a second witness. She cites Borschberg, and takes his second reading only."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Seijas.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Macao and Manila · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 23"
+            },
+            "citation": "Tatiana Seijas, \"The Portuguese Slave Trade to Spanish Manila: 1580–1640\", *Itinerario* 32:1 (2008), 19–38 (read pp. 19–26 and p. 34 n. 45; pp. 21, 23, 24 on the page image).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 34 n. 45"
+            },
+            "citation": "Tatiana Seijas, \"The Portuguese Slave Trade to Spanish Manila: 1580–1640\", *Itinerario* 32:1 (2008), 19–38 (read pp. 19–26 and p. 34 n. 45; pp. 21, 23, 24 on the page image).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C16",
+      "claimClass": "Supported fact",
+      "sensitive": true,
+      "wording": "Borschberg writes that officials in the late Ming period 'were aware and seriously concerned that the Portuguese were engaged in slave trading and kidnapping, and periodically intervened in the hope of stopping it. The fate of the victims, however, was not known to them with any degree of certainty.'",
+      "temporal": {
+        "precision": "approximate",
+        "label": "late Ming · approximate"
+      },
+      "notes": "Quote: B02 p. 43 to p. 44, \"Also, officials in the late Ming period were aware and seriously concerned that the Portuguese were engaged in slave trading and kidnapping, and periodically intervened in the hope of stopping it. The fate of the victims, however, was not known to them with any degree of certainty.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: No note is on this sentence. The Fok quotation that follows has note 64. The Story gives only Borschberg's sentence."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "China · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 43–44"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C17",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Residents of Tioman told Heemskerck that a Portuguese carrack had just passed on 18 February 1603. He ignored this until he received more concrete information from the crew of a Johorean prahu, who reported a carrack a few days before on the open sea. They invited him to anticipate the arrival of the Portuguese China fleet near the mouth of the Johor River. The Dutch were informed that ships passing through the Straits of Singapore 'would need to \"sail very close to shore\"', so this was a better place to intercept them than the open sea around Tioman. Heemskerck exchanged men with the Johoreans as a surety and kept the king's emissary on his ship as a hostage. Borschberg writes that the king's invitation 'could have very well been a Johorean intrigue, or indeed, a Portuguese trap'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "February 1603 · approximate"
+      },
+      "notes": "Quote: B02 p. 46, \"Apparently Heemskerk was tipped off by residents of Tioman that a Portuguese carrack had just passed by on 18 February 1603. Heemskerk ignored this information until he received additional concrete information from the crew of a Johorean prahu. They reported to have seen a carrack just a few days earlier on the open sea. The crew invited Heemskerk and the vessels under his command to anticipate the arrival of the Portuguese China fleet near the mouth of the Johor River. The Dutch were informed that since ships passing through the Straits of Singapore would need to 'sail very close to shore', this location was much better suited\"; \"Heemskerk exchanged men with the Johoreans as a surety\"; \"The invitation of the King could have very well been a Johorean intrigue, or indeed, a Portuguese trap. Heemskerk kept the emissary of the Johor monarch on board his ship as a hostage.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "water",
+        "whereLabel": "Singapore Strait, off the mouth of the Johor River · open water",
+        "precisionLabel": "open water",
+        "placeIds": [
+          "e-singapore-strait-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 46"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C18",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Heemskerck's vessels arrived at the mouth of the Johor River on 24 February 1603. The Dutch learnt that the first carrack, which had escaped them off Tioman, had already passed through the Straits of Singapore some five days earlier. The next morning, 25 February, the Santa Catarina was spotted lying at anchor.",
+      "temporal": {
+        "precision": "exact",
+        "label": "24 to 25 February 1603 · exact"
+      },
+      "notes": "Quote: B02 p. 46, \"Heemskerk's vessels arrived at the mouth of the Johor River on 24 February 1603. The Dutch learnt that the first carrack that escaped their attention off the coast of Tioman had already passed through the Straits of Singapore some five days earlier. To Heemskerk's great fortune, the Sta. Catarina was spotted lying at anchor the following morning, 25 February.\" B02 p. 34, \"On 25 February 1603\". B18 p. 312, \"on 25 February 1603, to be precise\".\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high"
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Borschberg; Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "water",
+        "whereLabel": "Singapore Strait, off the mouth of the Johor River · open water",
+        "precisionLabel": "open water",
+        "placeIds": [
+          "e-singapore-strait-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 46"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 34"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 312"
+            },
+            "citation": "Peter Borschberg, \"A Portuguese-Dutch Naval Battle in the Johor River Estuary and the Liberation of Johor Lama in 1603\", ch. 15 of Kwa Chong Guan and Peter Borschberg (eds.), *Studying Singapore Before 1800* (Singapore: NUS Press), pp. 309-324 (read pp. 309 to 318; the volume's year, 2018, is from the publisher's record and is not printed on the file we hold).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C19",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "The Santa Catarina was taken under fire in an exchange that, according to the reports, began after sunrise and lasted for most of the daylight hours. The Dutch fired cannon through her sails, which Borschberg calls 'a well-chosen strategy because it immobilised the vessel, yet spared the cargo from serious damage'.",
+      "temporal": {
+        "precision": "exact",
+        "label": "25 February 1603 · exact"
+      },
+      "notes": "Quote: B02 p. 47, \"taken under fire in an exchange that reportedly began after sunrise and lasted for most of the daylight hours. The Dutch hurled cannon fire through the Sta. Catarina's sails, a well-chosen strategy because it immobilised the vessel, yet spared the cargo from serious damage.\"\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "No place named · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 47"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C20",
+      "claimClass": "Supported fact",
+      "sensitive": true,
+      "wording": "Borschberg writes that Portuguese reports of the fight 'claim that the efforts of the soldiers on board the Sta. Catarina were seriously hampered by the presence of women and other non-military personnel, such as, for example, the merchants and children on board the ship'. In a letter of 9 March 1603 Governor Fernão d'Albuquerque, in defence of the soldiers, 'conceded that the presence of so many women, merchants and other \"useless persons\" on the ship seriously hampered the efforts at counter-attack, explaining that their presence in such \"emergencies\" was a serious \"impediment\"'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "25 February to 9 March 1603 · approximate"
+      },
+      "notes": "Quote: B02 p. 47, \"Portuguese reports touching on the incident claim that the efforts of the soldiers on board the Sta. Catarina were seriously hampered by the presence of women and other non-military personnel, such as, for example, the merchants and children on board the ship.\" B02 pp. 48 to 49, \"In defence of the soldiers on board, Albuquerque conceded that the presence of so many women, merchants and other 'useless persons' on the ship seriously hampered the efforts at counter-attack, explaining that their presence in such 'emergencies' was a serious 'impediment'.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "No place named · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 47"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 48–49"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C21",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "As evening fell the Santa Catarina had been badly damaged and was leaking dangerously. She was 'apparently drifting toward rocky shores or a shoal'. Borschberg writes that the waters were dotted with reefs that appeared at low tide, and that, given the strong current through the Straits, she was likely drifting off the eastern coast of the main island of Singapore, 'perhaps near one of the reefs that now sit under reclaimed land around present-day Tanah Merah'. Captain Sebastião Serrão and his crew, 'now counting seventy casualties', surrendered by showing the white flag. Ship and cargo would be forfeited 'in return for their lives and unimpeded passage to Melaka'.",
+      "temporal": {
+        "precision": "exact",
+        "label": "25 February 1603 · exact"
+      },
+      "notes": "Quote: B02 p. 48, \"As evening fell, the Sta. Catarina had been badly damaged after several hits by cannon fire, and was leaking dangerously. The ship was apparently drifting toward rocky shores or a shoal. [...] it is likely that the Sta. Catarina was drifting off the eastern coast of the main island of Singapore, perhaps near one of the reefs that now sit under reclaimed land around present-day Tanah Merah. [...] The Portuguese Captain Serrão and his crew, now counting seventy casualties, surrendered by showing the white flag. Heemskerk then dispatched a sloop to the captain and crew of the besieged carrack. Ship and cargo would be forfeited in return for their lives and unimpeded passage to Melaka.\"\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: 'Likely' and 'perhaps' are Borschberg's. The drift is his inference from the currents."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "water",
+        "whereLabel": "Singapore Strait, off the mouth of the Johor River · open water",
+        "precisionLabel": "open water",
+        "placeIds": [
+          "e-singapore-strait-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 48"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C22",
+      "claimClass": "Disputed",
+      "sensitive": false,
+      "wording": "Borschberg writes that the Dutch authors emphasise that throughout the hostilities a member of the Johor royal family was on board Heemskerck's flagship. The de Bry and Valentijn accounts name Raja Bongsu. Grotius claims that it was the king himself. According to a petition of Heemskerck to the States-General, cited by van Ittersum, the king was on board the Witte Leeuw 'together with Johorean orang kaya'. 'Considerable significance is attached to this personal presence': it enables Grotius to argue that the Portuguese were despoiled by the Dutch 'under the direct auspices of the Johor monarch as allies in his just public war against Portugal'. Portuguese sources confirm that 'a Chinese junk was captured by Heemskerk's Johorean allies'.",
+      "temporal": {
+        "precision": "exact",
+        "label": "25 February 1603 · exact"
+      },
+      "notes": "Quote: B02 p. 47, \"The Dutch authors emphasise that throughout the hostilities, a member of the Johor royal family was on board Heemskerk's flagship. Johann Theodore and Johann Israel de Bry's Indiæ Orientalis Pars Octava and François Valentijn's key work Oud en Nieuw Oost-Indiën both identify the presence of Raja Bongsu, while Grotius claims that it was the Johor King himself.\"; \"Additional evidence deriving from Portuguese sources confirms that a Chinese junk was captured by Heemskerk's Johorean allies.\" B02 p. 48, \"it follows that the King was on board Heemskerk's flagship, the Witte Leeuw, together with Johorean orang kaya. Considerable significance is attached to this personal presence. It enables Grotius, amongst other things, to advance the claim that the Portuguese were despoiled by the Dutch under the direct auspices of the Johor monarch as allies in his just public war against Portugal.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Dutch sources only. The Portuguese letters name both the king and Raja Bongsu (JS-C23)."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Johor · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 47"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 48"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C23",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "At least one junk apparently sailed as part of the Portuguese convoy. It was said to belong to André Furtado de Mendonça, and Heemskerck's Johorean allies captured it. It carried supplies, a Portuguese pilot, a Catholic priest and 'many Christians'. Albuquerque, writing on 9 March 1603, called it 'the junk from China', captured by 'the Malays', and asked Heemskerck to intervene with the King of Johor and Raja Bongsu for the release of the hostages taken. In a second letter, of 26 March, he said the hostages were still held, asked for the release of Portuguese subjects and 'other Christians' held prisoner 'under the pretext of peace', and declined to demand restitution, because 'the booty had already been divided among the [Johorean] soldiers'. He sent two Portuguese envoys, Philip Lobo and Peter Mascarenas. Borschberg writes: 'Nothing is said about the subsequent fate of the Portuguese hostages held.' The pages do not say who owned or crewed the junk.",
+      "temporal": {
+        "precision": "exact",
+        "label": "9 to 26 March 1603 · exact"
+      },
+      "notes": "Quote: B02 p. 34, \"At least one junk, said to belong to André Furtado de Mendonça, apparently sailed as part of the convoy, and this vessel was captured by Heemskerk's Johorean allies. It is known that, apart from supplies, this junk also carried on board a Portuguese pilot, a Catholic priest and 'many Christians'.\" B02 p. 47, \"a Chinese junk was captured by Heemskerk's Johorean allies\". B02 p. 49, \"Referring to the 'junk from China' that had been captured during the hostilities by 'the Malays', he asked Heemskerk to intervene with the King of Johor and Raja Bongsu\"; \"From a second letter of Albuquerque, dated 26 March 1603, it transpires that the said hostages held by the Johoreans had still not been released.\"; \"'under the pretext of peace'\"; \"'the booty had already been divided among the [Johorean] soldiers'\"; \"Nothing is said about the subsequent fate of the Portuguese hostages held.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: 'Chinese junk' (p. 47) and Furtado's junk with a Portuguese pilot and priest (p. 34): the same boat or two, the pages do not say."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Johor · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 34"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 47"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 49"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C24",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Heemskerck 'fulfilled his end of the surrender conditions and brought all survivors to Melaka'. As a precaution he kept some important Portuguese prisoners on board, among them the priest Fray António and Captain Sebastião Serrão. There followed an exchange of letters between Heemskerck, anchored at an island off the coast of Melaka, and the Portuguese authorities on shore. A letter dated 9 March 1603, drafted by the city scribe Paulo Mendes de Vasconcelos and co-signed by members of Melaka's city council, 'thanked Heemskerk for keeping good faith'. It conceded that the Dutch were extremely fortunate to meet this richly laden vessel from China, and that she had fallen into their hands as a result of a 'secret and unknown judgement of God'. Fernão d'Albuquerque was Captain and Governor of Melaka.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "March 1603 · approximate"
+      },
+      "notes": "Quote: B02 p. 48, \"Heemskerk fulfilled his end of the surrender conditions and brought all survivors to Melaka. In what appears to be a matter of precaution, he retained on board his vessel a number of important Portuguese prisoners, including the Catholic priest, Fray António, and Sebastião Serrão, Captain of the ill-fated Sta. Catarina. There followed an exchange of letters between Heemskerk, safely anchored on an 'island off the coast of Melaka' [...] and the Portuguese authorities on shore. A letter drafted by the city scribe Paulo Mendes de Vasconcelos dated 9 March 1603 and co-signed by members of Melaka's city council followed protocol and in a plain, straightforward tone thanked Heemskerk for keeping good faith. The letter also concedes to the Dutch that they were extremely fortunate to encounter this richly laden vessel from China, and that it had fallen into their hands as a result of a 'secret and unknown judgement of God.'\" B02 p. 45, \"Fernão d'Albuquerque, Captain and Governor of Melaka\".\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Melaka · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 48"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 45"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C25",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "In a letter of 24 March 1603, which Johann Theodor de Bry printed, Captain Serrão, 'a casado of Goa', thanked Heemskerck. Borschberg calls it 'perhaps the most moving letter'. Serrão had lost everything: all he owned was the clothes he was wearing, and even those had been virtually torn to shreds in the fight. He asked Heemskerck to send him 'a piece of felt' from which he could sew new clothes, and would take it as alms.",
+      "temporal": {
+        "precision": "exact",
+        "label": "24 March 1603 · exact"
+      },
+      "notes": "Quote: B02 p. 49, \"Perhaps the most moving letter reproduced by Johann Theodor de Bry is dated 24 March 1603 and is written by Sebastião Serrão, the Captain of the Sta. Catarina and a casado of Goa. [...] The financially broken Captain humbly requested Heemskerk to send him 'a piece of felt' from which he could sew for himself new clothes. He would take this not only as a gesture of friendship, but as alms and in memory of the\" (continues on p. 50, \"miserable condition in which he had been captured and later set free\").\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: The page paraphrases the letter. Only 'a piece of felt' is quoted from Serrão. A casado is a married man (B02 p. 34 n. 11)."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "No place named · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 49–50"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C26",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Borschberg sets out four possible bases for title to the prize, or a share of it. If the attack on and seizure of the Santa Catarina was an act of war, the booty would fall to the sovereign party on whose behalf the war was being waged. Apart from the State of Holland, the prize could also have been claimed by the King of Johor. A third consideration was that the booty belonged to the company in whose employ Heemskerck stood; since he had been equipped by a voorcompagnie that was merged into the VOC in 1602, it was argued that, as its legal successor, the VOC should have the prize. Finally, the question was raised whether the prize belonged to 'the actual agents of the battle, i.e. to Heemskerk and his crew'. Some parties did put in claims: the Admiralty Boards of Enkuysen and Hoorn petitioned for 30,000 guilders, and the crew's portion was raised after petitions. His pages do not say that Holland, Johor or the VOC each filed one. Pinto's note calls the capture 'an issue that has been debated in various works at the time and is still debated', especially in the discussion of the freedom of the seas started by Grotius.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1604 to 1606 · approximate"
+      },
+      "notes": "Quote: B02 p. 56, \"if the attack on and seizure of the Sta. Catarina was an act of war, then such booty would fall to the sovereign party on whose behalf war was being waged. Apart from the State of Holland (the Generality was not the seat of Dutch republican sovereignty at the time), the prize could have also been claimed by the King of Johor.\" B02 p. 57, \"A third consideration was that the booty belonged to the company in whose employ Heemskerk stood at the time of the incident. [...] As its legal successor, it was argued that the prize should therefore fall to the VOC. Finally, the question was also raised as to whether the prize of the Sta. Catarina belonged to the actual agents of the battle, i.e. to Heemskerk and his crew.\" PIN p. 107 n. 77, \"An issue that has been debated in various works at the time and is still debated, especially with regard to the famous theoretical discussion about the freedom of the seas started by Hugo Grotius.\" B02 p. 56, \"The Admiralty Boards of Enkuysen and Hoorn petitioned for a sum of 30,000 Guilders\". B02 p. 57, \"after successful petitioning, the portion of profits allocated to Heemskerk's crew was initially raised to 98,000 Guilders\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Borschberg; Pinto.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "The Netherlands and Johor · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 56"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 57"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 107 n. 77"
+            },
+            "citation": "Paulo Jorge de Sousa Pinto, *The Portuguese and the Straits of Melaka, 1575-1619: Power, Trade and Diplomacy* (Singapore: NUS Press and the Malaysian Branch of the Royal Asiatic Society, 2012), ch. 3, \"Melaka and the Geopolitics of the Straits\", pp. 79-122 (read pp. 106 to 108).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C27",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Borschberg writes that Grotius, in his defence De Jure Praedae, had 'no doubt in his mind that the Sta. Catarina was taken as a prize in a just war': 'if a public war, then on behalf of Holland or the King of Johor; if a private war, on behalf of the company who acted with extended powers granted by the sovereign state'. Grotius claimed that the prize seized in the King's just war could have been ceded to Heemskerck by some treaty or other formal arrangement, but 'remained – perhaps deliberately – vague' as to whether one was entered into. Borschberg writes that 'nowhere in the documents consulted has this option been taken into consideration — not even by Fruin'. He calls Grotius 'the twenty-one-year-old lawyer and humanist' who, when the prize was sold, asked who 'did not marvel at the wealth revealed'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1604 to 1606 · approximate"
+      },
+      "notes": "Quote: B02 p. 56, \"Grotius claimed in his De Jure Prædæ that the prize seized in the King's just war against Portugal could have been ceded to Heemskerk by some treaty or other formal arrangement, but he remained – perhaps deliberately – vague as to whether such a treaty or arrangement was ever entered into.\" B02 p. 57, \"There is no doubt in his mind that the Sta. Catarina was taken as a prize in a just war. If a public war, then on behalf of Holland or the King of Johor; if a private war, on behalf of the company who acted with extended powers granted by the sovereign state.\"; \"In fact, nowhere in the documents consulted has this option been taken into consideration — not even by Fruin\". B02 p. 31, \"who did not marvel at the wealth revealed?\"; \"the twenty-one-year-old lawyer and humanist Hugo Grotius\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: The page says the option has not been considered in the documents he consulted. His note 124 adds that a division-of-booty agreement was struck between Matelieff and the king in May 1606 for the attack on Melaka."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "The Netherlands and Johor · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 56"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 57"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 31"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C28",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Borschberg writes that the Dutch case for the seizure as 'a legitimate act of war, in retaliation for provocations by the Portuguese on Dutch commercial interests and on the grounds that Portuguese subjects served the same Habsburg monarch who not only ruled as King Philip II of Portugal, but simultaneously as Philip III of Spain', is 'reflected, among other documents, in the official verdict of the Amsterdam Admiralty Board of 9 September, 1604'.",
+      "temporal": {
+        "precision": "exact",
+        "label": "9 September 1604 · exact"
+      },
+      "notes": "Quote: B02 p. 56, \"This set the ground for justifying the seizure of the Sta. Catarina as a legitimate act of war, in retaliation for provocations by the Portuguese on Dutch commercial interests and on the grounds that Portuguese subjects served the same Habsburg monarch who not only ruled as King Philip II of Portugal, but simultaneously as Philip III of Spain. This line of reasoning is reflected, among other documents, in the official verdict of the Amsterdam Admiralty Board of 9 September, 1604.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium"
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Amsterdam · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 56"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C29",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "The auction of the Santa Catarina's cargo raised a gross 3,356,172 guilders, 'considerably less than the initial estimates of six million Ducats'. Borschberg's first pages give it as 'approximately 3.5 million Guilders'. The sale of her silk alone yielded 'in excess of two million Guilders', and textiles were more than 60 per cent of gross sales receipts. Deducted were 33,600 guilders on the goods unsold, 1,476,923 for unspecified expenses and 450,000 for the Admiralty boards' conventional share. The crew's portion was first raised to 98,000 guilders and later increased to 123,380. Heemskerck's own share is given as 31,000 and as 31,500.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1604 to 1606 · approximate"
+      },
+      "notes": "Quote: B02 p. 57, \"The auction yielded a gross revenue of 3,356,172 Guilders, considerably less than the initial estimates of six million Ducats.\"; \"the portion of profits allocated to Heemskerk's crew was initially raised to 98,000 Guilders, and later increased to 123,380 Guilders\". B02 p. 58, \"Deducted from the total proceeds of just over 3.3 million were a tax of 33,600 Guilders on the goods unsold, 1,476,923 Guilders for unspecified expenses and 450,000 Guilders for the gerechtichheit van het land.\" B02 p. 39, \"the sale of the Sta. Catarina's silk alone yielded a gross revenue in excess of two million Guilders\"; \"The revenue from the sale of the Sta. Catarina's textiles represents more than 60 per cent of gross sales receipts.\" B02 p. 35, \"approximately 3.5 million Guilders\". B02 p. 56, \"450,000 Guilders, representing a share of just slightly in excess of the conventional twenty percent\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Three figures for one sale (3.5 million, 3,356,172, 'just over 3.3 million'); the exact one is used. Silk, not textiles, is on p. 57 ('the bulk of the proceeds stemmed from the sale of silk'); the 60 per cent is on textiles (p. 39). Only the 450,000 'share' of the Admiralty boards is used; the 31,000 and 31,500 are not used."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "The Netherlands · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 57"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 58"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 39"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 35"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 56"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C30",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Borschberg writes that the sum the cargo yielded at auction 'was roughly equivalent to one-half of the young VOC's capital base and was more than double that of the Honourable English East India Company'. In his later chapter he gives the same comparison, with 'three and a half million florins'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1604 to 1606 · approximate"
+      },
+      "notes": "Quote: B02 p. 35, \"At that time, this sum was roughly equivalent to one-half of the young VOC's capital base and was more than double that of the Honourable English East India Company.\" B18 p. 312, \"at a public auction it raised the sum of three and a half million florins. At the time, this was equivalent to approximately half of the subscription capital of the Dutch East India Company (VOC) and more than double the capital base of its English counterpart\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: One author's comparison, twice. Not two witnesses."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Borschberg; Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "The Netherlands and England · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 35"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 312"
+            },
+            "citation": "Peter Borschberg, \"A Portuguese-Dutch Naval Battle in the Johor River Estuary and the Liberation of Johor Lama in 1603\", ch. 15 of Kwa Chong Guan and Peter Borschberg (eds.), *Studying Singapore Before 1800* (Singapore: NUS Press), pp. 309-324 (read pp. 309 to 318; the volume's year, 2018, is from the publisher's record and is not printed on the file we hold).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C32",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Borschberg writes that, as Boxer notes, 'losses incurred as a result of the Sta. Catarina's seizure alone amounted to one conto de ouro or one million Cruzados'. This, together with the despoliation of several other vessels in 1605, 'cast the heavily indebted merchant community of Macao into financial calamity from which they made a surprising rebound in the following years'. 'Still, persistent plundering by the Dutch virtually cut Macao off from the rest of the Portuguese Empire in Subcontinental India and Europe, and drove the merchants of the enclave into ever greater dependency on their trade with China and Japan.' His note cites Roderich Ptak for this. Jacques de Coutre, in the note, puts the value of the cargo at 'two million de ouro'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1603 to 1605 · approximate"
+      },
+      "notes": "Quote: B02 p. 50 and nn. 92, 93, \"Boxer notes that losses incurred as a result of the Sta. Catarina's seizure alone amounted to one conto de ouro or one million Cruzados. This, together with the despoliation of several other vessels in 1605, cast the heavily indebted merchant community of Macao into financial calamity from which they made a surprising rebound in the following years. Still, persistent plundering by the Dutch virtually cut Macao off from the rest of the Portuguese Empire in Subcontinental India and Europe, and drove the merchants of the enclave into ever greater dependency on their trade with China and Japan.\" B18 p. 312, \"a serious blow to the merchants of Macau, who as a result of this loss became steeped in losses to the sum of one conto de ouro, or one million cruzados\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Boxer and Ptak reach us through Borschberg. No Macao merchant's own word is in any Source."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Borschberg; Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Macao · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 50, nn. 92, 93"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 312"
+            },
+            "citation": "Peter Borschberg, \"A Portuguese-Dutch Naval Battle in the Johor River Estuary and the Liberation of Johor Lama in 1603\", ch. 15 of Kwa Chong Guan and Peter Borschberg (eds.), *Studying Singapore Before 1800* (Singapore: NUS Press), pp. 309-324 (read pp. 309 to 318; the volume's year, 2018, is from the publisher's record and is not printed on the file we hold).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C33",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "In October 1603 a Portuguese naval squadron blockaded the Johor River estuary. Borschberg writes that it was meant, first, to impose a blockade in punishment for Johor's co-operation with the Dutch and 'specifically also for their active support lent to Heemskerk during the Sta. Catarina incident', and second, to guard carracks arriving from Japan, China and Makassar. According to the testimony of David van Lochum, Johor Lama had come under the direct control of the Portuguese. While the Portuguese vessels were in the river they disrupted direct trade between the sea and Johor's riverine towns, including the capital, Batu Sawar, 'located about 36 kilometres upstream'. A letter 'written in the Malay language' by King 'Ala'ud-din, with a Dutch translation by the factor Jacob Buijs, asked the Dutch vice-admiral Jacob Pietersz to do all in his power to deliver Johor from the blockade. From 6 to 11 October Pietersz's three ships and Johor's fleet fought the Portuguese, who fled, and the king could 'bring Johor Lama back under his control'. Borschberg's article of 2002 (p. 52) has Batu Sawar besieged and relieved. The two do not agree on the town, and the Claim follows the later chapter.",
+      "temporal": {
+        "precision": "exact",
+        "label": "6 to 11 October 1603 · exact"
+      },
+      "notes": "Quote: B18 p. 311, \"the armed engagements that took place from 6 to 11 October 1603, between three ships under the immediate command Dutch Vice-Admiral Jacob Pietersz van Enkhuisen, and the Portuguese naval squadron under Captain Estêvão Teixeira de Matos.\" B18 p. 314, \"First, it imposed a blockade in punishment for Johorean co-operation with the Dutch, and specifically also for their active support lent to Heemskerk during the Sta. Catarina incident\"; \"Second, the Portuguese squadron was instructed to await the arrival of Portuguese carracks from Japan, China and Makassar\". B18 p. 316, \"arrived with a letter written in the Malay language and accompanied by a translation into Dutch prepared by Buijs. In his letter, King 'Ala'ud-din exhorted the vice-admiral to do all in his powers to deliver Johor from\" (continues p. 317, \"the blockade\"). B18 p. 318, \"the Lusitanian mariners quickly hoisted sail and fled.\" B18 p. 311, \"According to this testimony, Johor Lama had come under the direct control of the Portuguese assailants.\" B18 p. 314, \"disrupted direct trade between the sea and Johor's riverine towns, including the capital and royal residence at Batu Sawar, located about 36 kilometres upstream\". B18 p. 318, \"the King was now able to defeat the rest of the Portuguese forces and bring Johor Lama back under his control\". B02 p. 52, Batu Sawar besieged.\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: B02 p. 52 and B18 disagree on which town was relieved (Batu Sawar or Johor Lama), so the Claim names neither. Same author, so not two witnesses. The captain's name is spelled three ways (B18 p. 311 n. 6)."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Borschberg; Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Johor River · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 311"
+            },
+            "citation": "Peter Borschberg, \"A Portuguese-Dutch Naval Battle in the Johor River Estuary and the Liberation of Johor Lama in 1603\", ch. 15 of Kwa Chong Guan and Peter Borschberg (eds.), *Studying Singapore Before 1800* (Singapore: NUS Press), pp. 309-324 (read pp. 309 to 318; the volume's year, 2018, is from the publisher's record and is not printed on the file we hold).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 314"
+            },
+            "citation": "Peter Borschberg, \"A Portuguese-Dutch Naval Battle in the Johor River Estuary and the Liberation of Johor Lama in 1603\", ch. 15 of Kwa Chong Guan and Peter Borschberg (eds.), *Studying Singapore Before 1800* (Singapore: NUS Press), pp. 309-324 (read pp. 309 to 318; the volume's year, 2018, is from the publisher's record and is not printed on the file we hold).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 316–317"
+            },
+            "citation": "Peter Borschberg, \"A Portuguese-Dutch Naval Battle in the Johor River Estuary and the Liberation of Johor Lama in 1603\", ch. 15 of Kwa Chong Guan and Peter Borschberg (eds.), *Studying Singapore Before 1800* (Singapore: NUS Press), pp. 309-324 (read pp. 309 to 318; the volume's year, 2018, is from the publisher's record and is not printed on the file we hold).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 318"
+            },
+            "citation": "Peter Borschberg, \"A Portuguese-Dutch Naval Battle in the Johor River Estuary and the Liberation of Johor Lama in 1603\", ch. 15 of Kwa Chong Guan and Peter Borschberg (eds.), *Studying Singapore Before 1800* (Singapore: NUS Press), pp. 309-324 (read pp. 309 to 318; the volume's year, 2018, is from the publisher's record and is not printed on the file we hold).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 52"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C34",
+      "claimClass": "Disputed",
+      "sensitive": false,
+      "wording": "Pinto writes that Johor's ruler, Sultan Alauddin, 'seems to have been sympathetic towards the Portuguese and never had a change of heart, unlike his brother, Raja Bongsu, who always preferred the Dutch', and that Johor's shift 'came about more as a result of the actions of Raja Bongsu than a decision by the sultan himself'. He writes that a Portuguese captain, Francisco da Silva de Meneses, captured Johor vessels and their passengers died, among them an ambassador sent to Perak, the sultan's brother-in-law; that all the Portuguese in the sultanate were imprisoned; and that this 'pushed the sultan towards an agreement with the Dutch, thus abetting them in the capture of the Santa Catarina as a means of reprisal'. His note on Raja Bongsu's reply says it 'became famous': he said he would rather lose his kingdom than deliver his allies to the Portuguese (Scott, in Purchas). Borschberg writes that the king's younger half-brother, Raja Bongsu, 'wielded considerable but not unchallenged political power at the Johor court', and that Portuguese peace overtures of 8 February 1604 were 'dismissed outright by the King and ignored by Raja Bongsu'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1602 to 1604 · approximate"
+      },
+      "notes": "Quote: PIN p. 107 and nn. 78 to 80, \"Johor's ruler, Sultan Alauddin, seems to have been sympathetic towards the Portuguese and never had a change of heart, unlike his brother, Raja Bongsu, who always preferred the Dutch. Johor's shift towards the Dutch camp thus came about more as a result of the actions of Raja Bongsu than a decision by the sultan himself.\"; \"the capture of various Johor vessels by the captain of a Portuguese armada, Francisco da Silva de Meneses, and the death of their passengers, among them an ambassador who had been sent to Perak. He was the sultan's brother-in-law and this incident immediately provoked the imprisonment of all the Portuguese in the sultanate and pushed the sultan towards an agreement with the Dutch, thus abetting them in the capture of the Santa Catarina as a means of reprisal.\"; \"Raja Bongsu's reply became famous: he said he would rather lose his kingdom than deliver his allies to the Portuguese; Scott, 'A Discourse of Java' (1602–1605), in Purchas, His Pilgrimes, II, p. 460.\" B02 p. 44, \"the latter's younger half-brother, Raja Bongsu\". B02 p. 52, \"His overtures for peace launched on 8 February 1604, however, were dismissed outright by the King and ignored by Raja Bongsu, who in these and subsequent attempts (specifically in 1608) not only proved himself a staunch supporter of Dutch interests, but also wielded considerable but not unchallenged political power at the Johor court.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Borschberg's p. 45 has the king himself answering Melaka (JS-C08). Pinto has the sultan pro-Portuguese and Raja Bongsu pro-Dutch. Borschberg p. 52 and Melaka's officials in JS-C43 point the other way from Pinto on the king. The Story shows the split and decides nothing. Pinto's 'a contemporaneous source' is de Coutre (n. 79). The two accounts can both hold, and the pages do not say who drove the shift. That is the framing used."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Pinto; Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Johor · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 107, nn. 78–80"
+            },
+            "citation": "Paulo Jorge de Sousa Pinto, *The Portuguese and the Straits of Melaka, 1575-1619: Power, Trade and Diplomacy* (Singapore: NUS Press and the Malaysian Branch of the Royal Asiatic Society, 2012), ch. 3, \"Melaka and the Geopolitics of the Straits\", pp. 79-122 (read pp. 106 to 108).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 44"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 52"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C35",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Heemskerck departed Patani on 16 November 1602, where he had witnessed Raja Bongsu's marriage to a Patani princess. The Johor envoy who found him near Tioman in early December arrived from Patani. Pinto writes that the first contacts between Johor and the Dutch were made towards the end of 1602 by Heemskerck, with whom Raja Bongsu 'signed an agreement that envisaged Dutch assistance against Patani and the despatch of ambassadors to the United Provinces'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "November 1602 · approximate"
+      },
+      "notes": "Quote: B02 p. 45 and n. 71, \"Arriving from Patani, the Johoreans spotted Heemskerk around the island of Tioman\"; \"Heemskerk had previously departed Patani on 16 November 1602, where he had witnessed Raja Bongsu's marriage to a Patani princess\". PIN pp. 106 to 107, \"with whom the sultan's brother, Raja Bongsu, signed an agreement that envisaged Dutch assistance against Patani and the despatch of ambassadors to the United Provinces.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: The one Patani Claim. It points on to a Claim of the Haicheng Story, which is not restated here."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Borschberg; Pinto.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Patani and Johor · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 45, n. 71"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 106–107"
+            },
+            "citation": "Paulo Jorge de Sousa Pinto, *The Portuguese and the Straits of Melaka, 1575-1619: Power, Trade and Diplomacy* (Singapore: NUS Press and the Malaysian Branch of the Royal Asiatic Society, 2012), ch. 3, \"Melaka and the Geopolitics of the Straits\", pp. 79-122 (read pp. 106 to 108).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C36",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Borschberg writes that, according to sources, the attack on the Santa Catarina 'occurred near the mouth of the Johor River and the present-day Straits of Singapore'. His later chapter says the Johoreans and the Dutch seized her 'off the East coast of Singapore'. Pinto puts the capture 'in the Johor River'. Borschberg says Grotius 'incorrectly places the incident in the Straits of Malacca'. By evening, he thinks, she was likely drifting off the eastern coast of the main island of Singapore.",
+      "temporal": {
+        "precision": "exact",
+        "label": "25 February 1603 · exact"
+      },
+      "notes": "Quote: B02 p. 34 and n. 12, \"According to sources, the attack on the Sta. Catarina occurred near the mouth of the Johor River and the present-day Straits of Singapore.\"; \"Grotius incorrectly places the incident in the Straits of Malacca in his Annales et Historiæ de Rebus Belgicis\". B18 p. 312, \"off the East coast of Singapore\". PIN p. 107, \"in the Johor River in February 1603, with the connivance of the Malays\". B02 p. 48 (as JS-C21).\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Three tellings of one place, and the Story shows them. Not 'Johor Strait': no held page uses that name. The Johor River is a river; the strait is the Singapore Strait. This is the Claim for the Place and the header."
+      },
+      "independenceNote": "3 Sources cited; lineage as recorded: Borschberg; Borschberg; Pinto.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "water",
+        "whereLabel": "Singapore Strait, off the mouth of the Johor River · open water",
+        "precisionLabel": "open water",
+        "placeIds": [
+          "e-singapore-strait-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 34, n. 12"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 312"
+            },
+            "citation": "Peter Borschberg, \"A Portuguese-Dutch Naval Battle in the Johor River Estuary and the Liberation of Johor Lama in 1603\", ch. 15 of Kwa Chong Guan and Peter Borschberg (eds.), *Studying Singapore Before 1800* (Singapore: NUS Press), pp. 309-324 (read pp. 309 to 318; the volume's year, 2018, is from the publisher's record and is not printed on the file we hold).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 107"
+            },
+            "citation": "Paulo Jorge de Sousa Pinto, *The Portuguese and the Straits of Melaka, 1575-1619: Power, Trade and Diplomacy* (Singapore: NUS Press and the Malaysian Branch of the Royal Asiatic Society, 2012), ch. 3, \"Melaka and the Geopolitics of the Straits\", pp. 79-122 (read pp. 106 to 108).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 48"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C37",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Borschberg writes that the Portuguese were 'significantly slower' than the Dutch in answering in print. A Portuguese scholar of law and theology, Francisco Serafim de Freitas, 'wrote a response to Grotius in which he defended the justness of Portugal's monopoly and empire in Asia', answering the booklet Mare Liberum. Its publication was said to have been delayed by the King of Spain, and it was finally published at Valladolid in 1625. Grotius thought it 'a piece worthy of a reply' but 'never got around to it'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1609 to 1625 · approximate"
+      },
+      "notes": "Quote: B02 p. 54, \"The Portuguese were significantly slower in resorting to the pen to counter Dutch attacks launched via the printing press. A Portuguese scholar of law and theology by the name of Francisco Serafim de Freitas, wrote a response to Grotius in which he defended the justness of Portugal's monopoly and empire in Asia. This cogent response to Grotius' anonymously published booklet Mare Liberum is sadly neglected by modern scholarship. Its publication was said to have been delayed by the King of Spain [...]. Freitas's book was finally published in Valladolid 1625 after the expiry of the Twelve-Year Truce. Grotius thought it was a piece worthy of a reply, but he himself evidently became bogged down with other concerns and never got around to it.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: A Portuguese legal voice, at second hand. Freitas answered Mare Liberum, which grew from the same manuscript as De Jure Praedae (B02 p. 32 n. 5); it did not answer the case of the Santa Catarina as such. The Story says 'answered Grotius's Mare Liberum'."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Valladolid and the Netherlands · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 54"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C39",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Dias wrote that in 1608 'the carrack did not go to Japan for fear of the Dutch', and that it had not sailed to Japan the year before, 1607, either. Souza's table of departures of the nao do trato from Macao to Japan, from Boxer and Brown, shows no sailing in 1607 or 1608, and gives no reason. It shows none in some other years too (1599, 1601, 1603, 1610 to 1611).",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1607 to 1608 · approximate"
+      },
+      "notes": "Quote: COO p. 430, \"In 1608, although the carrack did not go to Japan for fear of the Dutch, the Jesuit procurator here tried to send a small ship thither with Mass wine and some cloth for the Fathers' clothes, etc., as there was a great shortage of such things there because the carrack had not sailed to Japan the year before, 1607, either.\" SOU p. 55 (JS-S08), Table 4.2, \"Departures of the nao do trato from Macao to Japan, 1546–1617\", years 1607 and 1608, \"0\". Entered under JS-S07 for p. 430 (Dias) and JS-S08 for p. 55; JS-S06 as context for p. 430.\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Dias writes of the Japan run, not the westward one. Cooper reports that Dias's contemporaries thought him strongly biased against the Japanese mission, and finds no sign of it in this report (p. 426). Souza's table shows the same two years empty, with no reason. It also shows other empty years."
+      },
+      "independenceNote": "3 Sources cited; lineage as recorded: Dias; Souza; Cooper.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Macao and Japan · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 430"
+            },
+            "citation": "Manoel Dias, \"Report Concerning the Armação or Agreement by Which the Citizens of Macao Send their Silk to Japan\", to the Jesuit General Claudio Aquaviva, Macao, 18 April 1610, in Michael Cooper's English translation (JS-S06, pp. 427-433), read here at p. 430.",
+            "form": "Primary report by a Jesuit, in an English translation",
+            "language": "English, translated from Portuguese",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S08",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 55"
+            },
+            "citation": "George Bryan Souza, *The Survival of Empire: Portuguese Trade and Society in China and the South China Sea, 1630–1754* (Cambridge: Cambridge University Press, 1986), ch. 4, \"Country traders and Crown monopoly\", pp. 46–86 (read pp. 46–59, here p. 59; the rest searched). The chapter number is taken from its table numbering, 4.1 to 4.6; we do not hold the contents page.",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": [
+          {
+            "sourceId": "JS-S06",
+            "stance": "contextualizes",
+            "locator": {
+              "status": "verified",
+              "text": "p. 430"
+            },
+            "citation": "Michael Cooper, \"The Mechanics of the Macao-Nagasaki Silk Trade\", *Monumenta Nipponica* 27:4 (1972), 423-433 (read pp. 423, 424, 426, 428, 430-433). It prints Manoel Dias's report to the Jesuit General, Macao, 18 April 1610, in Cooper's translation.",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "JS-C40",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Borschberg writes that 'against the background of these developments, the Sta. Catarina incident emerges as a crucial turning point in relations on the Malay Peninsula and the region of the Straits, affecting not only economic and political ties between Portugal and Johor, but also the long-term prosperity of port cities in Portuguese India, including specifically Melaka and Macao'. Pinto writes that 'the event that caused Johor's rupture with Melaka was, however, the famous capture of the Santa Catarina'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1603 to 1606 · approximate"
+      },
+      "notes": "Quote: B02 p. 51, \"Against the background of these developments, the Sta. Catarina incident emerges as a crucial turning point in relations on the Malay Peninsula and the region of the Straits, affecting not only economic and political ties between Portugal and Johor, but also the long-term prosperity of port cities in Portuguese India, including specifically Melaka and Macao.\" PIN p. 107, \"The event that caused Johor's rupture with Melaka was, however, the famous capture of the Santa Catarina\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Two historians, one view. The Story's mainstream account."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Borschberg; Pinto.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "The Malay Peninsula and the Straits · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 51"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 107"
+            },
+            "citation": "Paulo Jorge de Sousa Pinto, *The Portuguese and the Straits of Melaka, 1575-1619: Power, Trade and Diplomacy* (Singapore: NUS Press and the Malaysian Branch of the Royal Asiatic Society, 2012), ch. 3, \"Melaka and the Geopolitics of the Straits\", pp. 79-122 (read pp. 106 to 108).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C41",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Borschberg writes that his article, 'based on Dutch and Portuguese sources', 'revisits the incident to critique Grotius' account'. It draws on Heemskerck's official testimony to the VOC Directorate and, on 17 July 1604, to the States-General; the sentence of the Amsterdam Admiralty Board; an unpublished letter of Heemskerck of 27 August 1603, cited from Martine van Ittersum's paper; Grotius's defence; and the replies of the Portuguese dignitaries, printed at the end of Grotius's work and by the de Bry publishers. He calls Johor a 'Kingdom' and its ruler 'King', in line with Dutch, German, Portuguese and Spanish sources of the time.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1603 to 1604 · approximate"
+      },
+      "notes": "Quote: B02 p. 31 (the abstract), \"Based on Dutch and Portuguese sources, the article revisits the incident to critique Grotius' account\". B02 p. 33 n. 8, \"In the present article, Johor and its ruler are referred to as 'Kingdom' and 'King' respectively. This is in line with references to Johor in Dutch, German, Portuguese, and Spanish sources of the sixteenth and seventeenth centuries.\" B02 p. 46, \"In his official testimony to the VOC Directorate Heemskerk elaborated in some detail\"; \"a hitherto unpublished letter of Heemskerk, dated 27 August 1603, that is addressed to the Heeren XVII and is adduced by Van Ittersum in her recent paper\". B02 p. 48 n. 86, \"The replies of the Portuguese dignitaries can be found at the end of Grotius, DJP, and in Theodor and de Bry, Indiæ Orientalis, pp. 10-12.\" B02 p. 55, \"On 17 July 1604 Heemskerk gave his testimony before the States-General\".\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: No primary document of the day is held directly. Every one reaches us through Borschberg."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "The Netherlands and Johor · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 31"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 33 n. 8"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 46"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 48 n. 86"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 55"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C42",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Borschberg writes that Albuquerque, writing to Heemskerck on 9 March 1603, 'very much regretted the incident, especially the trivial grounds on which the atrocity had been committed', the Macao executions of van Neck's men, and 'specifically highlighted that the culprit already had been arrested and was awaiting execution'. Clothes of the Dutch mates 'reportedly had been found on board the captured Sta. Catarina'. The governor noted that the Dutch were lucky not to have met any other Portuguese vessels, 'especially his own', whose presence 'could have \"made a difference\"'.",
+      "temporal": {
+        "precision": "exact",
+        "label": "9 March 1603 · exact"
+      },
+      "notes": "Quote: B02 p. 49, \"The Portuguese governor further noted that the Dutch were lucky not to have encountered any other Portuguese vessels, especially his own, the presence of which could have 'made a difference' in the 'protection of the ships' attacked. Albuquerque also addressed the issue of the earlier fate of van Neck and members of the latter's crew executed in Macao. Clothes of the Dutch mates reportedly had been found on board the captured Sta. Catarina. The Portuguese governor very much regretted the incident, especially the trivial grounds on which the atrocity had been committed, and specifically highlighted that the culprit already had been arrested and was awaiting execution.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: The words in quotes are Borschberg's paraphrase, not Albuquerque's. The letter is reached through Grotius and de Bry (JS-C41)."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Macao · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 49"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "JS-C43",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Borschberg writes that Johor's relations with the Portuguese 'can be described as patchy, oscillating, and even in the best of times, diplomatically strained', and that Melaka officials, in a report of December 1605, 'contended that the king of Johor was \"never a true friend\" of Portugal'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "December 1605 · approximate"
+      },
+      "notes": "Quote: B02 p. 51, \"Johor's relations with the Portuguese can be described as patchy, oscillating, and even in the best of times, diplomatically strained. It is against this background that one is to understand the grievance expressed by Melaka officials in their epistolary report dating from December 1605. They contended that the king of Johor was 'never a true friend' of Portugal.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: A Portuguese voice on the king, written two and a half years after the seizure. It sits against Pinto's 'sympathetic towards the Portuguese' (JS-C34)."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Borschberg.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Melaka and Johor · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "JS-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 51"
+            },
+            "citation": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    }
+  ]
+}

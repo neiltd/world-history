@@ -535,6 +535,13 @@
       "honestyLine": "The other end of the same ship's route, ten years earlier. This Story is the ship; that Story is the port that received it, and the lord who gave it to the Jesuits in 1580. They share two Sources, Cooper and Oka.",
       "researched": true,
       "connectionId": "cn-macao-ship-trades-chinese-silk-for-japanese-silver"
+    },
+    {
+      "momentId": "singapore-strait-1603",
+      "label": "Another moment: the Singapore Strait, 1603",
+      "honestyLine": "The same port, thirteen years on, and a ship that sailed west. This Story is the ship that sailed east to Nagasaki; that Story is a Macao carrack taken by the Dutch and Johor's boats in the Singapore Strait. They share one Source, Cooper.",
+      "researched": true,
+      "connectionId": "cn-the-macao-ship-and-the-singapore-strait"
     }
   ],
   "editorialState": "draft",

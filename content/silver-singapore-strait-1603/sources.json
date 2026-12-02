@@ -1,0 +1,182 @@
+{
+  "sources": [
+    {
+      "id": "JS-S01",
+      "record": "Peter Borschberg, \"The Seizure of the Sta. Catarina Revisited: The Portuguese Empire in Asia, VOC Politics and the Origins of the Dutch-Johor Alliance (1602 – c.1616)\", *Journal of Southeast Asian Studies* 33:1 (2002), 31-62 (read the whole article).",
+      "form": "Scholarship (journal article)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.1017/S0022463402000024",
+      "perspective": "A historian at the National University of Singapore. He works from Dutch and Portuguese sources and writes to \"critique Grotius' account\". He writes \"Kingdom\" and \"King\" for Johor and its ruler as the sources of the time do.",
+      "position": {
+        "proximity": "Appeared in 2002; the events are of 1601 to 1606",
+        "category": "later scholarship",
+        "focus": "The seizure of the Santa Catarina in 1603, her cargo and people, the law of the prize, and the origins of the Dutch-Johor alliance.",
+        "note": "His note on p. 31 names him an assistant professor of history at the National University of Singapore. Heemskerck's testimony, the Amsterdam Admiralty Board's sentence, Grotius and the Portuguese letters reach us only through him (pp. 34, 46, 48 n. 86). Part of the account rests on van Ittersum's then-unpublished paper (p. 32 n. 6). His dates slip inside the article: the voyage home (p. 54: 3 April, then 20 June \"just over two weeks later\"), the cargo (3.5 million, 3,356,172) and Heemskerck's share (31,000 or 31,500). On Johor's court see JS-S03. The pages are a Cambridge scan with a clean text layer; every quote was taken from the image."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "JS-S02",
+      "record": "Peter Borschberg, \"A Portuguese-Dutch Naval Battle in the Johor River Estuary and the Liberation of Johor Lama in 1603\", ch. 15 of Kwa Chong Guan and Peter Borschberg (eds.), *Studying Singapore Before 1800* (Singapore: NUS Press), pp. 309-324 (read pp. 309 to 318; the volume's year, 2018, is from the publisher's record and is not printed on the file we hold).",
+      "form": "Scholarship (book chapter)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.2307/j.ctv7h0tbx.22",
+      "perspective": "The same historian as JS-S01. The chapter tells the battle of October 1603 from de Bry's map and Commelin's printed history.",
+      "position": {
+        "proximity": "First published in 2004 (note on p. 309); the events are of 1603",
+        "category": "later scholarship",
+        "focus": "The Portuguese-Dutch fight in the Johor River in October 1603 and its background in the seizure of the Santa Catarina.",
+        "note": "One man's account, not a second witness to JS-S01. It calls the town relieved Johor Lama and puts the capital at Batu Sawar; JS-S01 p. 52 says Batu Sawar was besieged. It spells the Portuguese captain \"Estêvão Teixeira de Matos\", and notes that other writers spell it \"de Made\" or \"de Macedo\" (p. 311 n. 6)."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "JS-S03",
+      "record": "Paulo Jorge de Sousa Pinto, *The Portuguese and the Straits of Melaka, 1575-1619: Power, Trade and Diplomacy* (Singapore: NUS Press and the Malaysian Branch of the Royal Asiatic Society, 2012), ch. 3, \"Melaka and the Geopolitics of the Straits\", pp. 79-122 (read pp. 106 to 108).",
+      "form": "Scholarship (book chapter)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.2307/j.ctv1qv3cj.12",
+      "perspective": "A historian of Melaka and Johor writing from Portuguese letters and chronicles and Valentijn's Dutch account. The chapter file gives no author note.",
+      "position": {
+        "proximity": "Appeared in 2012; the events are of 1603 to 1606",
+        "category": "later scholarship",
+        "focus": "Melaka's decline as a regional power after 1603, with Johor as \"the most glaring example\".",
+        "note": "Read only on the Santa Catarina pages. He reads Johor's ruler as \"sympathetic towards the Portuguese\" and the shift to the Dutch as Raja Bongsu's doing (p. 107), against JS-S01's p. 45. His notes cite Winstedt, Valentijn, de Coutre, Erédia, Scott (in Purchas), Vink and Ittersum; they do not cite JS-S01. JS-S01 cites an earlier book of his (*Portugueses e Malaios*, 1997; JS-S01 p. 32 n. 2). He writes \"sultan\" and \"sultanate\"."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "JS-S04",
+      "record": "John E. Wills, Jr., \"Maritime Europe and the Ming\", in John E. Wills, Jr. (ed.), *China and Maritime Europe, 1500–1800* (Cambridge: Cambridge University Press, 2010), ch. 1 (read pp. 40–41, 46, 53–58, 67–68).",
+      "form": "Scholarship (book chapter)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.1017/CBO9780511973604.004",
+      "perspective": "A historian of China's dealings with Europeans. He works from the Ming court histories and from Portuguese, Spanish and Dutch records, and tells each episode from both sides where he can.",
+      "position": {
+        "proximity": "Appeared in 2010",
+        "category": "later scholarship",
+        "focus": "Europeans on the China coast, 1514 to 1662; the Haicheng opening is one page.",
+        "note": "A revision of his chapter in *The Cambridge History of China*, vol. 8 (1998); the two are one account. His 1603 section rests on De la Costa, Morga, Colín and Zhang Weihua (p. 57 n. 89). He calls Gao Cai \"notorious\" (p. 56) and also warns that the Chinese record of these years was made by the commissioners' opponents (p. 67). p. 46 and p. 67 give the 1601 Dutch captives (seventeen of twenty executed), the Ming Shi note and \"the eunuch tax commissioner Li Dao\" (p. 67); his p. 45 names a commissioner \"Li Feng\" in another matter. He puts the Dutch ship at Macao as sent \"to sound the coastal waters\" and \"blown past Patani\", where JS-S01 has it landing for supplies and trade."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "JS-S05",
+      "record": "Tatiana Seijas, \"The Portuguese Slave Trade to Spanish Manila: 1580–1640\", *Itinerario* 32:1 (2008), 19–38 (read pp. 19–26 and p. 34 n. 45; pp. 21, 23, 24 on the page image).",
+      "form": "Scholarship (journal article)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.1017/S0165115300001686",
+      "perspective": "The same historian, earlier, on who supplied Manila with enslaved people. She builds the article round one woman, Catarina de San Juan, whose story reaches us through two priests who wanted her made a saint.",
+      "position": {
+        "proximity": "Appeared in 2008",
+        "category": "later scholarship",
+        "focus": "Portuguese traders bringing enslaved people to Manila from India, Malacca and Macao.",
+        "note": "She cites JS-S01 p. 43 for the \"100 women\" and gives only its second reading. She is not a second witness."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "JS-S06",
+      "record": "Michael Cooper, \"The Mechanics of the Macao-Nagasaki Silk Trade\", *Monumenta Nipponica* 27:4 (1972), 423-433 (read pp. 423, 424, 426, 428, 430-433). It prints Manoel Dias's report to the Jesuit General, Macao, 18 April 1610, in Cooper's translation.",
+      "form": "Scholarship (journal article)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.2307/2383821",
+      "perspective": "A historian who translated Dias's report and sets it out for English readers. The 1610 rule on Japanese-owned silver (pp. 430-431) is Dias's account, not Cooper's own finding.",
+      "position": {
+        "proximity": "Appeared in 1972; the report it translates is from 1610",
+        "category": "later scholarship",
+        "focus": "How the Macao-Nagasaki silk trade was run and priced.",
+        "note": "Dias was a Jesuit at Macao and describes the city's system as just; the article itself reports his reputed bias (p. 426). Cooper states some motives with no footnote (p. 423)."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "JS-S07",
+      "record": "Manoel Dias, \"Report Concerning the Armação or Agreement by Which the Citizens of Macao Send their Silk to Japan\", to the Jesuit General Claudio Aquaviva, Macao, 18 April 1610, in Michael Cooper's English translation (JS-S06, pp. 427-433), read here at p. 430.",
+      "form": "Primary report by a Jesuit, in an English translation",
+      "language": "English, translated from Portuguese",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "A Jesuit at Macao, writing to the head of his order about how the city sends its silk to Japan. He tells the city's system as a just one.",
+      "position": {
+        "proximity": "Contemporary; written at Macao in 1610",
+        "role": "Jesuit priest, twice Rector of the college at Macao (Cooper, p. 426)",
+        "audience": "The head of his order",
+        "interests": "On this page he writes of the Jesuits' shortages in Japan when the carrack did not sail (p. 430).",
+        "category": "church",
+        "note": "This Story uses one line of the report, on p. 430: in 1608 the carrack did not go to Japan for fear of the Dutch (JS-C39). Cooper reports that Dias's contemporaries thought him strongly biased against the Japanese mission, and finds no sign of it in this report (p. 426)."
+      },
+      "lineage": {
+        "isRoot": true,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "JS-S08",
+      "record": "George Bryan Souza, *The Survival of Empire: Portuguese Trade and Society in China and the South China Sea, 1630–1754* (Cambridge: Cambridge University Press, 1986), ch. 4, \"Country traders and Crown monopoly\", pp. 46–86 (read pp. 46–59, here p. 59; the rest searched). The chapter number is taken from its table numbering, 4.1 to 4.6; we do not hold the contents page.",
+      "form": "Scholarship (book chapter)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.1017/cbo9780511563454.007",
+      "perspective": "A historian of the Portuguese at Macao, working from Portuguese and Dutch archives and from Boxer. His book is about the years after 1630; these pages reach back to the 1540s to set the scene. He counts sailings year by year and multiplies them by what earlier observers and Kobata said a year's silver was worth.",
+      "position": {
+        "proximity": "Appeared in 1986",
+        "category": "later scholarship",
+        "focus": "How much the Portuguese carried between Macao and Japan, and how their trade changed after 1600.",
+        "note": "His totals for the years before 1598 are not an independent count: they rest on one Jesuit's figure and on Kobata's estimate, which rests on Fitch and two Jesuits. He says his data are far from perfect, and that silver carried for others could not be counted. His table has two sailings in 1589; a later study says there was none and gives no source. The chapter's endnotes are not in our copy. He writes of the Portuguese after 1630; his pages on the pancada are short. The table, from Boxer's Great Ship and Brown's Money Economy, gives no departure of the nao do trato from Macao to Japan in 1603, 1607 or 1608, and none in 1599, 1601 and 1610 to 1611 either. It gives no reasons."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    }
+  ]
+}

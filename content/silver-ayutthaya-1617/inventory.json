@@ -810,6 +810,10 @@
       "nagasaki-1580": {
         "name": "Nagasaki, 1580",
         "action": "Go to this moment."
+      },
+      "singapore-strait-1603": {
+        "name": "Singapore Strait, 1603",
+        "action": "Go to this moment."
       }
     },
     "indexNoMarkerMeta": "Place · inside Ayutthaya's marker at this scale · not drawn separately",
