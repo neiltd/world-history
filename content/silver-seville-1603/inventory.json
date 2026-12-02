@@ -1,0 +1,918 @@
+{
+  "entities": [
+    {
+      "id": "ev-the-archbishops-answer",
+      "historicalName": "The archbishop answers the king",
+      "locatingClaimIds": [
+        "SV-C12",
+        "SV-C13",
+        "SV-C14"
+      ],
+      "editorialState": "draft",
+      "markerOrder": 1,
+      "markerForm": "EventMarker",
+      "kind": "event",
+      "eventForm": "Letter",
+      "temporal": {
+        "precision": "exact",
+        "label": "28 October 1603 · exact",
+        "rationale": "The letter closes \"De Sevilla 28 de octubre de 1603\" (p. 572); a historian's note gives the same day (Gasch-Tomás, ch. 4, p. 115, note 70). Spain had used the Gregorian calendar since 1582."
+      },
+      "locatedAtPlaceId": "e-seville-1603",
+      "spatialPrecision": "settlement",
+      "claimIds": [
+        "SV-C12",
+        "SV-C13",
+        "SV-C14"
+      ],
+      "connectionIds": [
+        "cn-the-fleets-of-seville-and-the-silk-of-china"
+      ],
+      "sensitive": false
+    },
+    {
+      "id": "e-seville-1603",
+      "historicalName": "Seville",
+      "locatingClaimIds": [
+        "SV-C01",
+        "SV-C02",
+        "SV-C03",
+        "SV-C04",
+        "SV-C12",
+        "SV-C13",
+        "SV-C19",
+        "SV-C27",
+        "SV-C28",
+        "SV-C33",
+        "SV-C35",
+        "SV-C37"
+      ],
+      "editorialState": "draft",
+      "coordinate": {
+        "lon": -5.980007,
+        "lat": 37.405015,
+        "precision": "settlement",
+        "gazetteerProvenance": "NE-5.1.2-populated-places-simple"
+      },
+      "kind": "place",
+      "placeForm": "settlement",
+      "presentDayName": "Seville, Spain",
+      "placeContext": {
+        "kindLabel": "Place, settlement",
+        "headerLine": "Jurisdiction not yet researched",
+        "headerClaimIds": [],
+        "role": [
+          {
+            "text": "In view because this Story happens here.",
+            "claimIds": []
+          },
+          {
+            "text": "The only Spanish port that could legally trade with the Americas. By one historian's figures it was the largest city in Spain in 1594.",
+            "claimIds": [
+              "SV-C02",
+              "SV-C01"
+            ]
+          },
+          {
+            "text": "Its fleets sailed to Veracruz in New Spain and to the Isthmus of Panama. Its merchants' guild, the Consulado, spoke for them to the king.",
+            "claimIds": [
+              "SV-C35"
+            ]
+          },
+          {
+            "text": "Silver came back to its House of Trade, and from 1594 at the latest raw silk from China by way of New Spain.",
+            "claimIds": [
+              "SV-C03",
+              "SV-C19"
+            ]
+          },
+          {
+            "text": "The marker shows the city. It is not a surveyed position for the archbishop's palace.",
+            "claimIds": []
+          }
+        ],
+        "coverageVariant": "not-yet-researched"
+      }
+    },
+    {
+      "id": "e-mexico-city-1603",
+      "historicalName": "Mexico City",
+      "locatingClaimIds": [
+        "SV-C10",
+        "SV-C16"
+      ],
+      "editorialState": "draft",
+      "coordinate": {
+        "lon": -99.132934,
+        "lat": 19.444388,
+        "precision": "settlement",
+        "gazetteerProvenance": "NE-5.1.2-populated-places-simple"
+      },
+      "kind": "place",
+      "placeForm": "settlement",
+      "presentDayName": "Mexico City, Mexico"
+    },
+    {
+      "id": "c-merchants-of-seville",
+      "historicalName": "The merchants of Seville and their guild, the Consulado",
+      "locatingClaimIds": [
+        "SV-C35",
+        "SV-C07"
+      ],
+      "editorialState": "draft",
+      "kind": "community"
+    }
+  ],
+  "connection": {
+    "id": "cn-the-fleets-of-seville-and-the-silk-of-china",
+    "sourceEntityId": "c-merchants-of-seville",
+    "targetEntityId": "e-mexico-city-1603",
+    "relationshipType": "fleets out, silk back",
+    "directionNote": "Seville to Veracruz by the New Spain fleet, and on to Mexico City; home by Havana with silver and raw Chinese silk. Two-way: the fleet carried cloth out, and silk came back in it. Drawn as a sea round with a dotted tie inland.",
+    "directionFigureText": "Seville  →  the fleet, cloth  →  Veracruz  ⋯  Mexico City;  home by Havana: silver and raw Chinese silk",
+    "temporal": {
+      "precision": "approximate",
+      "label": "c. 1594–1609 · approximate"
+    },
+    "spatial": {
+      "originText": "Seville · the Story's Place",
+      "targetText": "Mexico City · its marker is in \"The ships from Manila\"",
+      "routeStatement": "Seville's fleet for New Spain sailed out each summer to Veracruz, the main seaport of New Spain, wintered there, and came home by Havana. Its cloth was mostly made outside Spain, and by the archbishop's letter of 1603 it could not be sold when it arrived, because Chinese silks and linens had filled the market. Back across the Atlantic came silver and, from 1594 at the latest, raw silk that a historian takes to be Chinese. In 1603, as one example, a man of Jalapa sent Chinese silk to his sisters in Castile. Over about 1600 to 1640, raw Chinese silk was about 96 per cent by value of the Asian textiles reaching Seville from New Spain. No Source we have read gives the road from Veracruz to Mexico City in 1603, so that part is a dotted tie."
+    },
+    "interpretationClass": "Supported fact",
+    "scholarlyStanding": "Phillips (1990) describes the New Spain fleet's yearly round, out to Veracruz and home by Havana, and Lamikiz (2024) the fleets from Seville's ports. Hamilton (1929) and Gasch-Tomás (2014, 2019) describe the raw silk that came home in it. None of them disputes the round. The line's dates are those of the silk on our pages, 1594 to 1609.",
+    "mechanismClaimIds": [
+      "SV-C35",
+      "SV-C46",
+      "SV-C19",
+      "SV-C34",
+      "SV-C30",
+      "SV-C12"
+    ],
+    "supportSourceIds": [
+      "SV-S09",
+      "SV-S06",
+      "SV-S05",
+      "SV-S07",
+      "SV-S02"
+    ],
+    "challengeSourceIds": [],
+    "contextSourceIds": [
+      "SV-S01",
+      "SV-S03"
+    ],
+    "mechanismText": [
+      {
+        "text": "The fleet for New Spain left about July, reached Veracruz in September, wintered there and came home by Havana.",
+        "claimIds": [
+          "SV-C46"
+        ]
+      },
+      {
+        "text": "Two fleets linked Seville with the Americas; the one for New Spain sailed to Veracruz.",
+        "claimIds": [
+          "SV-C35"
+        ]
+      },
+      {
+        "text": "The archbishop wrote in 1603 that the fleets from Spain could not sell what they carried in New Spain and Peru.",
+        "claimIds": [
+          "SV-C12"
+        ]
+      },
+      {
+        "text": "Raw silk, presumably Chinese, came to Spain on the New Spain fleet in 1594, and Chinese silk is named in the fleet's accounts in 1609.",
+        "claimIds": [
+          "SV-C19"
+        ]
+      },
+      {
+        "text": "In 1603, one example among many, a man of Jalapa sent Chinese silk to his sisters in Castile.",
+        "claimIds": [
+          "SV-C34"
+        ]
+      },
+      {
+        "text": "About 96 per cent by value of the Asian textiles reaching Seville from New Spain, about 1600 to 1640, was raw Chinese silk.",
+        "claimIds": [
+          "SV-C30"
+        ]
+      },
+      {
+        "text": "This is how Seville and Mexico City were joined in these years. The Claims it rests on are listed beneath it. No Chinese merchant's word is among them.",
+        "claimIds": []
+      }
+    ],
+    "participants": [
+      {
+        "text": "Seville's merchants and their guild",
+        "claimIds": [
+          "SV-C35",
+          "SV-C07"
+        ]
+      },
+      {
+        "text": "The fleet for New Spain",
+        "claimIds": [
+          "SV-C46"
+        ]
+      },
+      {
+        "text": "Lucio Gutiérrez of Jalapa and his sisters in Castile",
+        "claimIds": [
+          "SV-C34"
+        ]
+      },
+      {
+        "text": "The archbishop, passing on what men of the trade told him",
+        "claimIds": [
+          "SV-C12"
+        ]
+      }
+    ],
+    "evidenceIndependenceNote": "Four historians (Hamilton, Phillips, Gasch-Tomás, Lamikiz) work from the archive at Seville or from studies of it: the fleet accounts, the registers of ships arriving, the customs papers. The archbishop's letter is the one voice of 1603, and it is Seville's side.",
+    "reverseDisclosure": {
+      "summary": "What about the other direction?",
+      "body": "The round runs both ways. Cloth went out from Seville; silver and raw silk came home by Havana. The Mexico City Story tells how Chinese goods reached Mexico City from Manila."
+    },
+    "reverseRelationshipNote": "One record for the whole round, read from either end: cloth went out, and silver and silk came home. The Mexico City Story's Connection, from Manila, is a separate record.",
+    "editorialState": "draft",
+    "evidence": {
+      "supports": [
+        {
+          "sourceId": "SV-S09",
+          "stance": "supports",
+          "locator": {
+            "status": "pending"
+          },
+          "citation": "Xabier Lamikiz, \"The fiscal transformation of the Spanish Carrera de Indias in the 17th century: a reinterpretation\", *Revista de Historia Económica* 42 (2024), 171–192 (pp. 172, 174, 177, 182 on the page image).",
+          "form": "Scholarship (journal article)",
+          "language": "English",
+          "accessLevel": "excerpt reviewed"
+        },
+        {
+          "sourceId": "SV-S06",
+          "stance": "supports",
+          "locator": {
+            "status": "pending"
+          },
+          "citation": "Carla Rahn Phillips, \"The growth and composition of trade in the Iberian empires, 1450-1750\", in James D. Tracy (ed.), *The Rise of Merchant Empires* (Cambridge: Cambridge University Press, 1990), p. 77 (on the page image).",
+          "form": "Scholarship (book chapter)",
+          "language": "English",
+          "accessLevel": "excerpt reviewed"
+        },
+        {
+          "sourceId": "SV-S05",
+          "stance": "supports",
+          "locator": {
+            "status": "pending"
+          },
+          "citation": "Earl J. Hamilton, \"Imports of American Gold and Silver Into Spain, 1503-1660\", *Quarterly Journal of Economics* 43, no. 3 (1929), 436–472 (pp. 464, 466–468 on the page image).",
+          "form": "Scholarship (journal article)",
+          "language": "English",
+          "accessLevel": "excerpt reviewed"
+        },
+        {
+          "sourceId": "SV-S07",
+          "stance": "supports",
+          "locator": {
+            "status": "pending"
+          },
+          "citation": "José Luis Gasch-Tomás, \"Globalisation, market formation and commoditisation in the Spanish Empire\", *Revista de Historia Económica* 32, no. 2 (2014), 189–221 (pp. 198, 208–209 on the page image).",
+          "form": "Scholarship (journal article)",
+          "language": "English",
+          "accessLevel": "excerpt reviewed"
+        },
+        {
+          "sourceId": "SV-S02",
+          "stance": "supports",
+          "locator": {
+            "status": "pending"
+          },
+          "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+          "form": "Scholarship (book)",
+          "language": "English",
+          "accessLevel": "excerpt reviewed"
+        }
+      ],
+      "challenges": [],
+      "contextualizes": [
+        {
+          "sourceId": "SV-S01",
+          "stance": "contextualizes",
+          "locator": {
+            "status": "pending"
+          },
+          "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole; pp. 566, 568, 569 on the page image). In Spanish; no published English translation is known.",
+          "form": "Primary letters, in a nineteenth-century printed collection",
+          "language": "Spanish",
+          "accessLevel": "full text reviewed"
+        },
+        {
+          "sourceId": "SV-S03",
+          "stance": "contextualizes",
+          "locator": {
+            "status": "pending"
+          },
+          "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 219, 225, 227, 231–232 on the page image). In Spanish.",
+          "form": "Scholarship (journal article)",
+          "language": "Spanish",
+          "accessLevel": "full text reviewed"
+        }
+      ]
+    }
+  },
+  "strings": {
+    "pilotNotice": "Pilot content — not yet reviewed by a historian. If you know a Source we have wrong or missing, every Claim and Source has a way to say so.",
+    "report": {
+      "door": {
+        "claim": {
+          "text": "Question this Claim",
+          "name": "Question this Claim: {id}"
+        },
+        "source": {
+          "text": "Know this Source?",
+          "name": "Know this Source: {id}"
+        },
+        "profile": {
+          "text": "Know a Source for a missing voice?",
+          "name": "Know a Source for a missing voice?"
+        }
+      },
+      "handover": {
+        "heading": "Tell us what you found",
+        "shown": {
+          "page": "This page",
+          "claim": "Claim",
+          "source": "Source",
+          "build": "Build",
+          "mode": "Mode"
+        },
+        "registerLegend": "What is it?",
+        "registers": {
+          "not-true": "The Claim says something the Source does not.",
+          "one-standpoint": "The Source's standpoint is described wrongly, or a Source counted as support is partisan.",
+          "something-missing": "A perspective or a Source is missing.",
+          "remove": "Remove my credit or my data."
+        },
+        "evidenceLegend": "Your evidence",
+        "sourceTitle": "Source",
+        "sourceTitleHint": "title, author, edition",
+        "sourceWhere": "Where in it",
+        "sourceWhereHint": "page, chapter, archive signature",
+        "noSource": "I have no Source; this is a hunch.",
+        "evidenceHelp": "A hunch is welcome and is recorded. Only a Source can change the page. Please do not include anyone else's personal details.",
+        "message": "Anything else",
+        "creditLegend": "Credit",
+        "creditNone": "No credit",
+        "creditAs": "Credit me as:",
+        "nickname": "Preferred name",
+        "creditHelp": "Shown only if your report changes the page, next to the change, on the Changes page. Removable: choose 'Remove my credit or my data' in this form. Never your email.",
+        "emailLabel": "Email, if you want a reply",
+        "emailHelp": "Never shown on the site. Used once, to reply.",
+        "privacyNote": "This report goes by email to the site's editor through Web3Forms, a form service run from India. It is not public. Web3Forms says it keeps submissions for up to three years unless they are deleted sooner. To catch spam, it may send your IP address, and your email if you leave one, to the spam filters CleanTalk and Akismet. The editor also sees your IP address, in the email that carries your report. You will not be asked to tick a box. The editor keeps your report until it has been dealt with and for 90 days after, then deletes it, including the copy held at Web3Forms. To remove your credit or your data, choose \"Remove my credit or my data\" in the first question of the form, and say in \"Anything else\" which preferred name or email. Please do not include anyone else's personal details. A person reads the reports we receive. We aim to reply within a week if you left an email. Checking a Source can take weeks, because we read it ourselves, through a library. What you report cannot change the page by itself; only a Source we have read can. This is not a vote, and it is not the place to add a fact.",
+        "privacyLink": "Privacy",
+        "send": "Send the report",
+        "close": "Close"
+      },
+      "thanks": {
+        "heading": "Thank you",
+        "text": "Thank you. Your report is with the editor. If you left an email, we aim to reply within a week.",
+        "back": "Back to the site",
+        "privacy": "Privacy"
+      },
+      "privacy": {
+        "heading": "Privacy",
+        "cookies": "This site sets no cookies.",
+        "analytics": "This site uses no analytics.",
+        "sessionFlag": "It keeps one flag in your browser's session storage, so that the opening plays once per visit; it holds only that the opening has played, and it is gone when you close the tab.",
+        "logbook": "The Logbook is saved in this browser's local storage: the Stories you opened or read, the Claims you kept, and the day of each. This site does not send it anywhere or include it in reports. It stays until you use Remove or Clear my logbook, or you or your browser clear this site's data.",
+        "serverLogs": "The site is served by GitHub Pages. GitHub keeps its own server logs, which can include your IP address, under its own privacy statement.",
+        "formIntro": "If you send a report, this is what happens. A report sends what you type, plus the web address of the page, the Claim or Source you were looking at, the version of the site, and whether you were in Explore or Research. A name and an email are optional.",
+        "removal": "To remove your credit or your data, open any \"Question this Claim\" or \"Know this Source?\" control and choose \"Remove my credit or my data\". Say in \"Anything else\" which preferred name or email to remove.",
+        "back": "Back to the site"
+      },
+      "changes": {
+        "heading": "Changes",
+        "empty": "No decisions yet. Reports are read as they come.",
+        "labels": {
+          "date": "Date",
+          "reported": "What was reported",
+          "did": "What we did",
+          "why": "Why",
+          "checkedBy": "Checked by",
+          "credit": "Credit",
+          "considered": "Reports considered"
+        },
+        "checkedByValue": "the editors, against the Source; approved by the product owner",
+        "changed": "Changed",
+        "notChanged": "Not changed",
+        "before": "Before",
+        "after": "After",
+        "thanksTo": "Thanks to {nickname}",
+        "thanksToReader": "Thanks to a reader",
+        "consideredText": "{n}",
+        "back": "Back to the site"
+      }
+    },
+    "editorialStateLine": "Draft · not yet editorially reviewed",
+    "editorialWhyLine": "Why: {rationale}",
+    "editorialStates": {
+      "draft": "Draft · not yet editorially reviewed",
+      "in-review": "In editorial review · not yet editorially reviewed",
+      "checked": "Checked against the Source by the editors · {decidedOn}",
+      "disputed": "Editorial dispute open · not yet editorially reviewed",
+      "reviewed": "Reviewed · {decidedOn}",
+      "published": "Published · reviewed {decidedOn}"
+    },
+    "profile": {
+      "label": "Evidence & Perspective Profile",
+      "summaryLabel": "The evidence behind this Story",
+      "open": "See the details",
+      "openState": "Details below",
+      "close": "Close profile",
+      "lead": "Here is what the evidence for this Story rests on: where it comes from, how much of it is really separate, and what is still missing. It says nothing about whether the history is true; it says how much we have to go on.",
+      "statusDraft": "Draft · not yet editorially reviewed. The counts below come from our working records; no historian has checked them yet. Rules version {rules}, draft.",
+      "statusPublished": "Reviewed · {decidedOn} · rules version {rules}",
+      "warningsHeading": "Warnings ({n})",
+      "warningsNone": "No warning for this Story. That does not mean its evidence is complete.",
+      "componentsHeading": "What we checked ({n})",
+      "compact": {
+        "winnerDominated": "Evidence concentrated in colonial Sources",
+        "missingVoices": "Some voices missing",
+        "contested": "Still argued over",
+        "highlyUncertain": "Highly uncertain",
+        "notScored": "No number yet",
+        "coverage": "Viewpoints covered: {n}"
+      },
+      "componentNames": {
+        "diversity": "Source diversity",
+        "independence": "Source independence",
+        "coverage": "Perspective coverage",
+        "agreement": "Scholarly agreement",
+        "uncertainty": "Historical uncertainty",
+        "controversy": "Controversy",
+        "missing": "Missing Voices"
+      },
+      "componentQuestions": {
+        "diversity": "Do the Sources come in different forms and languages, from different places, and from people in different positions?",
+        "independence": "How many of the Sources actually stand on their own, rather than drawing on one another?",
+        "coverage": "Of the viewpoints this Story needs, how many have evidence we can actually use?",
+        "agreement": "Do the historians who have studied this agree with one another?",
+        "uncertainty": "How sure are we about the key dates and places, how things worked, and who was involved?",
+        "controversy": "Is this account still being argued over, and does the argument change anything?",
+        "missing": "Who was involved or affected, but barely shows up in the evidence?"
+      },
+      "fields": {
+        "asks": "The question",
+        "counted": "What we counted",
+        "notCounted": "Not counted, and why",
+        "completeness": "How complete",
+        "lastReview": "Last review",
+        "editorialNote": "Editor's note",
+        "dependencyView": "Who draws on whom"
+      },
+      "notScored": "No number yet · {n} of {m} recorded",
+      "inputsOnly": "{n} of {m} recorded",
+      "stateChecked": "{k} of {m} checked",
+      "stateEditorial": "editor's list",
+      "stateOverride": "set by an editor",
+      "completenessCategorical": "{n} of {m} recorded.",
+      "lastReviewDraft": "Not yet editorially reviewed",
+      "lastReviewPublished": "Reviewed · {decidedOn}",
+      "floors": {
+        "diversity": "three of the four kinds of detail are recorded for every Source",
+        "independence": "we know, and an editor has checked, what every supporting Source draws on",
+        "coverage": "an editor has listed the viewpoints this Story needs and every supporting Source has a standpoint recorded"
+      },
+      "diversity": {
+        "value": "{primary} primary {primaryWord} and {scholarly} scholarly {scholarlyWord}, in {languages} {languageWord} as recorded",
+        "noNumber": "No number yet · {n} of {m} kinds of information recorded",
+        "counted": "Kinds of document: {forms}. Languages, as recorded: {languageList}. Where each author stood: {positions}.",
+        "notCounted": "We have not yet recorded where each Source was written, so that is not counted. Where each author stood is described in words on the Source's own card.",
+        "completeness": "{n} of the 4 kinds of detail are recorded for every Source; an editor has checked {k} of {v} Sources. A number appears only once the Story has been editorially reviewed and {floor}."
+      },
+      "independence": {
+        "value": "{sources} supporting {sourceWord}, in {groups} separate {groupWord} once you trace who drew on whom",
+        "valueUnplaced": "{sources} supporting {sourceWord}, in {groups} separate {groupWord} once you trace who drew on whom; {unplaced} not yet traceable",
+        "noNumber": "No number yet · {n} of {m} Sources traced",
+        "counted": "{citations} supporting citations across {claims} Claims and the Connection, from {sources} Sources. Who drew on whom is as our working records have it; no editor has checked it yet.",
+        "notCounted": "Cited only for background, so not counted: {ids}.",
+        "subjectNote": "Listed in its own group but kept out of any number: {ids}, cited only as what a Claim is about, not as support for it.",
+        "completeness": "We know what {n} of {m} Sources draw on; an editor has checked {k} of {m}. A number appears only once the Story has been editorially reviewed and {floor}.",
+        "notPlaced": "we do not yet know what it draws on. It joins no group and is not counted as independent.",
+        "groupHeading": "Group {letter} — {n} {sourceWord}.",
+        "groupHeadingChain": "Group {letter} — {n} {sourceWord} that draw on one another.",
+        "roots": "Starting points: {names}.",
+        "others": "Drawing on them: {names}.",
+        "subjectOnly": ", cited only as what {claims} is about",
+        "notPlacedHeading": "Not placed — {n} {sourceWord}.",
+        "row": {
+          "supports": "supports {n} {claimWord}",
+          "subject": "is the subject of {n} {claimWord}",
+          "connection": " and the Connection",
+          "connectionOnly": "supports the Connection"
+        },
+        "byClaim": {
+          "head": "{single} of the {total} Claims rest on a single group; {two} on two; {three} on three",
+          "more": "; {more} on four or more",
+          "undetermined": "; for {n} we cannot tell ({ids})",
+          "none": "; {n} have no supporting Evidence yet ({ids})",
+          "tail": ". {citations} citations are not {citationsLower} confirmations. And independent does not mean reliable: this check counts how many Sources stand on their own, not how good any one of them is."
+        }
+      },
+      "coverage": {
+        "valueUndefined": "An editor has not yet listed which viewpoints this Story needs",
+        "valueNoCategory": "The viewpoints are listed, but {n} supporting Sources have no standpoint recorded",
+        "valueSet": "{covered} of the {total} viewpoints this Story needs have supporting Evidence",
+        "noNumber": "No number yet · {n} of {m} things in place",
+        "counted": "Needed: {expected}. Covered by supporting Evidence: {covered}. Not covered: {missing}.",
+        "countedUndefined": "Nothing yet. Until an editor lists the viewpoints this Story needs, there is nothing to measure against.",
+        "notCounted": "The standpoints we do have among the supporting Sources: {positions}.",
+        "subjectNote": "Not counted as support, because a Claim is about them rather than resting on them: {ids}.",
+        "completeness": "{n} of the 2 things this check needs are in place; an editor has checked {k} of {v} Sources. A number appears only once the Story has been editorially reviewed and {floor}."
+      },
+      "agreement": {
+        "notAssessed": "Not assessed",
+        "unclear": "Unclear",
+        "counted": "We have not yet recorded what different historians make of this Story. The one mainstream account ({claim}) does not yet say which field it comes from or when it was made.",
+        "notCounted": "We have not yet recorded which historians accept the mainstream account.",
+        "note": "Agreement among historians is not proof. It shows where the field stands today, and fields move."
+      },
+      "uncertainty": {
+        "partial": "{value} uncertainty about the dates and places only; nothing else graded yet",
+        "counted": "How precisely the {n} Claims this Story cites are dated: {precisions}.",
+        "notCounted": "Nobody has yet assessed how things worked or who was involved.",
+        "event": "The Event itself is dated {label}.",
+        "partialOne": "{value} uncertainty, going by the dates and places and by {assessed}; {unassessed} is not graded yet",
+        "notCountedMechanisms": "Nobody has yet assessed how things worked.",
+        "notCountedIdentities": "Nobody has yet assessed who was involved.",
+        "mechanismsPhrase": "how things worked",
+        "identitiesPhrase": "who was involved",
+        "unknownReading": "We cannot yet say how uncertain this is",
+        "buckets": {
+          "year": "to the year",
+          "decade": "to the decade",
+          "approximate": "roughly",
+          "century": "to the century",
+          "notTimeBounded": "not tied to a date",
+          "disputed": "disputed or unknown"
+        }
+      },
+      "controversy": {
+        "notAssessed": "Not assessed",
+        "notAssessedNote": "\"Not assessed\" does not mean \"low\".",
+        "counted": "Nobody has yet recorded whether this account is argued over.",
+        "assessed": "An editor's assessment: {level}.",
+        "notCounted": "No editor has yet assessed how actively it is disputed."
+      },
+      "missingVoices": {
+        "valueLine": "{n} {voiceWord} listed",
+        "valueLineIncomplete": "{n} {voiceWord} listed · we are still looking",
+        "counted": "Each voice below says why it is missing and which Claims it bears on.",
+        "notCounted": "A voice is listed only once we can say why it is missing and which Claim it bears on. Names we have not verified stay with the editor.",
+        "closing": "A voice listed here is missing from the records we have gathered. Absence from the record is not absence from history.",
+        "reasonLabels": {
+          "Not identified in this documented search": "We looked in the records gathered so far and found nothing",
+          "Search not yet complete": "We are still looking",
+          "Not yet researched": "Not yet looked for",
+          "Known record not yet consulted": "A record exists; we have not reached it yet",
+          "Known archive inaccessible": "A record exists but cannot be reached",
+          "Records not preserved (established)": "The records did not survive (historians have established this)"
+        }
+      },
+      "lineageLabels": {
+        "L5": "colonial administrative and fiscal records (no single Source record)",
+        "ML11": "Ch'üan Han-sheng's Manila estimates, built on Blair and Robertson",
+        "ML12": "O'Rourke and Williamson's price and trade-growth series (their 2002 articles)",
+        "ML13": "Chinese monetary scholarship after P'eng Hsin-wei",
+        "ML14": "de Vries's Cape-route shipping series",
+        "ML2": "the 1573 Manila relation"
+      },
+      "sourcePosition": {
+        "labels": {
+          "proximity": "When and where",
+          "role": "Role",
+          "audience": "Written for",
+          "interests": "Their stake",
+          "position": "Standpoint",
+          "focus": "Focus",
+          "note": "Note",
+          "dependsOn": "Draws on"
+        },
+        "categoryNote": "Context for reading this Source, not a rating of it.",
+        "drawsOn": {
+          "rootWithDescendants": "None recorded: this is a starting point. Drawn on by {names}.",
+          "root": "None recorded: this is a starting point.",
+          "derived": "{names}.",
+          "notRecorded": "Not recorded yet; an editor still has to trace it.",
+          "unchecked": "As recorded; not yet checked by an editor.",
+          "checked": "As recorded; checked by the editors."
+        },
+        "notRecorded": "not recorded"
+      }
+    },
+    "sensitiveFlagText": "Sensitive content",
+    "orientationToggleLabel": "Add present-day orientation",
+    "siteLinks": {
+      "changes": "Changes",
+      "privacy": "Privacy"
+    },
+    "yearStatement": "1603 · exact year · single-year view",
+    "jurisdictionLine": {
+      "text": "In 1603 Seville was the one Spanish port that could legally trade with the Americas. A royal office there, the House of Trade, oversaw that trade, and a merchants' guild spoke for the traders. How far the city's own rule reached has not been researched, so no boundary is drawn.",
+      "claimIds": [
+        "SV-C02",
+        "SV-C35"
+      ]
+    },
+    "viewIndexHeading": "In this view — 1603",
+    "momentsHeading": "Moments in 1603",
+    "momentEntry": {
+      "name": "Singapore Strait, 1603",
+      "action": "Go to this moment."
+    },
+    "otherYearsHeading": "Other years",
+    "momentEntryById": {
+      "potosi": {
+        "name": "Potosí, 1573",
+        "action": "Go to this moment."
+      },
+      "manila": {
+        "name": "Manila, 1573",
+        "action": "Go to this moment."
+      },
+      "macao-1590": {
+        "name": "Macao, 1590",
+        "action": "Go to this moment."
+      },
+      "manila-1602": {
+        "name": "Manila, 1602",
+        "action": "Go to this moment."
+      },
+      "mexico-1602": {
+        "name": "Mexico City, 1602",
+        "action": "Go to this moment."
+      },
+      "ayutthaya-1617": {
+        "name": "Ayutthaya, 1617",
+        "action": "Go to this moment."
+      },
+      "haicheng-1602": {
+        "name": "Haicheng, 1602",
+        "action": "Go to this moment."
+      },
+      "nagasaki-1580": {
+        "name": "Nagasaki, 1580",
+        "action": "Go to this moment."
+      },
+      "singapore-strait-1603": {
+        "name": "Singapore Strait, 1603",
+        "action": "Go to this moment."
+      },
+      "hirado-1613": {
+        "name": "Hirado, 1613",
+        "action": "Go to this moment."
+      }
+    },
+    "indexNoMarkerMeta": "Place · settlement · at the Event's marker",
+    "noMarkerStatus": {
+      "e-seville-1603": "Selected: Seville. It shares the Event's marker: the archbishop answered the king from here in October 1603."
+    },
+    "indexGroupHeadings": {
+      "events": "Events (1)",
+      "places": "Places (1)"
+    },
+    "whatWeDontKnowHeading": "What we don't know",
+    "whatWeDontKnowHeadings": {
+      "people": "What we don't know about the guild in 1603",
+      "connect": "What we don't know about the road",
+      "accounts": "What we don't know about the silver and the silk"
+    },
+    "accountVoicesLabel": "Who wrote this",
+    "lineClaims": {
+      "notKnownHeading": "What is not known",
+      "claimsHeading": "Claims behind this line",
+      "groups": [
+        {
+          "heading": "The Crown's money",
+          "note": "Morga names the royal chest. Sande's reals are placed here by context: he does not say whose money it was.",
+          "claimIds": [
+            "M-C20",
+            "M-C18"
+          ]
+        },
+        {
+          "heading": "Money from private people",
+          "note": "The 1586 memorial names rich men in Mexico. Morga's duty on money brought from New Spain is placed here by context: he does not say whose money it was.",
+          "claimIds": [
+            "M-C15",
+            "M-C21"
+          ]
+        },
+        {
+          "heading": "Whose money is not said",
+          "claimIds": [
+            "M-C19"
+          ]
+        },
+        {
+          "heading": "Why Acapulco is drawn",
+          "note": "Sande sailed from Acapulco in 1575. No primary Source says the money left from there.",
+          "claimIds": [
+            "M-C22"
+          ]
+        }
+      ],
+      "eastbound": [
+        {
+          "text": "Ships went east as well. Two that sailed from the Philippines on 1 July 1573 reached Acapulco in November, and the cargo listed at Mexico for them included silks and porcelain.",
+          "claimIds": [
+            "M-C01",
+            "M-C02"
+          ]
+        },
+        {
+          "text": "That direction is not drawn.",
+          "claimIds": []
+        }
+      ]
+    },
+    "attributionDataLine": "Historical data: World History Explorer pilot fixture — draft, not yet editorially reviewed; Sources are cited per Claim.",
+    "attributionDataLinePublished": "Historical data: World History Explorer pilot corpus — editorially reviewed; Sources are cited per Claim.",
+    "attributionTruncationControl": "Attribution",
+    "readingPaneEmpty": {
+      "heading": "One moment, and how we know it.",
+      "body": [
+        "Select the Event on the map, or in the list beneath it, to open its Story.",
+        "This Moment is Seville in 1603: the archbishop's answer to the king about the Philippine trade, and the one Connection we explain for it, drawn: the fleet's round between Seville and Veracruz. The Story goes on, in parts marked with their dates, to the king's decrees of 1604 and to Seville's merchants' complaints up to 1628."
+      ]
+    },
+    "coverageStatements": {
+      "notYetResearched": {
+        "viewIndex": "Only the Story at Seville has been researched for this view.",
+        "placeContext": "No Story has been researched for this Place yet."
+      },
+      "noKnownEvent": "No Event is known here in 1603 in the evidence consulted. That is a finding, not an absence of research.",
+      "evidenceDoesNotSurvive": "No records for this Place in 1603 were identified in the sources consulted. Absence from the record is not absence from history."
+    },
+    "frameBreadcrumb": {
+      "navName": "Map frames",
+      "world": "World",
+      "americas": "The Atlantic",
+      "andes": "Iberia and Morocco",
+      "moment": "Seville, 1603",
+      "andesShort": "Iberia",
+      "momentShort": "Seville"
+    },
+    "contextNote": {
+      "world": "World context · two moments in 1603",
+      "wider": "Wider context · one moment in 1603"
+    },
+    "mapStatus": {
+      "MS-0": "",
+      "MS-1": "Selected: the archbishop answers the king. One Connection belongs to this Event: the fleets of Seville and the silk of China. Its sea legs are drawn when the Story is open, and at the world view.",
+      "MS-2": "Selected: Haicheng (Yuegang), Fujian. A historian calls it the principal home port of the Chinese merchant fleets. The marker shows the present-day town; where the ships of 1602 lay is not located.",
+      "MS-3": "Selected: Ciudad de La Plata, seat of the Audiencia de Charcas. No Story has been researched for this Place yet.",
+      "MS-4": "Selected: Ciudad de los Reyes, seat of the Viceroy of Peru. No Story has been researched for this Place yet.",
+      "MS-5": "The selected marker, {historical name}, is outside the current view. Reset the view to show its marker.",
+      "MS-6": "The connected Place, Mina de Santa Bárbara, Huancavelica, is outside the current view. Reset the view to show all four markers.",
+      "MS-7": "The selected Event and its connected Place are outside the current view. Reset the view to show all four markers.",
+      "MS-8": "Loading Seville, 1603.",
+      "MS-9": "The basemap could not be loaded. The marker and the list beneath the map are still available.",
+      "MS-10": "The world. Two 1603 moments are in view: Seville and the Singapore Strait. Researched legs are drawn: Seville to Veracruz and home by Havana, about 1594 to 1609; Macao to the Singapore Strait, 1603, short at this scale; and four legs of 1602 that run on to 1604: Fujian to Manila and back, and Manila to Haicheng (two Connections drawn as one line); Peru by sea to Acapulco and west to Manila; and Manila by sea to Acapulco and by road to Mexico City. Sea legs are approximate. A dotted tie to Potosí is one historian's reading. Select a moment to go to it.",
+      "MS-11": "The Atlantic. The 1603 view is one point at this scale: Seville. Veracruz, Havana and Mexico City are not marked. Zoom in or reset the view to see Seville's marker.",
+      "MS-12": "Iberia and Morocco. The 1603 view is one point at Seville at this scale. Zoom in or reset the view to see its marker."
+    },
+    "claimCard": {
+      "emptySupports": "No supporting Evidence has been linked to this Claim yet — pending editorial verification.",
+      "emptyChallenges": "No challenging Evidence has been linked to this Claim. This does not mean none exists.",
+      "emptyContextualizes": "No contextual Evidence has been linked to this Claim."
+    },
+    "accessBlockLocatorPending": "pending editorial verification",
+    "accessReadings": {
+      "unverified": "An access level is recorded, but no human has verified it.",
+      "unknown": "No access level was recorded for this Source.",
+      "abstract only": "Only the abstract was reviewed. This Source cannot support detail as if the whole work had been read.",
+      "metadata only": "Only the catalogue record was reviewed. This Source supports no more than its record states.",
+      "inaccessible": "The Source could not be reached. Support from it is not established."
+    },
+    "withdrawnNote": "A sentence here rested on Claim {id}, which has been {state}, and is not shown.",
+    "connectionSources": {
+      "label": "Sources for this step",
+      "emptySupports": "No supporting Evidence has been linked to this step yet — pending editorial verification.",
+      "emptyChallenges": "No challenging Evidence has been linked to this step. This does not mean none exists.",
+      "emptyContextualizes": "No contextual Evidence has been linked to this step."
+    },
+    "closeControls": {
+      "closeClaim": "Close Claim",
+      "closeSource": "Close Source",
+      "closeStory": "Close Story",
+      "closePlace": "Close Place",
+      "closeLine": "Close line"
+    },
+    "interfaceStrings": {
+      "sheetHandleAccessibleName": "Raise or lower the reading surface",
+      "mapPaneTabsAccessibleName": "Map or list",
+      "storyLoadError": "Couldn't load this Story. The map and the list are unaffected, and the Event stays selected.",
+      "claimLoadError": "Couldn't load this Claim. The Story, the map, and the list are unaffected.",
+      "retryButton": "Try again",
+      "sourceLoadError": "Couldn't load this Source. The Source record, its access level, and the Claim it is cited under are unchanged.",
+      "sourceAccessPathError": "Couldn't open the link to this Source. The Source record, its access level, and the Claim it is cited under are unchanged.",
+      "participantListLabel": "Who was involved, and who was affected",
+      "connectionEvidenceLabel": "Claims behind this step",
+      "beatHeadings": {
+        "hook": "A letter to the king, 28 October 1603",
+        "orient": "Spain's port for the Americas",
+        "connect": "Silk to Seville",
+        "complicate": "The answer",
+        "resolve": "What came after",
+        "accounts": "How to read the archbishop",
+        "people": "Who wanted the trade shut",
+        "next": "Where next"
+      }
+    },
+    "assistiveOnly": {
+      "pilotNoticeLandmarkName": "Pilot notice",
+      "mapCanvasGroupName": "Map",
+      "zoomInName": "Zoom in",
+      "zoomOutName": "Zoom out",
+      "resetViewName": "Reset view",
+      "directionFigureArrowText": "to",
+      "markerStateSelected": "Selected.",
+      "markerStateConnected": "Connected to the current selection.",
+      "markerStateSubdued": "In view; not part of the selected Story.",
+      "orientationLinePrefix": "present-day",
+      "jurisdictionsRegionName": "Jurisdictions in 1603",
+      "zoomOutAtWidestName": "Zoom out. At the widest view.",
+      "zoomInAtClosestName": "Zoom in. At the closest view.",
+      "copyLinkName": "Copy link to this view",
+      "copyLinkDone": "Link copied",
+      "copyLinkFailed": "Could not copy. The link is in the address bar."
+    }
+  },
+  "physicalFeatures": [],
+  "whatWeDontKnow": [
+    {
+      "id": "wwdk-seville-guild-1603",
+      "segments": [
+        {
+          "text": "Any word from Seville's guild about the Philippine trade in 1603 itself. The guild's minutes we have read of speak in 1611; its paper of July 1603 is about taxes.",
+          "claimIds": [
+            "SV-C27",
+            "SV-C33"
+          ]
+        }
+      ],
+      "beatId": "people"
+    },
+    {
+      "id": "wwdk-seville-road",
+      "segments": [
+        {
+          "text": "The road from Veracruz to Mexico City in 1603. No Source we have read gives it.",
+          "claimIds": [
+            "SV-C35"
+          ]
+        }
+      ],
+      "beatId": "connect"
+    },
+    {
+      "id": "wwdk-seville-silver-1603",
+      "segments": [
+        {
+          "text": "How much silver crossed the Pacific in 1603. Each figure we have counts something different.",
+          "claimIds": [
+            "SV-C23"
+          ]
+        }
+      ],
+      "beatId": "accounts"
+    },
+    {
+      "id": "wwdk-seville-silk-makers",
+      "segments": [
+        {
+          "text": "Whether Chinese silk hurt or helped Spain's silk makers. The historian who studied it says the prices from Granada are missing.",
+          "claimIds": [
+            "SV-C24"
+          ]
+        }
+      ],
+      "beatId": "accounts"
+    },
+    {
+      "id": "wwdk-seville-voices",
+      "segments": [
+        {
+          "text": "The voices of a Chinese merchant or weaver, a Sevillian buyer of the silk, or the islands' missionaries. None is among our Sources.",
+          "claimIds": [
+            "SV-C13"
+          ]
+        }
+      ],
+      "beatId": "accounts"
+    }
+  ]
+}

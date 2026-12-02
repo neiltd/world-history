@@ -741,6 +741,10 @@
         "name": "Singapore Strait, 1603",
         "action": "Go to this moment."
       },
+      "seville-1603": {
+        "name": "Seville, 1603",
+        "action": "Go to this moment."
+      },
       "hirado-1613": {
         "name": "Hirado, 1613",
         "action": "Go to this moment."

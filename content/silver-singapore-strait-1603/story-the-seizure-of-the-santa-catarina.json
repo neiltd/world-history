@@ -755,6 +755,12 @@
       "label": "Another moment: Haicheng, 1602",
       "honestyLine": "Patani again. In that Story men of Haicheng who traded at Patani advise a Dutch squadron in 1604; in this one Heemskerck stands at a wedding there in 1602. No researched Connection joins the two Stories.",
       "researched": false
+    },
+    {
+      "momentId": "seville-1603",
+      "label": "Another moment: Seville, 1603",
+      "honestyLine": "The same year, far to the west. There Seville's merchants argued over the silk of China; here a Dutch fleet took a Portuguese ship from Macao. No researched Connection joins the two Stories, and no Source we have read joins them.",
+      "researched": false
     }
   ],
   "editorialState": "draft",

@@ -1,0 +1,2092 @@
+{
+  "claims": [
+    {
+      "id": "SV-C01",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Seville's population grew from 49,395 in 1530 to 90,000 in 1594, which made it the largest city in Spain. The historian Ruth Pike takes both figures from Ramón Carande's study of Charles V's bankers (1943).",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1530 to 1594 · approximate"
+      },
+      "notes": "Quote: PK p. 2, \"increased from 49,395 in 1530 to 90,000 in 1594, making her the largest city in Spain\"; PK p. 2, note 5, \"Ramón Carande, Carlos V y sus banqueros (Madrid, 1943), p. 38\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one figure from one older book, given by one historian. No single count is accepted; later counts have not been read for this set."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Pike.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Seville · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-seville-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 2"
+            },
+            "citation": "Ruth Pike, \"Seville in the Sixteenth Century\", *Hispanic American Historical Review* 41, no. 1 (1961), 1–30 (pp. 2, 11–13 on the page image).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "SV-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 2, note 5"
+            },
+            "citation": "Ruth Pike, \"Seville in the Sixteenth Century\", *Hispanic American Historical Review* 41, no. 1 (1961), 1–30 (pp. 2, 11–13 on the page image).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C02",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Seville was the only Spanish port that could legally trade with the Americas. A historian writes that its commerce was unmatched in Castile, that its only rivals in Europe were Lisbon and Antwerp, and that its many foreign merchants made it one of the most cosmopolitan cities in Europe. Many of its nobles invested in trade, but not in public, because of the values attached to commerce.",
+      "temporal": {
+        "precision": "century",
+        "label": "16th c. · century"
+      },
+      "notes": "Quote: GT ch. 6 p. 157, \"Seville was the only Spanish entrepôt that could legally trade with the Americas\"; \"its only contemporary European rivals in that respect were Lisbon and Antwerp\"; \"made the city one of the most cosmopolitan of all Europe\"; \"Many Sevillian nobles invested in trade, but not publicly given the non-noble values associated with commerce.\"\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: a plain statement of the law, and a historian's summary of the city's standing."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Gasch-Tomás.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Seville · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-seville-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 6 p. 157"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C03",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "The diary of Francisco de Ariño records that on 22 March 1595 the silver fleet from the Indies unloaded 332 cart loads of silver, gold and pearls into the House of Trade (the Casa de Contratación). On 8 May 103 loads of gold and silver came from the flagship, and 583 loads of silver from another ship of the fleet came overland from Lisbon. The king held the treasure there four months, and it overflowed into the patio. By Ariño's account it was the largest treasure shipment brought from America up to then.",
+      "temporal": {
+        "precision": "year",
+        "label": "1595 · year"
+      },
+      "notes": "Quote: PK p. 12, \"On March 22 the silver fleet from the Indies arrived at the wharf and they unloaded and placed in the Casa de Contratación 332 cart loads of silver, gold, and precious pearls\"; \"On May 8 they took 103 cart loads of gold and silver from the Capitana [Flagship] and on May 8, 583 loads of silver from the Almiranta [Rear-admiral's ship] arrived over-land from Lisbon\"; \"according to his account, the largest treasure shipment thus far brought from America\". PK p. 13, \"detained there by the king for four months. As a result the chambers of the Casa could not accommodate it all and it overflowed on to the patio.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: a diarist's account in a historian's English. 'Largest' is the diarist's word."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Pike.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Seville · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-seville-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 12"
+            },
+            "citation": "Ruth Pike, \"Seville in the Sixteenth Century\", *Hispanic American Historical Review* 41, no. 1 (1961), 1–30 (pp. 2, 11–13 on the page image).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "SV-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 13"
+            },
+            "citation": "Ruth Pike, \"Seville in the Sixteenth Century\", *Hispanic American Historical Review* 41, no. 1 (1961), 1–30 (pp. 2, 11–13 on the page image).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C04",
+      "claimClass": "Supported fact",
+      "sensitive": true,
+      "wording": "In the 1580s Seville's merchants and bankers did business on the cathedral steps, the Gradas. Alonso de Morgado, whose history of Seville was printed in 1589, wrote that 'an infinity of silver coin was handled' at the banks there, and that 'jewelry, gold and silver objects, rich tapestries, arms, and slaves' were sold at continuous auctions on the spot throughout the day.",
+      "temporal": {
+        "precision": "year",
+        "label": "1589 · year"
+      },
+      "notes": "Quote: PK p. 11, \"During the sixteenth century the center of Sevillian economic life was located in the Gradas of the Cathedral\"; \"where 'an infinity of silver coin was handled'\"; \"'Jewelry, gold and silver objects, rich tapestries, arms, and slaves are sold in the continuous auctions that take place here throughout the day.'\" PK p. 2, \"the Historia de Sevilla of Alonzo de Morgado, published in 1589\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one writer's description, in a historian's English. It describes the 1580s; by 1600 the trade had moved to the new Exchange. The record names people among the goods for sale; it gives no number and no origin."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Pike.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Seville · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-seville-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 11"
+            },
+            "citation": "Ruth Pike, \"Seville in the Sixteenth Century\", *Hispanic American Historical Review* 41, no. 1 (1961), 1–30 (pp. 2, 11–13 on the page image).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C06",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Del Valle Pavón writes that most of the textiles the fleet carried to New Spain were made outside Spain. The cottons and linens were French, Flemish, German, Italian, English, Portuguese and Dutch; only some silks and wools were Spanish-made.",
+      "temporal": {
+        "precision": "year",
+        "label": "1585 · year"
+      },
+      "notes": "Quote: VP p. 219, \"aun cuando la mayor parte de los textiles que llevaba la flota se fabricaban fuera de la Península\"; VP p. 219, note 26, \"Las telas de algodón y lino que llegaban en la flota eran francesas, flamencas, alemanas, italianas, inglesas, portuguesas y holandesas; sólo algunas sedas y lanas eran de fabricación hispana.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one historian, from a 1973 article by Boyd-Bowman, which has not been read for this set. The sentence sits beside the guild's protest of 1585."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: del Valle Pavón.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Seville to New Spain · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 219"
+            },
+            "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 219, 225, 227, 231–232 on the page image). In Spanish.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          },
+          {
+            "sourceId": "SV-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 219, note 26"
+            },
+            "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 219, 225, 227, 231–232 on the page image). In Spanish.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C07",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "In 1585 the Seville merchant guild (the Consulado) protested that 'Spanish' goods in New Spain had to compete with Chinese cloth. A year later, for the same reason and for the silver lost to the East, it asked for the abolition of the Manila galleon.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1585 to 1586 · approximate"
+      },
+      "notes": "Quote: VP p. 219, \"en 1585 protestó porque en Nueva España las manufacturas «españolas» tenían que competir con las telas chinas\"; \"Un año después, con el mismo argumento y el de la pérdida de la plata en el Oriente, dicha corporación pidió la supresión del llamado galeón de Manila\"; note 27, \"Hoberman (1991), p. 215.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: the guild's protests in a historian's summary, from another historian's book. The quotation marks round 'Spanish' are hers."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: del Valle Pavón.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Seville, about New Spain · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 219"
+            },
+            "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 219, 225, 227, 231–232 on the page image). In Spanish.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C08",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "From 1569 to 1591 Granada's silk makers held the monopoly on exporting silk to the Americas, against the interests of Seville's merchants and craftsmen. Seville's wholesalers pressed the Crown and broke the monopoly in 1591, 'but it was too late', Gasch-Tomás writes: by 1600 the Philippines were supplying America with silks that were preferred over the Europeans'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1569 to 1600 · approximate"
+      },
+      "notes": "Quote: GT ch. 5 pp. 137 to 138, \"Granada enjoyed a monopoly on exporting silk to the relatively small American market from 1569 to 1591\"; \"This monopoly actually ran counter to the interests of Sevillian merchants and craftsmen\"; \"These Sevillian traders were finally able to break Granada's monopoly on exporting silk to the Americas in 1591, but it was too late. By 1600, the Philippines were already supplying America with silks that were preferred over those that the Europeans could supply.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one historian's account, from a 1986 book by Lorenzo Sanz, which has not been read for this set."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Gasch-Tomás.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Granada and Seville · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 5 pp. 137 to 138"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C09",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "In 1596, at the Seville guild's request, Philip II banned the sale and use of Chinese silks and clothing in Peru, on pain of losing all such goods and the ships that carried them. Lima's council blocked the order by legal means. It was ordered to be carried out in October 1600.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1596 to 1600 · approximate"
+      },
+      "notes": "Quote: VP p. 231, \"En 1596, a petición del consulado de Sevilla, Felipe II prohibió en Perú la venta y el uso de sedas y ropa chinas, con pena de «perdimiento de toda la que se trajere y tuviere y de los navíos en que viniere»\"; \"El cabildo de la ciudad de Los Reyes impidió que se ejecutara dicho mandato valiéndose de medios jurídicos\"; \"ésta se mandó ejecutar en octubre de 1600\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one historian, from printed law and the Mexico City minutes she cites."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: del Valle Pavón.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Peru, at Seville",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 231"
+            },
+            "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 219, 225, 227, 231–232 on the page image). In Spanish.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C10",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "On 18 October 1599 the city council of Lima wrote to the council of Mexico City about 'efforts of the residents of the city of Seville to hinder the entry of merchandise from China', which it called very damaging, and asked Mexico City's help.",
+      "temporal": {
+        "precision": "exact",
+        "label": "18 October 1599 · exact"
+      },
+      "notes": "Quote: GT ch. 4 p. 117, \"the information about efforts of the residents of the city of Seville to hinder the entry of merchandise from China to this kingdom, which is very damaging\"; GT ch. 4 p. 118, \"Lima, October 18th 1599\"; note 77, \"AHAM, Actas del Cabildo (17 December 1599)\". VP p. 231, \"en 1599 pidió a los regidores de México que su representante ante la corte real se uniera a los suyos\".\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high that the letter says it: the historian quotes it in English from the Mexico City minutes, and a second historian reports the same request. The minute he cites is of 17 December 1599; the letter's own date is 18 October."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Gasch-Tomás; del Valle Pavón.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Lima, to Mexico City · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 4 p. 117"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 4 p. 118"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "SV-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 231"
+            },
+            "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 219, 225, 227, 231–232 on the page image). In Spanish.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C11",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "In 1592 the Seville guild took over financing the warships that escorted the fleets to the Indies, by running the contract for the tax that paid for them. Del Valle Pavón writes that its pressure to close the Pacific trade grew once it had done so, and that it very probably pressed harder still because the money sent by the Pacific far exceeded what the fleets from New Spain brought to Spain.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1592 to 1600 · approximate"
+      },
+      "notes": "Quote: VP p. 225, \"en 1592, logró que el consulado de Sevilla se hiciera cargo de financiarla, mediante la administración del asiento del derecho de avería\". VP p. 227, \"la presión que ejercía el consulado de Sevilla para que se cerrara dicho comercio aumentó una vez que se hizo cargo de financiar la armada de la carrera de Indias\". VP p. 231, \"Es muy probable que el consulado de Sevilla ejerciera mayor presión para que se prohibiera el comercio del Pacífico\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one historian's reading of the guild's motives. 'Very probably' is hers."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: del Valle Pavón.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Seville · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 225"
+            },
+            "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 219, 225, 227, 231–232 on the page image). In Spanish.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          },
+          {
+            "sourceId": "SV-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 227"
+            },
+            "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 219, 225, 227, 231–232 on the page image). In Spanish.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          },
+          {
+            "sourceId": "SV-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 231"
+            },
+            "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 219, 225, 227, 231–232 on the page image). In Spanish.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C12",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "On 28 October 1603 the Cardinal-Archbishop of Seville answered the king's letter of September, after asking men who knew the Indies trade. The men he consulted agreed on five causes for the decline of Spain's trade with the Indies, and held the Philippine trade to be the most harmful. It filled New Spain and Peru, the letter says, with silks and linens of little value, so that when the fleets from Spain arrived they could not sell what they carried. The letter warns that the trade with the Indies had grown so weak that, unless the king acted quickly, it might collapse within a few years. A historian names the archbishop as Fernando Niño de Guevara, archbishop from 1601 to 1609. (Our translation.)",
+      "temporal": {
+        "precision": "exact",
+        "label": "28 October 1603 · exact"
+      },
+      "notes": "Quote: LTR p. 568, \"La primera de las Filipinas la tienen por la mas dañosa y perjudicial\"; LTR p. 568, \"hinchen de sedas y lienzos de poco valor á Nueva España y al Perú\"; LTR p. 569, \"no hallan salida de lo que llevan\"; LTR p. 572, \"De Sevilla 28 de octubre de 1603\". GT ch. 4 p. 115, \"the Cardinal-Archbishop of Seville himself, Fernando Niño de Guevara (1601–1609)\"; GT ch. 4 p. 115, \"This trade [the trans-Atlantic trade] has become so weak that if Your Majesty does not act quickly, in a few years this trade may collapse completely\"; GT ch. 4 p. 115, note 70, \"(28 October 1603)\".\nCheck: Live, Image (pp. 566, 568, 569), p. 572 Read; Gasch-Tomás p. 115 Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high that the letter says it. The archbishop reports what men of the trade at Seville told him; 'la tienen por' gives the judgement to them. The count of five is the letter's; the printed copy orders them loosely, so no number is given to the Philippine trade. The copy does not name him; the name is the historian's. The warning that the trade was weakening is the letter's, in the historian's English."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: the letters of 1603; Gasch-Tomás.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Seville · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-seville-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 568"
+            },
+            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole; pp. 566, 568, 569 on the page image). In Spanish; no published English translation is known.",
+            "form": "Primary letters, in a nineteenth-century printed collection",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          },
+          {
+            "sourceId": "SV-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 569"
+            },
+            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole; pp. 566, 568, 569 on the page image). In Spanish; no published English translation is known.",
+            "form": "Primary letters, in a nineteenth-century printed collection",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          },
+          {
+            "sourceId": "SV-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 572"
+            },
+            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole; pp. 566, 568, 569 on the page image). In Spanish; no published English translation is known.",
+            "form": "Primary letters, in a nineteenth-century printed collection",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          },
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 4 p. 115"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 4 p. 115, note 70"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C13",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "In his answer he did not ask for the trade to be closed. He feared the islands would be abandoned and the preaching there would end. But he warned the king of a second danger: if the Indies, with Peru's vineyards and the silks, linens and iron the Philippines supplied, could live without Spain, Spain could not be sure of keeping them. (Our translation.)",
+      "temporal": {
+        "precision": "year",
+        "label": "1603 · year"
+      },
+      "notes": "Quote: LTR p. 569, \"se han de despoblar, y el miedo de que ha de cesar la predicación\"; LTR p. 569, \"pueden vivir sin nescesidad de España, no habrá seguridad dellas\". GT ch. 4 p. 115, \"if the Indies can survive without Spain there is no sure way to keep them\".\nCheck: Live, Image; Gasch-Tomás p. 115 Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high that he wrote it: a Seville churchman's fear, not a fact about New Spain. The English is ours. A historian's English of the same sentence agrees."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: the letters of 1603; Gasch-Tomás.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Seville · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-seville-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 569"
+            },
+            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole; pp. 566, 568, 569 on the page image). In Spanish; no published English translation is known.",
+            "form": "Primary letters, in a nineteenth-century printed collection",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          },
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 4 p. 115"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C14",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "In September 1603 the king wrote from Valladolid to the Cardinal-Archbishop. Seville's merchants, he wrote, had asked him to forbid the trade altogether. By his viceroys' and governors' letters, more than two million in silver and coin was carried away each year, most of it, in his words, 'to the kingdoms of infidels'. The letter names no coin for the two million. He added that the Philippines complained that the trade was carried on by people of New Spain and Peru, and that the islands' own residents did not get the benefit. (Our translation.)",
+      "temporal": {
+        "precision": "exact",
+        "label": "21 September 1603 · exact"
+      },
+      "notes": "Quote: LTR p. 566, \"suplicádoseme mandase prohibir de todo punto aquella contratación\"; \"pasan de dos millones en plata y reales lo que se lleva dello cada año\"; \"la mayor parte dello á los reinos de infieles\"; \"se hace aquella contratación por mano de otras personas de la Nueva España y el Perú\"; \"sin que gocen aquel beneficio los vecinos de las islas\".\nCheck: Live, Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high that he wrote it. The two million is the viceroys' figure as he repeats it, not a count. 'Infidels' is the king's word. The request to forbid the trade is the merchants', in the king's report of it. The day is the record's. The English is ours."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: the letters of 1603.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Valladolid, about the Philippine trade · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 566"
+            },
+            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole; pp. 566, 568, 569 on the page image). In Spanish; no published English translation is known.",
+            "form": "Primary letters, in a nineteenth-century printed collection",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C15",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "New Spain was the kingdom the king of Spain ruled through a viceroy, his governor, in Mexico City. A historian reports that the viceroys, the Count of Monterrey (1595 to 1603) and the Marquis of Montesclaros (1603 to 1607), told the king that the limits on the Pacific trade could not be enforced. With Luis de Velasco after them, they advised taxing the trade more heavily in place of restricting it. They gave reasons for letting it grow: more royal duties, cheap cloth for Mexico and Peru, a living for the Spanish at Manila, and the conversion of Chinese and Japanese people.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "c. 1595–1607 · approximate"
+      },
+      "notes": "Quote: VP p. 232, \"los virreyes conde de Monterrey (1595-1603) y marqués de Montesclaros (1603-1607) afirmaron que era imposible hacer cumplir las restricciones impuestas al comercio del Pacífico y, junto con Luis de Velasco (1607-1611), sugirieron incrementar los gravámenes sobre dicho tráfico, en lugar de limitarlo\"; \"destacaron la necesidad de vender telas baratas en México y Perú, brindar un medio de vida a la población hispana residente en Manila, y convertir al cristianismo a chinos y japoneses\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: at third hand. Del Valle Pavón cites a 1991 book by Hoberman, which has not been read for this set. The first sentence is background. Velasco's years run past 1603; the Claim keeps him to the third sentence."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: del Valle Pavón.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Mexico City, about the Pacific trade · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 232"
+            },
+            "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 219, 225, 227, 231–232 on the page image). In Spanish.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C16",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "On 6 May 1602 the city council of Mexico City asked the king to close the Philippine trade entirely. Three million, it said, left New Spain for the Philippines every year, and more than twelve million in the past five years. The minute names no coin; historians read pesos. (Our translation.)",
+      "temporal": {
+        "precision": "exact",
+        "label": "6 May 1602 · exact"
+      },
+      "notes": "Quote: VP p. 231, \"a mediados de 1602 pidió a Felipe III cerrar totalmente el comercio con Filipinas, porque se extraían «todos los años tres millones [de pesos] y que de cinco años a esta parte han salido más de doce [millones de pesos]»\"; VP p. 231, note 83, \"Actas de Cabildo, México, 6 de mayo de 1602\".\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high that the minute says it: a council's plea, not a count. The brackets in the quote are the historian's."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: del Valle Pavón.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Mexico City · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 231"
+            },
+            "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 219, 225, 227, 231–232 on the page image). In Spanish.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          },
+          {
+            "sourceId": "SV-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 231, note 83"
+            },
+            "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 219, 225, 227, 231–232 on the page image). In Spanish.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C17",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Earl J. Hamilton's tables of registered gold and silver reaching Spain give, in pesos a year, ten-year averages of 13.9 million for 1591 to 1600 and 11.2 million for 1601 to 1610. Public receipts fell from 4.2 to 3.0 million, private from 9.7 to 8.1 million. He writes that there was smuggled treasure too, and that no one can say how much.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1591 to 1610 · approximate"
+      },
+      "notes": "Quote: HAM p. 464, Table A, \"1591-1600 4,199,533.3 9,723,139.3 13,922,672.6\"; \"1601-1610 3,013,912.9 8,147,794.1 11,161,707.0\". HAM p. 468, \"Of course, there was smuggled specie also. From the nature of the case, no one can say how much.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: a count of registered treasure only, by a historian writing in 1929. These are ten-year averages, so they say nothing of 1603 alone."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Hamilton.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Spain · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 464, Table A"
+            },
+            "citation": "Earl J. Hamilton, \"Imports of American Gold and Silver Into Spain, 1503-1660\", *Quarterly Journal of Economics* 43, no. 3 (1929), 436–472 (pp. 464, 466–468 on the page image).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "SV-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 468"
+            },
+            "citation": "Earl J. Hamilton, \"Imports of American Gold and Silver Into Spain, 1503-1660\", *Quarterly Journal of Economics* 43, no. 3 (1929), 436–472 (pp. 464, 466–468 on the page image).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C18",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Hamilton names ten causes for the fall in registered gold and silver after 1600: more interloping, mining costs rising against fixed metal prices, poorer mines, a higher defence tax, the loss of mine labour, more trade with the East, delays in delivering private treasure, payment for private bullion in copper coin, seizures of private treasure late in Philip IV's reign, and more wealth kept in the Indies. He does not say how much each counted.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1600 to 1630 · approximate"
+      },
+      "notes": "Quote: HAM p. 466, \"The period 1600-30 showed a marked decline\"; \"the following causes may be named: an increase in interloping; a rise in the expenses of mining together with fixed prices of the precious metals; a decrease in the fertility of the mines; an increase in the avería\". HAM p. 467, \"decimation of the labor supply by rude work in the mines; an increase in trade with the Orient; unnecessary delay in the delivery of private treasure; delivery of private bullion in vellon at more than its market value; a revival of the practice of sequestration in the closing years of the reign of Philip IV; and an increase in the wealth and population of the Indies\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one historian's list, with no weights. 'Trade with the Orient' is one cause in ten."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Hamilton.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Spain · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 466"
+            },
+            "citation": "Earl J. Hamilton, \"Imports of American Gold and Silver Into Spain, 1503-1660\", *Quarterly Journal of Economics* 43, no. 3 (1929), 436–472 (pp. 464, 466–468 on the page image).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "SV-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 467"
+            },
+            "citation": "Earl J. Hamilton, \"Imports of American Gold and Silver Into Spain, 1503-1660\", *Quarterly Journal of Economics* 43, no. 3 (1929), 436–472 (pp. 464, 466–468 on the page image).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C19",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Hamilton found raw silk, 'presumably Chinese', carried to Spain on the New Spain fleet as early as 1594, and Chinese silk named in the accounts of the New Spain fleet of 1609. By his figures its value rose from 18,233 ducats in 1594 to 88,687 ducats in 1609.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1594 to 1609 · approximate"
+      },
+      "notes": "Quote: HAM p. 467, note 2, \"As early as 1594, raw silk (presumably Chinese) was carried to Spain on the New Spain fleet; and the accounts for the New Spain fleet of 1609 stated specifically that Chinese silk ('seda que biene de la China') was brought to the motherland\"; \"the value of the silk increased from 18,233 ducats in 1594 to 88,687 ducats in 1609 (A. de I., Indiferente General, 147-2-16)\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one historian, from fleet accounts he cites. 'Presumably' is his; the 1594 silk is not named as Chinese in what he quotes. Its two years are the drawn route's dates."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Hamilton.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "New Spain to Spain · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 467, note 2"
+            },
+            "citation": "Earl J. Hamilton, \"Imports of American Gold and Silver Into Spain, 1503-1660\", *Quarterly Journal of Economics* 43, no. 3 (1929), 436–472 (pp. 464, 466–468 on the page image).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C20",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "In a sample of 131 inventories made at death in Seville between 1580 and 1630, 39 (29.8 per cent) held Asian goods. In 122 from Mexico City, 84 (68.9 per cent) did. In Seville even the richest were divided: of 78 inventories valued above one million maravedís, 30 held any Asian item.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1580 to 1630 · approximate"
+      },
+      "notes": "Quote: GT ch. 6 p. 167, Table 7, \"TOTAL 122 84 68.9 131 39 29.8\"; Seville rows \"1,000,001 to 5,000,000 ... 36 15 41.6\" and \"> 5,000,000 ... 42 15 35.7\"; title, \"Asian products in probate inventories of Mexico City and Seville by wealth group (as indicated by total value), 1580–1630\".\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high that the table gives it. The sample is the historian's own, and it leans to the rich. The 78 and 30 are sums of his two top Seville rows."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Gasch-Tomás.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Seville and Mexico City · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 6 p. 167, Table 7"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C21",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "The Seville sample is mostly high nobles, merchants, and rich artisans and officials: about 5 per cent of the city's people, the historian writes.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1580 to 1630 · approximate"
+      },
+      "notes": "Quote: GT14 p. 198, \"the sample is mostly comprised of high nobles, merchants and rich artisans and bureaucrats, which is to say, according to literature on demography and social composition of early modern Seville, around 5 per cent of Seville's inhabitants\".\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high that he says it. It is his estimate of whom the sample stands for."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Gasch-Tomás 2014.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Seville · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 198"
+            },
+            "citation": "José Luis Gasch-Tomás, \"Globalisation, market formation and commoditisation in the Spanish Empire\", *Revista de Historia Económica* 32, no. 2 (2014), 189–221 (pp. 198, 208–209 on the page image).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C22",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "No probate inventory of a Seville retailer in Gasch-Tomás's search listed Chinese silk among its stock, though some sold other imports such as Italian silks. He concludes that Sevillians got Asian goods as gifts and commissions from relatives and trusted people living in the Americas.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "c. 1580–1630 · approximate"
+      },
+      "notes": "Quote: GT14 p. 208, \"Not one probate inventory of Seville retailers had Chinese silks among supplies — although some did retail other imports such as Italian silks\"; GT14 p. 208, note 22, \"No one records Chinese silk or any other Asian product in their stock\". GT14 p. 209, \"This gap was filled by the supply of these goods by relatives and trustworthy people living in the Americas.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: a conclusion from the absence of silk in a few shop inventories. The page does not say how many. His note introduces the list as Mexico City's, but the archive it cites is Seville's, and the main text is about Seville."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Gasch-Tomás 2014.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Seville · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 208"
+            },
+            "citation": "José Luis Gasch-Tomás, \"Globalisation, market formation and commoditisation in the Spanish Empire\", *Revista de Historia Económica* 32, no. 2 (2014), 189–221 (pp. 198, 208–209 on the page image).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "SV-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 208, note 22"
+            },
+            "citation": "José Luis Gasch-Tomás, \"Globalisation, market formation and commoditisation in the Spanish Empire\", *Revista de Historia Económica* 32, no. 2 (2014), 189–221 (pp. 198, 208–209 on the page image).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "SV-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 209"
+            },
+            "citation": "José Luis Gasch-Tomás, \"Globalisation, market formation and commoditisation in the Spanish Empire\", *Revista de Historia Económica* 32, no. 2 (2014), 189–221 (pp. 198, 208–209 on the page image).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C23",
+      "claimClass": "Disputed",
+      "sensitive": false,
+      "wording": "The figures for silver sent across the Pacific do not agree, because they count different things. The rules of 1593 let Manila's merchants send goods worth 250,000 pesos to Acapulco and take back 500,000 pesos, capital and profit. The fleets from New Spain carried metals and goods to Spain worth, on average, just over a million pesos a year in 1595 to 1600. For the first half of the 1600s, some historians estimate about 51 tonnes of silver a year across the Pacific; another estimated 17. A historian writes that Atlantic trade between New Spain and Castile was always larger than the Pacific trade.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1593 to 1650 · approximate"
+      },
+      "notes": "Quote: VP p. 227, \"Únicamente podían llevar a Acapulco mercancías por valor de 250.000 pesos y retornar con 500.000 pesos de principal y ganancias\". GT ch. 5 p. 136, \"legally limited to a maximum of 250,000 pesos per year, although this figure does not reflect the value of contraband\". VP p. 231, \"el valor de los metales y las mercancías que se enviaron en las flotas de Nueva España a la Península para la Corona, mercaderes, particulares y bienes de difuntos, cuyo promedio fue de poco más de un millón de pesos entre 1595 y 1600\". GT ch. 3 p. 71, \"Authors including Chuang, Flynn, Giráldez, and von Glahn have estimated about 51 tonnes of silver per annum for the first half of the seventeenth century; in contrast, Tepaske estimated an amount equal to only 17 tonnes\"; \"The levels of Atlantic trade between New Spain and Castile were always higher than the levels of trans-Pacific trade.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: each figure has an owner and counts a different thing: a legal limit, a remittance of metals and goods, two modern estimates. They are not converted and not added."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: del Valle Pavón; Gasch-Tomás.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "the Pacific and the Atlantic · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 227"
+            },
+            "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 219, 225, 227, 231–232 on the page image). In Spanish.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          },
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 5 p. 136"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "SV-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 231"
+            },
+            "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 219, 225, 227, 231–232 on the page image). In Spanish.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          },
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 3 p. 71"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C24",
+      "claimClass": "Disputed",
+      "sensitive": false,
+      "wording": "Whether Chinese silk hurt Spain's silk makers is argued. Gasch-Tomás writes that there was no crisis in Castile's silk industries until the 1600s, that some of the raw Chinese silk reaching Seville went on to the silk centres of Toledo and Granada, and that it 'might actually have benefited' Spain's silk craftsmen and tailors, especially in Granada. He says this cannot be proved, for want of silk prices from Granada.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "16th–17th c. · approximate"
+      },
+      "notes": "Quote: GT ch. 5 p. 138, \"the importation of Chinese raw silk might actually have benefited Iberian silk craftsmen and tailors, especially in Granada, and hence delayed the crisis that affected other economic sectors of Castile\"; \"There was no crisis in the silk industries of Castile until the seventeenth century.\" GT ch. 5 p. 139, \"the final destination of some of the Chinese raw silk arriving in Seville was silk manufacturing centres, such as those in Toledo and Granada\"; \"this cannot be proved because of the absence of price series for silk in Granada\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one historian's reading, against the complaints of the time, such as the report of 1628. He says himself that the proof is missing."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Gasch-Tomás.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Spain · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 5 p. 138"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C25",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "On 31 December 1604 the king issued new decrees on the Pacific trade. He kept the limits Philip II had set in 1593, cut the ships' size from 400 to 200 tons, and moved much of the running of the trade to the authorities at Manila. Del Valle Pavón writes that the complaint of Mexico City's council and the demands of Seville's guild, which saw its monopoly failing, weighed more than the arguments of the authorities in the Indies.",
+      "temporal": {
+        "precision": "exact",
+        "label": "31 December 1604 · exact"
+      },
+      "notes": "Quote: VP p. 232, \"La denuncia del cabildo de México sobre las enormes sumas de plata que se perdían en el Oriente y las demandas del consulado de Sevilla que veía decaer su monopolio, tuvieron mayor peso que los argumentos de las autoridades indianas\"; \"redujo el arqueo de los navíos de 400 a 200 toneladas\". VP p. 227, \"en enero de 1593 Felipe II impulsó un conjunto de regulaciones en el tráfico del Pacífico\". \"Reales cédulas dadas en Valladolid el 31 de diciembre de 1604\" (del Valle Pavón, p. 233, note 87); \"first issued in 1593 and re-issued in 1604 and 1619\" (Seijas, p. 77, note 10)\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one historian's reading of why the king decided as he did. She gives 300 tons for the ships allowed in 1593 (p. 227) and 400 for the ships the 1604 decree cut; the page does not explain the difference."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: del Valle Pavón; Seijas.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Valladolid, about New Spain and the Philippines · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 232"
+            },
+            "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 219, 225, 227, 231–232 on the page image). In Spanish.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          },
+          {
+            "sourceId": "SV-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 227"
+            },
+            "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 219, 225, 227, 231–232 on the page image). In Spanish.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          },
+          {
+            "sourceId": "SV-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 233, note 87"
+            },
+            "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 219, 225, 227, 231–232 on the page image). In Spanish.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          },
+          {
+            "sourceId": "SV-S10",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 77, note 10"
+            },
+            "citation": "Tatiana Seijas, *Asian Slaves in Colonial Mexico: From Chinos to Indians* (Cambridge University Press, 2014), ch. 3, \"The Rise and Fall of the Transpacific Slave Trade\", pp. 73–108 (read whole; pp. 74, 77, 84, 85, 86, 87, 88, 94, 97 on the page image).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "full text reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C26",
+      "claimClass": "Supported fact",
+      "sensitive": true,
+      "wording": "One man's account survives. In 1607 Gregorio Moreno petitioned the government at Seville. The record has him call himself 'an Indian of the Chinese nation from the Philippine islands'. It names an owner, don Lope de Ulloa. Moreno said he had been taken from his land and his parents' home, and carried to Mexico, to Peru, back to Mexico and then to Spain, 'more than 4,500 leagues', and was now 'helpless in a distant land'. The king granted him money for the journey home; the historian who found the case adds that it proved difficult for him to collect. His account reaches us through a petition, in a historian's English.",
+      "temporal": {
+        "precision": "year",
+        "label": "1607 · year"
+      },
+      "notes": "Quote: \"an Indian of the Chinese nation from the Philippine islands\" (Seijas, p. 85); \"removed from his land and the home of his parents\" (Seijas, p. 86); \"helpless in a distant land\" (Seijas, p. 86); \"more than 4,500 leagues\" (Seijas, p. 86); \"yndio de nacion chino de las islas Filipinas\" (Seijas, p. 86, note 44)\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one petition, found by one historian and given in her English. It is the only account by a person carried east in the Sources read for this set. Whether he collected the money, and whether he got home, is not known. The year 1607 is the date of the papers in her notes; her own sentences give no year."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Seijas.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Seville, about New Spain and Peru · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S10",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 85"
+            },
+            "citation": "Tatiana Seijas, *Asian Slaves in Colonial Mexico: From Chinos to Indians* (Cambridge University Press, 2014), ch. 3, \"The Rise and Fall of the Transpacific Slave Trade\", pp. 73–108 (read whole; pp. 74, 77, 84, 85, 86, 87, 88, 94, 97 on the page image).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "full text reviewed"
+          },
+          {
+            "sourceId": "SV-S10",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 86"
+            },
+            "citation": "Tatiana Seijas, *Asian Slaves in Colonial Mexico: From Chinos to Indians* (Cambridge University Press, 2014), ch. 3, \"The Rise and Fall of the Transpacific Slave Trade\", pp. 73–108 (read whole; pp. 74, 77, 84, 85, 86, 87, 88, 94, 97 on the page image).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "full text reviewed"
+          },
+          {
+            "sourceId": "SV-S10",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 86, note 44"
+            },
+            "citation": "Tatiana Seijas, *Asian Slaves in Colonial Mexico: From Chinos to Indians* (Cambridge University Press, 2014), ch. 3, \"The Rise and Fall of the Transpacific Slave Trade\", pp. 73–108 (read whole; pp. 74, 77, 84, 85, 86, 87, 88, 94, 97 on the page image).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "full text reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C27",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "In the Seville merchant guild's minutes of 21 May 1611, Francisco Gallo de Escalada said that goods from Castile had no value in New Spain 'because of the considerable merchandise that comes there from China', that this trade 'consumes the silver of New Spain', and that 'more than three million in silver goes there every year'. Gasch-Tomás writes that the minutes of such meetings are full of merchants' calls to prohibit the Pacific trade outright.",
+      "temporal": {
+        "precision": "exact",
+        "label": "21 May 1611 · exact"
+      },
+      "notes": "Quote: GT ch. 4 p. 116, \"The merchandise from Castile has no value there because of the considerable merchandise that comes there from China. This trade consumes the silver of New Spain\"; \"more than three million in silver goes there every year\"; \"The minutes of such meetings are full of merchants' declarations that argued for outright prohibiting trans-Pacific trade\"; note 71, \"AGI, Consulados, L. 1 (21 May 1611).\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: a merchant's words in a historian's English, from minutes he cites. The three million is a speaker's claim, not a count."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Gasch-Tomás.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Seville · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-seville-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 4 p. 116"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C28",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "In Seville cathedral's accounts, Chinese silk cost less than Castilian: velvet 1,564 against 1,683 maravedís a vara (1608); taffeta 170 against 258 and satin 340 against 799 (1612); raw silk 136 against 161 maravedís an ounce (1612); damask 442 against 948 (1610) and 442 against 883 (1613). Most of the Castilian silk was from Granada.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1608 to 1613 · approximate"
+      },
+      "notes": "Quote: GT15 p. 24, Table 4, \"Average prices of silk produced in Castile and China (maravedís/vara or onza). Seville, early 17th century\"; the rows as given; \"Source: Archivo de la Catedral de Sevilla (henceforth ACS), Fábrica, Adventicios\"; \"Most silk from Castile is from Granada.\"\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high that the cathedral's accounts give these prices, as the historian reports them. They are one buyer's prices."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Gasch-Tomás 2015.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Seville · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-seville-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S08",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 24, Table 4"
+            },
+            "citation": "José Luis Gasch-Tomás, \"Transport costs and prices of Chinese silk in the Spanish Empire. The case of New Spain, c. 1571-1650\", *Revista de Historia Industrial* 24, no. 60 (2015), 15–47 (p. 24 on the page image).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C29",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Horacio Levanto, a Genoese merchant made Castilian, who had lived fifteen years in New Spain and settled in Seville in 1610, wrote a report for the Council of the Indies on the trade of China with New Spain. He asked it to ban only the silk, the most competitive cloth, and keep the trade in other cloth open. His report is undated; another report of the 1620s dates it to 1621.",
+      "temporal": {
+        "precision": "year",
+        "label": "1621 · year"
+      },
+      "notes": "Quote: GT ch. 4 p. 116, \"Horacio Levanto, a Genoese merchant and naturalised Castilian who settled in Seville in 1610\"; \"after having been in New Spain for fifteen years\"; \"in 1621 sent the Indies Council his 'Report on the Trade of China with New Spain and These Kingdoms'\". GT ch. 4 p. 117, \"Levanto proposed that the Indies Council prohibit only the trade of silk, which was the most competitive textile, while keeping open the trade of other textiles (e.g., cotton)\"; note 74, \"Although this report is not dated, the report sent to the King by the procurador general of the Philippines in the 1620s dates Levanto's report to 1621\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one historian, from the report he cites. The year comes from a second report, as his note says."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Gasch-Tomás.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Seville · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 4 p. 116"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 4 p. 117"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C30",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "By value, about 96 per cent of the Asian textiles reaching Seville from New Spain in about 1600 to 1640 was raw Chinese silk: thrown, bundled, floss and long-pile. Woven Chinese silks were seldom in the Atlantic fleets from New Spain to Castile.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "c. 1600–1640 · approximate"
+      },
+      "notes": "Quote: GT ch. 5 p. 134, Figure 8, \"Percentage of Asian textile values (by type of textile) arriving in Seville from New Spain, ca. 1600–1640\"; \"Chinese raw silk 96%\". GT ch. 5 p. 135, \"about 96 per cent of all Asian textiles coming in to Seville from New Spain was raw Chinese silk (see Figure 8), mainly in the form of thrown silk, bundled silk, floss silk, and long-pile silk\"; \"the Atlantic fleets that sailed from New Spain to Castile seldom contained Chinese semi-manufactured silk fabrics\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one historian's count from the registers of ships arriving at Seville. The share is by value, over forty years; it is not a figure for 1603."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Gasch-Tomás.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "New Spain to Seville · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 5 p. 134, Figure 8"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 5 p. 135"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C31",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "In 1628 a report to the king and the Council of the Indies by Juan Velázquez Madridejos, probably a merchant of the Seville or Granada area, asked for the trade between New Spain and China to be banned. It called the silk trade 'very pernicious', said that in the Americas 'people buy less merchandise from Spain than they used to', and warned of 'such great damage, especially to the producers of silk, that every day the production of silk decreases'.",
+      "temporal": {
+        "precision": "year",
+        "label": "1628 · year"
+      },
+      "notes": "Quote: GT ch. 5 p. 136, \"Reasons for Not Allowing Trade with China\"; \"sent to the King and the Indies Council in 1628\"; \"probably a merchant from the area of Seville or Granada\"; \"the entry of silk in the Indies and Spain from China and its trade is very pernicious\"; \"people buy less merchandise from Spain than they used to\"; \"such great damage, especially to the producers of silk, that every day the production of silk decreases\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one writer's case, in a historian's English. 'Probably' is the historian's."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Gasch-Tomás.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Seville or Granada, to the king · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 5 p. 136"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C33",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "In Seville the customs duty on the Indies trade was run by tax farmers in most years from 1595. From 1596 to 1604, Lamikiz writes, their quarrels with the merchants returned: whenever the tax farmers tried to set the market price of goods for the fleet, the merchants refused to load them, and the House of Trade ordered the tax farmers to back down so that the fleet's sailing was not held up. He cites a paper on sworn declarations of goods, dated at Seville on 11 July 1603, in the merchant guild's records.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1595 to 1604 · approximate"
+      },
+      "notes": "Quote: LAM p. 174, \"in Seville and Cadiz it was managed by tax farmers in 85 of the years between 1595 and 1700\"; \"Even though the two taxes were contracted out\". LAM p. 182, \"the quarrels at the customs houses resurfaced from 1596 to 1604. Every attempt the tax farmers made to determine the market price of the merchandise was met by merchants' refusal to load their goods onto the fleet ships. The House of Trade would then order the tax farmers to back down so that «the fleet's dispatch was not impeded»\"; note 19, \"«Junta sobre las relaciones juradas», Seville, 11 July 1603, AGI, Consulados, L.1, f. 114r.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one historian, from papers not read for this set. The 1603 paper is about sworn declarations, not about China. Who held the customs lease in 1603 is not on a page read for this set."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Lamikiz.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Seville · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-seville-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S09",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 174"
+            },
+            "citation": "Xabier Lamikiz, \"The fiscal transformation of the Spanish Carrera de Indias in the 17th century: a reinterpretation\", *Revista de Historia Económica* 42 (2024), 171–192 (pp. 172, 174, 177, 182 on the page image).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "SV-S09",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 182"
+            },
+            "citation": "Xabier Lamikiz, \"The fiscal transformation of the Spanish Carrera de Indias in the 17th century: a reinterpretation\", *Revista de Historia Económica* 42 (2024), 171–192 (pp. 172, 174, 177, 182 on the page image).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C34",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "In 1603 Lucio Gutiérrez, who lived at Jalapa, sent his sisters in Castile several pieces of Chinese silk, damasks and Chinese silk circlets. Gasch-Tomás cites the case among the registers of ships coming into Seville from New Spain, which, he writes, 'are full of similar examples'.",
+      "temporal": {
+        "precision": "year",
+        "label": "1603 · year"
+      },
+      "notes": "Quote: GT14 p. 209, \"In 1603 Lucio Gutiérrez, a resident of Jalapa, sent his sisters in Castile several pieces of Chinese silk, damasks and Chinese silk circlets\"; note 25, \"AGI, Contratación, 1804, pp. 33-35. The «inward registers of ships to Seville from New Spain» are full of similar examples\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one historian, from a register he cites. The page says 'Castile', not Seville, and gives no port or route; it is one example of silk sent east."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Gasch-Tomás 2014.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "New Spain to Castile · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 209"
+            },
+            "citation": "José Luis Gasch-Tomás, \"Globalisation, market formation and commoditisation in the Spanish Empire\", *Revista de Historia Económica* 32, no. 2 (2014), 189–221 (pp. 198, 208–209 on the page image).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C35",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Spain's trade with its American lands ran from a group of ports in western Andalusia, Seville among them. From Seville a royal office, the House of Trade, supervised that trade and its ships. Two fleets of armed merchant ships sailed: one to Veracruz, the main seaport of New Spain, and one to Cartagena and Portobelo on the Isthmus of Panama, the first stage of the route to Peru. A merchants' guild in Seville, the Consulado, dealt with merchants' disputes and spoke for the transatlantic traders to the Crown. In 1592 Mexico City's own new guild took charge of landing the fleet's goods at Veracruz.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1592 to 1603 · approximate"
+      },
+      "notes": "Quote: LAM p. 172, \"a port complex in western Andalusia—Seville, Sanlúcar de Barrameda and Cadiz—from which all exchanges and communications with Spanish America were conducted\"; \"one destined for Veracruz (the main seaport of New Spain) and another for Tierra Firme, that is, Cartagena de Indias and Portobelo (in the isthmus of Panama, the first stage in the trade route to Peru)\"; \"a consulado or merchant guild located in Seville that administered mercantile justice and represented the community of transatlantic merchants before other institutions, notably the Crown\". PH p. 77, \"the so-called House of Trade (Casa de Contratación). From Seville, it supervised and regulated private trade and the vessels that carried it\". VP p. 225, \"el consulado de México se hizo cargo de asegurar el desembarco de las mercancías de la flota, contribuyó a que se terminaran las obras de fortificación de Veracruz\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: historians' descriptions of the system as it stood in these years, and a second historian on Mexico City's guild from 1592."
+      },
+      "independenceNote": "3 Sources cited; lineage as recorded: Lamikiz; Phillips; del Valle Pavón.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Seville · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-seville-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S09",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 172"
+            },
+            "citation": "Xabier Lamikiz, \"The fiscal transformation of the Spanish Carrera de Indias in the 17th century: a reinterpretation\", *Revista de Historia Económica* 42 (2024), 171–192 (pp. 172, 174, 177, 182 on the page image).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "SV-S06",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 77"
+            },
+            "citation": "Carla Rahn Phillips, \"The growth and composition of trade in the Iberian empires, 1450-1750\", in James D. Tracy (ed.), *The Rise of Merchant Empires* (Cambridge: Cambridge University Press, 1990), p. 77 (on the page image).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "SV-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 225"
+            },
+            "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 219, 225, 227, 231–232 on the page image). In Spanish.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C36",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Gasch-Tomás writes that some textiles exported from Seville to the Americas were sent back to Seville because they could not be sold there, and that letters from Mexico City merchants to relatives and partners in Castile admitted that Castilian fabrics could not compete.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "c. 1600 · approximate"
+      },
+      "notes": "Quote: GT ch. 5 p. 136, \"some textiles exported from Seville to the Americas were returned to Seville because they could not be sold in American markets\"; \"Letters from merchants who lived in Mexico City to their relatives and partners in Castile also acknowledged the limited competitiveness of Castilian fabrics\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one historian, from customs and merchants' papers he cites, with no year given for the returns. It agrees with the archbishop's complaint but does not measure it."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Gasch-Tomás.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Seville and the Americas · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 5 p. 136"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C37",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Pike writes that only at the very end of the 1500s did Seville's business life move off the cathedral steps. After Archbishop Cristóbal de Rojas asked Philip II in 1572 to end the merchants' and bankers' misuse of the cathedral, an Exchange was built, which by the opening of the new century had replaced the old centre.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1572 to 1600 · approximate"
+      },
+      "notes": "Quote: PK p. 11, \"It was only at the very end of the century that Sevillian commercial and financial life ceased to radiate outward from the terrace, steps, and plaza of the Cathedral. The plea of Archbishop Cristóbal de Rojas to Felipe II in 1572 to end the desecration of the Cathedral by the merchants and bankers resulted in the construction of the Exchange, which had by the opening of the new century replaced the former center.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one historian, with no note on the sentence. It dates the Gradas line to before 1600."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Pike.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Seville · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-seville-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 11"
+            },
+            "citation": "Ruth Pike, \"Seville in the Sixteenth Century\", *Hispanic American Historical Review* 41, no. 1 (1961), 1–30 (pp. 2, 11–13 on the page image).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C38",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Historians explain Seville's side by two things. Gasch-Tomás writes that Seville's merchants pressed the Crown to close the Manila galleon trade not only because part of America's silver went that way, but because the Pacific trade was taking part of the American cloth market, which they saw as their own. Del Valle Pavón ties the guild's pressure to the size of the money sent across the Pacific.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "c. 1585–1611 · approximate"
+      },
+      "notes": "Quote: GT ch. 5 p. 135, \"Sevillian merchants pressured the Crown to close the Manila Galleon trade not only because a part of American silver was diverted to this route but also because the trans-Pacific trade was stealing some of the American clothing market, which they viewed as their own.\" VP p. 231, \"Es muy probable que el consulado de Sevilla ejerciera mayor presión para que se prohibiera el comercio del Pacífico, ya que las cifras mencionadas excedían notablemente el valor de los metales y las mercancías que se enviaron en las flotas de Nueva España a la Península\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: an explanation, not a record. Two historians give it; one gives both halves."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Gasch-Tomás.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Seville · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 5 p. 135"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C39",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "On 12 January 1607 an alderman of Mexico City, Francisco Escudero de Figueroa, told the council that the king's decrees limited the money sent to China, and that the Philippines might be emptied of people. He reported that, after consulting the viceroy, he accepted that one or two men should go to the king's court to ask the king to keep the trade, and he asked the council to discuss it. Gasch-Tomás writes that the council sent one or two representatives.",
+      "temporal": {
+        "precision": "exact",
+        "label": "12 January 1607 · exact"
+      },
+      "notes": "Quote: GT ch. 4 p. 118, \"the decrees made public under the king's command limit the consignments of money to China\"; \"the kingdom may be depopulated at a time when people are needed more than ever to keep the Philippines and the Maluku\"; \"one or two knights must go to the King's Court to ask His Majesty to keep that trade\"; \"I ask Your Honour to discuss this issue\"; \"the city council of Mexico dispatched one or two representatives to the King's Court to negotiate over commercial restrictions\"; note 78, \"AHAM, Actas del Cabildo (12 January 1607)\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: the quoted minute records an alderman's proposal; that the council sent anyone is the historian's statement. In 1602 the same council had asked for the trade to be shut."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Gasch-Tomás.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Mexico City · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 4 p. 118"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C43",
+      "claimClass": "Disputed",
+      "sensitive": false,
+      "wording": "A historian, José Luis Gasch-Tomás, reads the archbishop more strongly than the letter does. He writes that the archbishop 'interceded with the King on behalf of the Sevillian oligarchies', in rhetoric 'perhaps exaggerated to reflect the archbishop's interests', and later groups him with Seville's merchants, 'who had sought the closure of trans-Pacific trade and abandonment of the Philippines'. The letter answers the king's own request. It does not ask for closure, and it fears that the islands would be abandoned. For the archbishop, the historian's notes cite this letter only.",
+      "temporal": {
+        "precision": "year",
+        "label": "1603 · year"
+      },
+      "notes": "Quote: GT ch. 4 p. 115, \"interceded with the King on behalf of the Sevillian oligarchies\"; \"The rhetoric, though perhaps exaggerated to reflect the archbishop's interests, reveals how much the Manila Galleon trade was damaging the businesses of Seville's merchants\"; note 70, the letter in vol. 52 of the printed collection. GT ch. 4 p. 117, \"Levanto was less radical than the Cardinal-Archbishop and the Sevillian merchants, who had sought the closure of trans-Pacific trade and abandonment of the Philippines\".\nChallenges: LTR p. 569 (Live, Image), \"se han de despoblar, y el miedo de que ha de cesar la predicación\".\nCheck: Image; the challenge row Live",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: a historian's reading set against the letter he cites. The sentence on p. 117 has no note of its own, and no other source for the archbishop appears in his chapter."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Gasch-Tomás; the letters of 1603.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Seville · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 4 p. 115"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 4 p. 117"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [
+          {
+            "sourceId": "SV-S01",
+            "stance": "challenges",
+            "locator": {
+              "status": "verified",
+              "text": "p. 569"
+            },
+            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole; pp. 566, 568, 569 on the page image). In Spanish; no published English translation is known.",
+            "form": "Primary letters, in a nineteenth-century printed collection",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          }
+        ],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C44",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Gasch-Tomás writes that the wholesalers of Mexico City's merchant guild asked the king to relax the limits on the Pacific trade, and that, pressed by Seville's wholesalers, they wrote to merchants and institutions in Peru for help against the limits.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "c. 1592–1604 · approximate"
+      },
+      "notes": "Quote: GT ch. 4 p. 117, \"The wholesalers of the merchant guild of Mexico proposed that the King relax the restrictions on trans-Pacific trade and so actually liberalise it\"; \"Mexicans contacted not only Peruvian merchants but also some of the main institutions of Peru in order to stop the placement of limits on the Manila Galleon trade\"; note 76, \"Hoberman, Mexico's Merchant Elite, 214–17; Del Valle Pavón\".\nCheck: Image",
+      "confidence": {
+        "level": "low",
+        "rationale": "low on the date: the page gives no year. The window runs from the founding of Mexico City's guild in 1592 to the decrees of 1604. The request itself rests on two historians he cites."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Gasch-Tomás.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Mexico City · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 4 p. 117"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C45",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Gasch-Tomás writes that because the trade between Manila and Acapulco was 'neither forbidden nor sufficiently restricted for the Sevillian merchants' taste', Seville's elites changed course and proposed several times to open a direct route from Seville to the Philippines. The king refused this too.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1616 to 1619 · approximate"
+      },
+      "notes": "Quote: GT ch. 4 p. 116, \"Yet because the trade between Manila and Acapulco was neither forbidden nor sufficiently restricted for the Sevillian merchants' taste, they changed strategy: the elites of Seville proposed several times to open a direct commercial route from Seville to the Philippines – but this, too, was refused by the King\"; note 72, \"AGI, Consulados, L. 1 (17 May 1616); AGI, Consulados, L. 1 (6 July 1616); AGI, Consulados, L. 1 (30 August 1616); AGI, Consulados, L. 1 (18 April 1619)\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one historian, from guild minutes he cites. The dates are those of his notes."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Gasch-Tomás.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Seville · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "ch. 4 p. 116"
+            },
+            "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C46",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "In the late sixteenth and early seventeenth centuries, a historian writes, the New Spain fleet usually left Cádiz about 1 July, reached the outer Caribbean islands in August and Veracruz in September, and wintered there doing business. It left for Havana in May or early June and was home in Spain by the end of summer.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "c. 1590–1610 · approximate"
+      },
+      "notes": "Quote: PH p. 77, \"In the late sixteenth and early seventeenth centuries, the New Spain fleet tended to leave Cádiz about July 1, arriving at the outer Caribbean islands sometime in August and at Veracruz sometime in September\"; \"Wintering over and doing business in Veracruz, it left for Havana in May or early June, continuing home to Spain by the end of summer.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one historian's summary of the usual round, from the Chaunus' work. It describes a pattern, not a voyage of 1603. The fleet sailed from Cádiz, one of Seville's ports for the trade."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Phillips.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Cádiz to Veracruz and home by Havana · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S06",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 77"
+            },
+            "citation": "Carla Rahn Phillips, \"The growth and composition of trade in the Iberian empires, 1450-1750\", in James D. Tracy (ed.), *The Rise of Merchant Empires* (Cambridge: Cambridge University Press, 1990), p. 77 (on the page image).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    }
+  ]
+}

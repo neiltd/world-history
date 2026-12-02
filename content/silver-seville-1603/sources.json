@@ -1,0 +1,215 @@
+{
+  "sources": [
+    {
+      "id": "SV-S01",
+      "record": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole; pp. 566, 568, 569 on the page image). In Spanish; no published English translation is known.",
+      "form": "Primary letters, in a nineteenth-century printed collection",
+      "language": "Spanish",
+      "accessLevel": "full text reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://archive.org/details/coleccindedocum01raygoog",
+      "perspective": "The king, repeating what his viceroys and governors had written to him; and Seville's archbishop, reporting what men of the Indies trade in Seville told him. Neither saw New Spain. Seville's merchants had asked for the trade to be closed.",
+      "position": {
+        "proximity": "Contemporary; written in Spain in 1603",
+        "category": "colonial state",
+        "note": "The Cardinal does not ask for closure. The printed text gives \"50 toneladas\" for the ships he proposes, which looks like a slip and is not used."
+      },
+      "lineage": {
+        "isRoot": true,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "SV-S02",
+      "record": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+      "form": "Scholarship (book)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "A historian of the galleon trade working from the archives of Seville and Mexico City. He reads the 1603 letter as Seville's elite speaking through its archbishop.",
+      "position": {
+        "proximity": "Later scholarship (2019)",
+        "category": "later scholarship",
+        "focus": "Seville and Mexico City in the quarrel over the Manila trade."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "SV-S03",
+      "record": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 219, 225, 227, 231–232 on the page image). In Spanish.",
+      "form": "Scholarship (journal article)",
+      "language": "Spanish",
+      "accessLevel": "full text reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.1017/S0212610900012295",
+      "perspective": "A Mexican economic historian of the merchant guild of Mexico City. She reads the council's and the guild's own papers and argues that local interests beat the crown's limits.",
+      "position": {
+        "proximity": "Appeared in 2005",
+        "category": "later scholarship",
+        "focus": "How Mexico City's merchants got round the limits on the Pacific trade."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "SV-S04",
+      "record": "Ruth Pike, \"Seville in the Sixteenth Century\", *Hispanic American Historical Review* 41, no. 1 (1961), 1–30 (pp. 2, 11–13 on the page image).",
+      "form": "Scholarship (journal article)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "A historian of the city. She quotes Morgado's history of 1589 and Ariño's diary of 1595, and takes the population figure from Carande (1943).",
+      "position": {
+        "proximity": "Later scholarship (1961)",
+        "category": "later scholarship",
+        "focus": "Seville's people, trade and streets in the 1500s."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "SV-S05",
+      "record": "Earl J. Hamilton, \"Imports of American Gold and Silver Into Spain, 1503-1660\", *Quarterly Journal of Economics* 43, no. 3 (1929), 436–472 (pp. 464, 466–468 on the page image).",
+      "form": "Scholarship (journal article)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "An economic historian counting registered treasure from the archive at Seville. He writes that smuggled treasure cannot be counted.",
+      "position": {
+        "proximity": "Later scholarship (1929)",
+        "category": "later scholarship",
+        "focus": "Registered gold and silver reaching Spain, by decade."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "SV-S06",
+      "record": "Carla Rahn Phillips, \"The growth and composition of trade in the Iberian empires, 1450-1750\", in James D. Tracy (ed.), *The Rise of Merchant Empires* (Cambridge: Cambridge University Press, 1990), p. 77 (on the page image).",
+      "form": "Scholarship (book chapter)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "A historian of Spain's navy and trade, summarising the fleet system from the Chaunus and others.",
+      "position": {
+        "proximity": "Later scholarship (1990)",
+        "category": "later scholarship",
+        "focus": "The House of Trade and the yearly round of the fleets."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "SV-S07",
+      "record": "José Luis Gasch-Tomás, \"Globalisation, market formation and commoditisation in the Spanish Empire\", *Revista de Historia Económica* 32, no. 2 (2014), 189–221 (pp. 198, 208–209 on the page image).",
+      "form": "Scholarship (journal article)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.1017/S021261091400010X",
+      "perspective": "His own sample of inventories made at death in Seville and Mexico City, and the registers of ships arriving at Seville.",
+      "position": {
+        "proximity": "Later scholarship (2014)",
+        "category": "later scholarship",
+        "focus": "Who owned Asian goods in Seville and Mexico City, and how they got them."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "SV-S08",
+      "record": "José Luis Gasch-Tomás, \"Transport costs and prices of Chinese silk in the Spanish Empire. The case of New Spain, c. 1571-1650\", *Revista de Historia Industrial* 24, no. 60 (2015), 15–47 (p. 24 on the page image).",
+      "form": "Scholarship (journal article)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "Prices of Chinese and Castilian silk from the accounts of Seville cathedral.",
+      "position": {
+        "proximity": "Later scholarship (2015)",
+        "category": "later scholarship",
+        "focus": "What Chinese silk cost against Castilian, in Seville."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "SV-S09",
+      "record": "Xabier Lamikiz, \"The fiscal transformation of the Spanish Carrera de Indias in the 17th century: a reinterpretation\", *Revista de Historia Económica* 42 (2024), 171–192 (pp. 172, 174, 177, 182 on the page image).",
+      "form": "Scholarship (journal article)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.1017/S0212610924000077",
+      "perspective": "A historian of economic history at the University of the Basque Country, working from the customs and guild papers at Seville and Simancas. He argues that the 1600s were a transformation of the Atlantic trade, not a crisis.",
+      "position": {
+        "proximity": "Later scholarship (2024)",
+        "category": "later scholarship",
+        "focus": "The taxes on the Atlantic trade, and the merchants' quarrels with the tax farmers."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "SV-S10",
+      "record": "Tatiana Seijas, *Asian Slaves in Colonial Mexico: From Chinos to Indians* (Cambridge University Press, 2014), ch. 3, \"The Rise and Fall of the Transpacific Slave Trade\", pp. 73–108 (read whole; pp. 74, 77, 84, 85, 86, 87, 88, 94, 97 on the page image).",
+      "form": "Scholarship (book chapter)",
+      "language": "English",
+      "accessLevel": "full text reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.1017/CBO9781107477841.004",
+      "perspective": "A historian of slavery working from the archives of Mexico City and Seville. Almost every person in her pages reaches us through an owner's, a notary's or an official's paper, and she says the number carried will never be known.",
+      "position": {
+        "proximity": "Appeared in 2014",
+        "category": "later scholarship",
+        "focus": "How enslaved people were carried from Manila to Acapulco, and why that trade ended.",
+        "note": "The only study we hold of this subject for these years. Her estimate of the total is not used: the arithmetic on the page does not match the method stated."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    }
+  ]
+}

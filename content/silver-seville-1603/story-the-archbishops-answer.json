@@ -1,0 +1,983 @@
+{
+  "id": "the-archbishops-answer",
+  "title": "The archbishop's answer",
+  "learnerQuestion": "In October 1603 the archbishop of Seville answered a letter from the king about the trade between the Philippines and Spain's lands in America. Seville's merchants wanted that trade forbidden. What did the archbishop tell the king, and why did silk from China matter in Seville?",
+  "sensitiveContentNotice": "",
+  "sensitive": false,
+  "header": {
+    "whenLine": "1603 view · Events 1585–1603 · approximate",
+    "whereLine": "Seville, Spain's one port for the Americas",
+    "whereLineClaimIds": [
+      "SV-C02"
+    ]
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "paragraphs": [
+        [
+          {
+            "text": "This view is of Seville in 1603. On 28 October its archbishop, Cardinal Fernando Niño de Guevara, dated his answer to a letter from King Philip III.",
+            "claimIds": [
+              "SV-C12"
+            ]
+          },
+          {
+            "text": "The king had written in September about the trade between the Philippines and Spain's lands in America, which this Story calls the Philippine trade. Seville's merchants, he wrote, had asked him to forbid it altogether.",
+            "claimIds": [
+              "SV-C14"
+            ]
+          },
+          {
+            "text": "Before he answered, the archbishop asked men of Seville's trade with the Americas. They told him that trade was in decline. Of the five causes they agreed on, they held the Philippine trade the most harmful.",
+            "claimIds": [
+              "SV-C12"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Yet the archbishop did not ask the king to close it.",
+            "claimIds": [
+              "SV-C13"
+            ]
+          },
+          {
+            "text": "So the merchants' request and the archbishop's answer were two different things.",
+            "claimIds": [
+              "SV-C13",
+              "SV-C14"
+            ]
+          },
+          {
+            "text": "What Seville's merchants wanted, what the archbishop told the king, and why silk from China mattered in Seville, is the Story.",
+            "claimIds": [
+              "SV-C12",
+              "SV-C13",
+              "SV-C14"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "id": "orient",
+      "paragraphs": [
+        [
+          {
+            "text": "Seville was the only Spanish port that could legally trade with the Americas. A historian, José Luis Gasch-Tomás, writes that its commerce was unmatched in Castile, and that its only rivals in Europe were Lisbon and Antwerp.",
+            "claimIds": [
+              "SV-C02"
+            ]
+          },
+          {
+            "text": "Foreign merchants traded there, which made it, in his words, 'one of the most cosmopolitan of all Europe'.",
+            "claimIds": [
+              "SV-C02"
+            ]
+          },
+          {
+            "text": "It had grown fast. By the figures of Ruth Pike, a historian of the city, it had 49,395 people in 1530 and 90,000 in 1594, which made it the largest city in Spain.",
+            "claimIds": [
+              "SV-C01"
+            ]
+          },
+          {
+            "text": "A royal office in Seville, the House of Trade, oversaw the trade with the Americas. Two fleets of armed merchant ships linked Seville and its neighbouring ports with them. One sailed to Veracruz, the main seaport of New Spain, the kingdom the king ruled through a viceroy in Mexico City. The other sailed to Cartagena and the Isthmus of Panama, on the way to Peru.",
+            "claimIds": [
+              "SV-C35",
+              "SV-C15"
+            ]
+          },
+          {
+            "text": "Seville's merchants had a guild, the Consulado, which spoke for them to the king. In this Story 'the guild' means Seville's guild.",
+            "claimIds": [
+              "SV-C35"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Silver came back. The diary of Francisco de Ariño records that on 22 March 1595 the silver fleet unloaded 332 cart loads of silver, gold and pearls into the House of Trade, and that on 8 May hundreds more loads came.",
+            "claimIds": [
+              "SV-C03"
+            ]
+          },
+          {
+            "text": "By the diary's account the king held the treasure there for four months, and it overflowed into the patio.",
+            "claimIds": [
+              "SV-C03"
+            ]
+          },
+          {
+            "text": "In the 1580s, before a new Exchange building took the business indoors, the city's merchants and bankers traded on the steps of the cathedral, the Gradas. A history of Seville printed in 1589 lists what was auctioned there all day: jewellery, gold and silver objects, tapestries, arms 'and slaves'. People were among the goods sold.",
+            "claimIds": [
+              "SV-C04",
+              "SV-C37"
+            ]
+          },
+          {
+            "text": "By 1600, Pike writes, the Exchange had taken the place of the cathedral steps.",
+            "claimIds": [
+              "SV-C37"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "id": "people",
+      "paragraphs": [
+        [
+          {
+            "text": "Seville's merchants sold cloth in the Americas, and Chinese silk competed with it. Historians give two reasons why they wanted the Philippine trade closed: it drew off silver, and it took a market for cloth they saw as their own.",
+            "claimIds": [
+              "SV-C38"
+            ]
+          },
+          {
+            "text": "In 1585 the guild protested that 'Spanish' goods in New Spain had to compete with Chinese cloth. Guillermina del Valle Pavón, a historian of Mexico's merchants, puts the word 'Spanish' in quotation marks.",
+            "claimIds": [
+              "SV-C07"
+            ]
+          },
+          {
+            "text": "Most of the cloth the fleet carried, she writes, was made outside Spain. The cottons and linens were French, Flemish, German, Italian, English, Portuguese and Dutch. Only some silks and wools were Spanish.",
+            "claimIds": [
+              "SV-C06"
+            ]
+          },
+          {
+            "text": "In 1586 the guild asked for the Manila galleon, the ships of the Philippine trade, to be abolished, for the same reason and for the silver lost to the East.",
+            "claimIds": [
+              "SV-C07"
+            ]
+          },
+          {
+            "text": "In 1592 the guild took over paying for the warships that guarded the fleets. Del Valle Pavón writes that its pressure to close the Philippine trade grew from then on, very probably, she thinks, because far more money crossed the Pacific than the fleets brought home to Spain.",
+            "claimIds": [
+              "SV-C11"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 1596, at the guild's request, the king banned the sale and use of Chinese silks and clothing in Peru.",
+            "claimIds": [
+              "SV-C09"
+            ]
+          },
+          {
+            "text": "The council of Lima, in Peru, fought the ban. On 18 October 1599 it wrote to the council of Mexico City about 'efforts of the residents of the city of Seville to hinder the entry of merchandise from China', and asked for help.",
+            "claimIds": [
+              "SV-C10"
+            ]
+          },
+          {
+            "text": "The guild had a second quarrel in these years, over taxes. The Crown contracted out the customs duty to tax farmers, and from 1596 to 1604, the historian Xabier Lamikiz writes, whenever they tried to set the market price of the goods, the merchants refused to load the fleet. One paper of that quarrel is dated at Seville on 11 July 1603. It is about the guild's taxes, not about China.",
+            "claimIds": [
+              "SV-C33"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Seville was not alone. In May 1602 the council of Mexico City asked the king to close the Philippine trade entirely.",
+            "claimIds": [
+              "SV-C16"
+            ]
+          },
+          {
+            "text": "Mexico City's own merchants' guild, a historian writes, wanted the limits relaxed instead.",
+            "claimIds": [
+              "SV-C44"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "id": "complicate",
+      "paragraphs": [
+        [
+          {
+            "text": "In September 1603 the king wrote to the archbishop from Valladolid. By his viceroys' and governors' letters, he wrote, more than two million in silver and coin was carried away each year, 'most of it to the kingdoms of infidels'. The letter names no coin for the two million. 'Infidels' is the king's word. Our translation from the Spanish.",
+            "claimIds": [
+              "SV-C14"
+            ]
+          },
+          {
+            "text": "He added that the Philippines themselves complained: people from New Spain and Peru bought up the goods, and the islands' own residents did not get the benefit.",
+            "claimIds": [
+              "SV-C14"
+            ]
+          },
+          {
+            "text": "The archbishop's answer passed on what the men he consulted told him. The Philippine trade filled New Spain and Peru with silks and linens of little value, so that when the fleets from Spain arrived they could not sell what they carried. Our translation.",
+            "claimIds": [
+              "SV-C12"
+            ]
+          },
+          {
+            "text": "He saw a second danger. If the Indies, Spain's lands in America, could live without Spain's goods, with wine from Peru's own vineyards and the silks, linens and iron of the Philippines, Spain could not be sure of keeping them.",
+            "claimIds": [
+              "SV-C13"
+            ]
+          },
+          {
+            "text": "But he did not ask for the trade to be closed. He feared the islands would be abandoned and the preaching there would end.",
+            "claimIds": [
+              "SV-C13"
+            ]
+          },
+          {
+            "text": "The letter goes on to propose a remedy of its own. This Story does not give it, because the printed copy's figure for the size of the ships looks like a printer's slip.",
+            "claimIds": []
+          }
+        ],
+        [
+          {
+            "text": "Was Spain's trade with the Americas failing? The letter says it had grown so weak that, unless the king acted quickly, it might collapse within a few years. That was what the men he consulted told him.",
+            "claimIds": [
+              "SV-C12"
+            ]
+          },
+          {
+            "text": "The viceroys of New Spain, the king's governors there, told the king that the limits on the Philippine trade could not be enforced, and advised taxing it more in place of restricting it.",
+            "claimIds": [
+              "SV-C15"
+            ]
+          },
+          {
+            "text": "They gave reasons for letting it grow: more royal duties, cheap cloth for Mexico and Peru, a living for the Spanish at Manila, and the conversion of Chinese and Japanese people.",
+            "claimIds": [
+              "SV-C15"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "id": "connect",
+      "paragraphs": [
+        [
+          {
+            "text": "Not all the silk stayed in New Spain. Some of it crossed the Atlantic to Seville.",
+            "claimIds": [
+              "SV-C19",
+              "SV-C30"
+            ]
+          },
+          {
+            "text": "Most of it was raw silk: thread, to be woven in Spain, not finished cloth. An economic historian, Earl J. Hamilton, found raw silk, 'presumably Chinese', on the fleet from New Spain as early as 1594.",
+            "claimIds": [
+              "SV-C30",
+              "SV-C24",
+              "SV-C19"
+            ]
+          },
+          {
+            "text": "In 1603 itself, Lucio Gutiérrez, who lived at Jalapa in New Spain, sent his sisters in Castile several pieces of Chinese silk, damasks and silk circlets.",
+            "claimIds": [
+              "SV-C34"
+            ]
+          },
+          {
+            "text": "Gasch-Tomás counted what arrived. Of the Asian textiles reaching Seville from New Spain between about 1600 and 1640, about 96 per cent by value was raw Chinese silk. Woven Chinese silks were seldom in the Atlantic fleets.",
+            "claimIds": [
+              "SV-C30"
+            ]
+          },
+          {
+            "text": "Some of that raw silk went on to the silk makers of Toledo and Granada, in Spain, Gasch-Tomás writes. Granada's silk makers had once held the sole right to ship silk to America, until 1591.",
+            "claimIds": [
+              "SV-C24",
+              "SV-C08"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In Seville, Asian things were for the few. Of 131 inventories made at death in Seville between 1580 and 1630, 39 held any Asian goods. Of 122 in Mexico City, 84 did. The Seville sample, the historian writes, is mostly the richest one in twenty of the city's people.",
+            "claimIds": [
+              "SV-C20",
+              "SV-C21"
+            ]
+          },
+          {
+            "text": "Gasch-Tomás found no Seville shopkeeper with Chinese silk in stock. Sevillians, he concludes, got it as gifts and on commission from relatives and friends in the Americas.",
+            "claimIds": [
+              "SV-C22"
+            ]
+          },
+          {
+            "text": "The line on the map is the fleet's round: out to Veracruz by the islands of the outer Caribbean, and home by Havana. Its dates are those of the silk on our pages, 1594 to 1609.",
+            "claimIds": [
+              "SV-C46",
+              "SV-C35",
+              "SV-C19"
+            ]
+          }
+        ]
+      ],
+      "connectionId": "cn-the-fleets-of-seville-and-the-silk-of-china"
+    },
+    {
+      "id": "accounts",
+      "paragraphs": [
+        [
+          {
+            "text": "Here the letter and the historians sit side by side. They do not agree on everything.",
+            "claimIds": []
+          }
+        ]
+      ],
+      "accounts": {
+        "voices": [
+          {
+            "id": "record",
+            "label": "The letter, or a record of the time"
+          },
+          {
+            "id": "historian",
+            "label": "A historian"
+          }
+        ],
+        "rows": [
+          {
+            "id": "closure",
+            "label": "Did he want the trade closed?",
+            "classBadgeClaimId": "SV-C43",
+            "cells": [
+              [
+                {
+                  "text": "He did not ask for the trade to be closed. He feared the islands would be abandoned.",
+                  "claimIds": [
+                    "SV-C13"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "Gasch-Tomás groups him with Seville's merchants, 'who had sought the closure of trans-Pacific trade and abandonment of the Philippines'. The only Source he gives for the archbishop is this same letter.",
+                  "claimIds": [
+                    "SV-C43"
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": "spoke-for",
+            "label": "Whom did he speak for?",
+            "cells": [
+              [
+                {
+                  "text": "He passed on what men of Seville's trade told him, in answer to the king's letter.",
+                  "claimIds": [
+                    "SV-C12"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "Gasch-Tomás writes that he 'interceded with the King on behalf of the Sevillian oligarchies', in words 'perhaps exaggerated to reflect the archbishop's interests'.",
+                  "claimIds": [
+                    "SV-C43"
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": "unsold",
+            "label": "Could Seville's goods be sold in America?",
+            "cells": [
+              [
+                {
+                  "text": "The fleets from Spain could not sell what they carried, the letter says.",
+                  "claimIds": [
+                    "SV-C12"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "Gasch-Tomás found that some cloth sent from Seville came back unsold. Del Valle Pavón notes that most of the fleet's cloth was not made in Spain.",
+                  "claimIds": [
+                    "SV-C36",
+                    "SV-C06"
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": "silk-makers",
+            "label": "Did China's silk hurt Spain's silk makers?",
+            "classBadgeClaimId": "SV-C24",
+            "cells": [
+              [
+                {
+                  "text": "A report of 1628, twenty-five years after the letter, by a merchant probably of Seville or Granada, said silk making fell every day because of it.",
+                  "claimIds": [
+                    "SV-C31"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "Gasch-Tomás thinks raw Chinese silk 'might actually have benefited' Spain's silk craftsmen, especially in Granada. He also says the prices that would prove it are missing.",
+                  "claimIds": [
+                    "SV-C24"
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": "silver",
+            "label": "The silver figures, and what each counts",
+            "classBadgeClaimId": "SV-C23",
+            "figures": {
+              "columns": [
+                "The figure",
+                "What it counts"
+              ],
+              "rows": [
+                {
+                  "label": "The king, from his viceroys' letters, 1603",
+                  "cells": [
+                    "more than two million a year; no coin named",
+                    "silver and coin carried away"
+                  ]
+                },
+                {
+                  "label": "Mexico City's council, 1602",
+                  "cells": [
+                    "three million a year; more than twelve million in five years; no coin named",
+                    "money leaving New Spain for the Philippines, in a plea"
+                  ]
+                },
+                {
+                  "label": "The law of 1593",
+                  "cells": [
+                    "goods worth 250,000 pesos to Acapulco; 500,000 pesos back",
+                    "what the law allowed the Manila ships"
+                  ]
+                },
+                {
+                  "label": "The fleets from New Spain to Spain, 1595 to 1600",
+                  "cells": [
+                    "just over a million pesos a year",
+                    "metals and goods sent to Spain"
+                  ]
+                },
+                {
+                  "label": "Modern historians, first half of the 1600s",
+                  "cells": [
+                    "about 51 tonnes a year, or 17",
+                    "silver across the Pacific: two estimates"
+                  ]
+                },
+                {
+                  "label": "Hamilton, ten-year averages, 1591–1600 and 1601–1610",
+                  "cells": [
+                    "13.9 million pesos, then 11.2 million",
+                    "registered treasure reaching Spain"
+                  ]
+                }
+              ],
+              "emptyCellText": "No figure on the page.",
+              "claimIds": [
+                "SV-C14",
+                "SV-C16",
+                "SV-C23",
+                "SV-C17"
+              ]
+            },
+            "thirdVoice": {
+              "label": "What the figures can show",
+              "segments": [
+                {
+                  "text": "The figures count different things, so they cannot be added or set against each other. Two of them name no coin.",
+                  "claimIds": [
+                    "SV-C23",
+                    "SV-C14",
+                    "SV-C16"
+                  ]
+                },
+                {
+                  "text": "Hamilton names trade with the East as one of ten causes of the fall in registered treasure after 1600, beside interlopers, the cost of mining and taxes. He does not weigh them, and he writes that no one can say how much was smuggled.",
+                  "claimIds": [
+                    "SV-C17",
+                    "SV-C18"
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "provenanceLine": [
+        {
+          "text": "No Chinese merchant, no silk maker of Seville and no buyer of the silk speaks in these papers.",
+          "claimIds": []
+        }
+      ]
+    },
+    {
+      "id": "resolve",
+      "paragraphs": [
+        [
+          {
+            "text": "On 31 December 1604 the king issued new decrees. He kept the limits Philip II had set in 1593 on the goods and silver of the Philippine trade, cut the ships from 400 to 200 tons, and moved much of the running of the trade to Manila's officials.",
+            "claimIds": [
+              "SV-C25"
+            ]
+          },
+          {
+            "text": "Del Valle Pavón writes that the complaint of Mexico City's council and the demands of Seville's guild weighed more than the viceroys' arguments.",
+            "claimIds": [
+              "SV-C25"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In January 1607 an alderman, a member of Mexico City's council, asked the council to discuss sending one or two men to the king's court to ask him to keep the trade. In 1602 the same council had asked for it to be shut. A historian writes that the men were sent.",
+            "claimIds": [
+              "SV-C39"
+            ]
+          },
+          {
+            "text": "In 1607 Gregorio Moreno petitioned the government at Seville. The record has him call himself 'an Indian of the Chinese nation from the Philippine islands', in the records' way of naming people, and it names an owner. He said he had been carried from his land to Mexico, to Peru, back to Mexico and then to Spain.",
+            "claimIds": [
+              "SV-C26"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In its accounts for 1608 to 1613, Seville's cathedral paid less for Chinese silks than for Castilian ones. For satin, a kind of woven silk, in 1612, and for damask in 1610, it paid less than half.",
+            "claimIds": [
+              "SV-C28"
+            ]
+          },
+          {
+            "text": "In 1611 a merchant told the guild that goods from Castile had no value in New Spain 'because of the considerable merchandise that comes there from China'. The guild's minutes, Gasch-Tomás writes, are full of such calls.",
+            "claimIds": [
+              "SV-C27"
+            ]
+          },
+          {
+            "text": "The Philippine trade was 'neither forbidden nor sufficiently restricted for the Sevillian merchants' taste', he writes. From 1616 to 1619 they asked several times to send ships straight from Seville to the Philippines. The king refused.",
+            "claimIds": [
+              "SV-C45"
+            ]
+          },
+          {
+            "text": "Horacio Levanto, a merchant from Genoa who had lived fifteen years in New Spain and settled in Seville in 1610, wrote a report for the Council of the Indies. He asked it to ban only the silk and leave other cloth alone. His report is dated to 1621.",
+            "claimIds": [
+              "SV-C29"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 1628 another merchant's report to the king called the silk trade 'very pernicious', and said that in the Americas 'people buy less merchandise from Spain than they used to'.",
+            "claimIds": [
+              "SV-C31"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "No Source we have read says the trade was closed in these years.",
+            "claimIds": []
+          }
+        ]
+      ],
+      "paragraphDates": [
+        "31 December 1604 · exact",
+        "1607 · year",
+        "1608 to 1621 · approximate",
+        "1628 · year",
+        null
+      ]
+    },
+    {
+      "id": "next",
+      "paragraphs": [
+        [
+          {
+            "text": "The fleet for New Spain sailed to Veracruz, and its goods went on to Mexico City. The Story \"The ships from Manila\" tells how Chinese goods reached that city across the Pacific, in 1602.",
+            "claimIds": [
+              "SV-C35"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "**Not yet researched.** This Story stops at the end of 1603 and follows Seville's quarrel in dated lines to 1628. The guild's own papers of 1603, the remedy the archbishop proposed, and the later course of the Atlantic trade have not been researched, so none is offered as a researched path. When a path is researched, it will appear here with its own Claims and Evidence.",
+            "claimIds": []
+          }
+        ]
+      ]
+    }
+  ],
+  "mainstreamAccountClaimId": "SV-C38",
+  "momentLinks": [
+    {
+      "momentId": "mexico-1602",
+      "label": "Another moment: Mexico City, 1602",
+      "honestyLine": "Where the fleet's cloth was meant to sell, and where the silk came from. That Story reaches the archbishop's letter and runs on to 1604; this one starts with it. In 1602 Mexico City's council asked, as Seville's merchants did, for the trade to be shut. They share Sources, the two letters of 1603 among them.",
+      "featured": true,
+      "researched": true,
+      "connectionId": "cn-the-fleets-of-seville-and-the-silk-of-china"
+    },
+    {
+      "momentId": "manila-1602",
+      "label": "Another moment: Manila, 1602",
+      "honestyLine": "Where the trade the archbishop wrote about began. The king's letter of 1603 repeats a complaint from the islands that people from New Spain and Peru crowded their residents out of it. No researched Connection joins the two Stories. They share a Source, the king's letter.",
+      "researched": false
+    },
+    {
+      "momentId": "singapore-strait-1603",
+      "label": "Another moment: Singapore Strait, 1603",
+      "honestyLine": "The same year, far to the east. There a Dutch fleet took a Portuguese ship from Macao; here Seville's merchants argued over the silk of China. No researched Connection joins the two Stories, and no Source we have read joins them.",
+      "researched": false
+    }
+  ],
+  "editorialState": "draft",
+  "profile": {
+    "rulesVersion": "0.1-draft",
+    "mode": "draft-preview",
+    "statusLine": "Draft · not yet editorially reviewed. The counts below come from our working records; no historian has checked them yet. Rules version 0.1, draft.",
+    "warnings": [],
+    "components": [
+      {
+        "id": "diversity",
+        "name": "Source diversity",
+        "asks": "Do the Sources come in different forms and languages, from different places, and from people in different positions?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "0 primary documents and 0 scholarly books, in 2 languages as recorded",
+        "valueText": "0 primary documents and 0 scholarly books, in 2 languages as recorded",
+        "stateText": "No number yet · 3 of 4 kinds of information recorded",
+        "origin": "computed",
+        "counted": "Kinds of document: Scholarship (journal article) 6, Scholarship (book chapter) 2, Primary letters, in a nineteenth-century printed collection 1, Scholarship (book) 1. Languages, as recorded: English 8, Spanish 2. Where each author stood: later scholarship 9, colonial state 1.",
+        "notCounted": "We have not yet recorded where each Source was written, so that is not counted. Where each author stood is described in words on the Source's own card.",
+        "inputsRecorded": [
+          3,
+          4
+        ],
+        "verified": [
+          0,
+          10
+        ],
+        "completeness": "3 of the 4 kinds of detail are recorded for every Source; an editor has checked 0 of 10 Sources. A number appears only once the Story has been editorially reviewed and three of the four kinds of detail are recorded for every Source."
+      },
+      {
+        "id": "independence",
+        "name": "Source independence",
+        "asks": "How many of the Sources actually stand on their own, rather than drawing on one another?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "10 supporting Sources, in 0 separate groups once you trace who drew on whom; 10 not yet traceable",
+        "valueText": "10 supporting Sources, in 0 separate groups once you trace who drew on whom; 10 not yet traceable",
+        "stateText": "No number yet · 0 of 10 Sources traced",
+        "origin": "computed",
+        "counted": "77 supporting citations across 41 Claims and the Connection, from 10 Sources. Who drew on whom is as our working records have it; no editor has checked it yet.",
+        "notCounted": "",
+        "inputsRecorded": [
+          0,
+          10
+        ],
+        "verified": [
+          0,
+          10
+        ],
+        "completeness": "We know what 0 of 10 Sources draw on; an editor has checked 0 of 10. A number appears only once the Story has been editorially reviewed and we know, and an editor has checked, what every supporting Source draws on.",
+        "independence": {
+          "groups": [],
+          "notPlaced": [
+            {
+              "sourceId": "SV-S01",
+              "text": "Not placed — 10 Sources. Philip III to the Cardinal-Archbishop of Seville SV-S01: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "SV-S02",
+              "text": "Not placed — 10 Sources. José Luis Gasch-Tomás SV-S02: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "SV-S03",
+              "text": "Not placed — 10 Sources. Guillermina del Valle Pavón SV-S03: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "SV-S04",
+              "text": "Not placed — 10 Sources. Ruth Pike SV-S04: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "SV-S05",
+              "text": "Not placed — 10 Sources. Earl J. Hamilton SV-S05: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "SV-S06",
+              "text": "Not placed — 10 Sources. Carla Rahn Phillips SV-S06: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "SV-S07",
+              "text": "Not placed — 10 Sources. José Luis Gasch-Tomás SV-S07: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "SV-S08",
+              "text": "Not placed — 10 Sources. José Luis Gasch-Tomás SV-S08: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "SV-S09",
+              "text": "Not placed — 10 Sources. Xabier Lamikiz SV-S09: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "SV-S10",
+              "text": "Not placed — 10 Sources. Tatiana Seijas SV-S10: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            }
+          ],
+          "rows": [
+            {
+              "sourceId": "SV-S01",
+              "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole; pp. 566, 568, 569 on the page image). In Spanish; no published English translation is known.",
+              "group": "not placed",
+              "claimCount": 3,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "full text reviewed"
+            },
+            {
+              "sourceId": "SV-S02",
+              "citation": "José Luis Gasch-Tomás, *The Atlantic World and the Manila Galleons* (Leiden: Brill, 2019): ch. 3, \"Commerce in the Pacific and the Atlantic and Interaction between the Two Oceans\", p. 71; ch. 4, \"Trans-Pacific Trade and the Political Economy of the Spanish Empire\", pp. 115–118; ch. 5, \"Impact of the Manila Galleon Trade on Hispanic Production of Manufactured Goods\", pp. 134–139; ch. 6, \"Consumption Habits, Fashions, and Taste for Asian Manufactured Goods among Elites in Mexico City and Seville\", pp. 157, 167 (all on the page image).",
+              "group": "not placed",
+              "claimCount": 18,
+              "onConnection": true,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "SV-S03",
+              "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 219, 225, 227, 231–232 on the page image). In Spanish.",
+              "group": "not placed",
+              "claimCount": 10,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "full text reviewed"
+            },
+            {
+              "sourceId": "SV-S04",
+              "citation": "Ruth Pike, \"Seville in the Sixteenth Century\", *Hispanic American Historical Review* 41, no. 1 (1961), 1–30 (pp. 2, 11–13 on the page image).",
+              "group": "not placed",
+              "claimCount": 4,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "SV-S05",
+              "citation": "Earl J. Hamilton, \"Imports of American Gold and Silver Into Spain, 1503-1660\", *Quarterly Journal of Economics* 43, no. 3 (1929), 436–472 (pp. 464, 466–468 on the page image).",
+              "group": "not placed",
+              "claimCount": 3,
+              "onConnection": true,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "SV-S06",
+              "citation": "Carla Rahn Phillips, \"The growth and composition of trade in the Iberian empires, 1450-1750\", in James D. Tracy (ed.), *The Rise of Merchant Empires* (Cambridge: Cambridge University Press, 1990), p. 77 (on the page image).",
+              "group": "not placed",
+              "claimCount": 2,
+              "onConnection": true,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "SV-S07",
+              "citation": "José Luis Gasch-Tomás, \"Globalisation, market formation and commoditisation in the Spanish Empire\", *Revista de Historia Económica* 32, no. 2 (2014), 189–221 (pp. 198, 208–209 on the page image).",
+              "group": "not placed",
+              "claimCount": 3,
+              "onConnection": true,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "SV-S08",
+              "citation": "José Luis Gasch-Tomás, \"Transport costs and prices of Chinese silk in the Spanish Empire. The case of New Spain, c. 1571-1650\", *Revista de Historia Industrial* 24, no. 60 (2015), 15–47 (p. 24 on the page image).",
+              "group": "not placed",
+              "claimCount": 1,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "SV-S09",
+              "citation": "Xabier Lamikiz, \"The fiscal transformation of the Spanish Carrera de Indias in the 17th century: a reinterpretation\", *Revista de Historia Económica* 42 (2024), 171–192 (pp. 172, 174, 177, 182 on the page image).",
+              "group": "not placed",
+              "claimCount": 2,
+              "onConnection": true,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "SV-S10",
+              "citation": "Tatiana Seijas, *Asian Slaves in Colonial Mexico: From Chinos to Indians* (Cambridge University Press, 2014), ch. 3, \"The Rise and Fall of the Transpacific Slave Trade\", pp. 73–108 (read whole; pp. 74, 77, 84, 85, 86, 87, 88, 94, 97 on the page image).",
+              "group": "not placed",
+              "claimCount": 2,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "full text reviewed"
+            }
+          ],
+          "byClaimSentence": "0 of the 41 Claims rest on a single group; 0 on two; 0 on three; for 41 we cannot tell (SV-C01, SV-C02, SV-C03, SV-C04, SV-C06, SV-C07, SV-C08, SV-C09, SV-C10, SV-C11, SV-C12, SV-C13, SV-C14, SV-C15, SV-C16, SV-C17, SV-C18, SV-C19, SV-C20, SV-C21, SV-C22, SV-C23, SV-C24, SV-C25, SV-C26, SV-C27, SV-C28, SV-C29, SV-C30, SV-C31, SV-C33, SV-C34, SV-C35, SV-C36, SV-C37, SV-C38, SV-C39, SV-C43, SV-C44, SV-C45, SV-C46). Seventy-seven citations are not seventy-seven confirmations. And independent does not mean reliable: this check counts how many Sources stand on their own, not how good any one of them is."
+        }
+      },
+      {
+        "id": "coverage",
+        "name": "Perspective coverage",
+        "asks": "Of the viewpoints this Story needs, how many have evidence we can actually use?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "An editor has not yet listed which viewpoints this Story needs",
+        "valueText": "An editor has not yet listed which viewpoints this Story needs",
+        "stateText": "No number yet · 1 of 2 things in place",
+        "origin": "computed",
+        "counted": "Nothing yet. Until an editor lists the viewpoints this Story needs, there is nothing to measure against.",
+        "notCounted": "The standpoints we do have among the supporting Sources: colonial state, later scholarship.",
+        "inputsRecorded": [
+          1,
+          2
+        ],
+        "verified": [
+          0,
+          10
+        ],
+        "completeness": "1 of the 2 things this check needs are in place; an editor has checked 0 of 10 Sources. A number appears only once the Story has been editorially reviewed and an editor has listed the viewpoints this Story needs and every supporting Source has a standpoint recorded."
+      },
+      {
+        "id": "agreement",
+        "name": "Scholarly agreement",
+        "asks": "Do the historians who have studied this agree with one another?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "Not assessed",
+        "valueText": "Not assessed",
+        "stateText": "0 of 2 recorded",
+        "origin": "computed",
+        "counted": "We have not yet recorded what different historians make of this Story. The one mainstream account (`SV-C38`) does not yet say which field it comes from or when it was made. Agreement among historians is not proof. It shows where the field stands today, and fields move.",
+        "notCounted": "We have not yet recorded which historians accept the mainstream account.",
+        "inputsRecorded": [
+          0,
+          2
+        ],
+        "completeness": "0 of 2 recorded."
+      },
+      {
+        "id": "uncertainty",
+        "name": "Historical uncertainty",
+        "asks": "How sure are we about the key dates and places, how things worked, and who was involved?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "Medium uncertainty about the dates and places only; nothing else graded yet",
+        "valueText": "Medium uncertainty about the dates and places only; nothing else graded yet",
+        "stateText": "1 of 3 recorded",
+        "origin": "computed",
+        "counted": "How precisely the 41 Claims this Story cites are dated: to the year: 16; roughly: 24; to the century: 1; not tied to a date: 0; disputed or unknown: 0. The Event itself is dated 28 October 1603 · exact.",
+        "notCounted": "Nobody has yet assessed how things worked or who was involved.",
+        "inputsRecorded": [
+          1,
+          3
+        ],
+        "completeness": "1 of 3 recorded."
+      },
+      {
+        "id": "controversy",
+        "name": "Controversy",
+        "asks": "Is this account still being argued over, and does the argument change anything?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "Not assessed",
+        "valueText": "Not assessed",
+        "stateText": "0 of 1 recorded",
+        "origin": "computed",
+        "counted": "Nobody has yet recorded whether this account is argued over. \"Not assessed\" does not mean \"low\".",
+        "notCounted": "No editor has yet assessed how actively it is disputed.",
+        "inputsRecorded": [
+          0,
+          1
+        ],
+        "completeness": "0 of 1 recorded."
+      },
+      {
+        "id": "missing",
+        "name": "Missing Voices",
+        "asks": "Who was involved or affected, but barely shows up in the evidence?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "5 voices listed · we are still looking",
+        "valueText": "5 voices listed · we are still looking",
+        "stateText": "editor's list",
+        "origin": "editorial",
+        "counted": "Each voice below says why it is missing and which Claims it bears on.",
+        "notCounted": "A voice is listed only once we can say why it is missing and which Claim it bears on. Names we have not verified stay with the editor.",
+        "inputsRecorded": [
+          5,
+          5
+        ],
+        "completeness": "5 of 5 recorded.",
+        "voices": [
+          {
+            "voice": "Seville's guild, in its own papers of 1603",
+            "reason": "Search not yet complete",
+            "basisClaimIds": [
+              "SV-C33",
+              "SV-C07"
+            ]
+          },
+          {
+            "voice": "Chinese merchants and weavers",
+            "reason": "Search not yet complete",
+            "basisClaimIds": [
+              "SV-C30",
+              "SV-C12"
+            ]
+          },
+          {
+            "voice": "Sevillians who bought the silk",
+            "reason": "Search not yet complete",
+            "basisClaimIds": [
+              "SV-C20",
+              "SV-C22"
+            ]
+          },
+          {
+            "voice": "The missionaries in the Philippines",
+            "reason": "Search not yet complete",
+            "basisClaimIds": [
+              "SV-C13"
+            ]
+          },
+          {
+            "voice": "Mexico City's merchants, in their own words",
+            "reason": "Search not yet complete",
+            "basisClaimIds": [
+              "SV-C44"
+            ]
+          }
+        ],
+        "closing": "A voice listed here is missing from the records we have gathered. Absence from the record is not absence from history."
+      }
+    ],
+    "compactLine": [
+      {
+        "kind": "missing-voices",
+        "text": "Some voices missing",
+        "strong": true
+      },
+      {
+        "kind": "not-scored",
+        "text": "No number yet",
+        "strong": false
+      }
+    ]
+  }
+}

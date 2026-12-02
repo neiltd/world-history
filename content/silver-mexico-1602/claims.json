@@ -689,7 +689,7 @@
       "id": "MX-C12",
       "claimClass": "Supported fact",
       "sensitive": false,
-      "wording": "The Cardinal-Archbishop of Seville answered on 28 October 1603, after asking men who knew the Indies trade. Seville's merchants had asked the king to forbid the trade altogether. He gave five causes for the decline of Spain's trade with the Indies and called the Philippine trade the most harmful. It filled New Spain and Peru, he wrote, with silks and linens of little value, so that when the fleets from Spain arrived they could not sell what they carried. (Our translation.)",
+      "wording": "The Cardinal-Archbishop of Seville answered on 28 October 1603, after asking men who knew the Indies trade. Seville's merchants had asked the king to forbid the trade altogether. The men he consulted agreed on five causes for the decline of Spain's trade with the Indies, and held the Philippine trade to be the most harmful. It filled New Spain and Peru, he wrote, with silks and linens of little value, so that when the fleets from Spain arrived they could not sell what they carried. (Our translation.)",
       "temporal": {
         "precision": "year",
         "label": "1603 · year"
@@ -697,7 +697,7 @@
       "notes": "Quote: \"La primera de las Filipinas la tienen por la mas dañosa y perjudicial\" (the Cardinal's letter, p. 568); \"hinchen de sedas y lienzos de poco valor á Nueva España y al Perú\" (the Cardinal's letter, p. 568); \"no hallan salida de lo que llevan\" (the Cardinal's letter, p. 569); \"De Sevilla 28 de octubre de 1603\" (the Cardinal's letter, p. 572); \"suplicádoseme mandase prohibir de todo punto aquella contratación\" (the king's letter, p. 566)\nCheck: Image, except p. 572 (Read)",
       "confidence": {
         "level": "high",
-        "rationale": "high that he wrote it: he never saw New Spain. He reports what men of the Indies trade at Seville told him, and Seville's merchants had asked for the trade to be closed. The printed text lists the Philippine trade third and then calls it \"the first\"; the Claim keeps to what it says of the harm."
+        "rationale": "high that he wrote it: he never saw New Spain. He reports what men of the Indies trade at Seville told him; 'la tienen por' gives the judgement to them. Seville's merchants had asked for the trade to be closed. The count of five is the letter's; the printed text orders them loosely, so the Claim gives no number to the Philippine trade."
       },
       "independenceNote": "1 Source cited; lineage as recorded: the Cardinal's letter.",
       "editorialState": "draft",

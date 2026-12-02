@@ -608,6 +608,11 @@
       ]
     },
     "viewIndexHeading": "In this view — 1603",
+    "momentsHeading": "Moments in 1603",
+    "momentEntry": {
+      "name": "Seville, 1603",
+      "action": "Go to this moment."
+    },
     "otherYearsHeading": "Other years",
     "momentEntryById": {
       "potosi": {
@@ -640,6 +645,10 @@
       },
       "nagasaki-1580": {
         "name": "Nagasaki, 1580",
+        "action": "Go to this moment."
+      },
+      "seville-1603": {
+        "name": "Seville, 1603",
         "action": "Go to this moment."
       },
       "hirado-1613": {
@@ -740,7 +749,7 @@
       "momentShort": "Singapore Strait"
     },
     "contextNote": {
-      "world": "World context · one moment in 1603",
+      "world": "World context · two moments in 1603",
       "wider": "Wider context · one moment in 1603"
     },
     "mapStatus": {
@@ -754,7 +763,7 @@
       "MS-7": "The selected Event and its connected Place are outside the current view. Reset the view to show all four markers.",
       "MS-8": "Loading the Singapore Strait, 1603.",
       "MS-9": "The basemap could not be loaded. The marker and the list beneath the map are still available.",
-      "MS-10": "The world. One 1603 moment is in view: the Singapore Strait. Researched legs are drawn: Macao to the Singapore Strait, 1603, where the ship was taken. It is short at this scale; the Story's own view shows it larger. Four legs from the Stories of 1602 run on to 1604 and are drawn too: Fujian to Manila and back, and Manila to Haicheng (two Connections drawn as one line), about 1589 to 1604; Peru by sea to Acapulco and west to Manila, about 1590 to 1604; and Manila by sea to Acapulco and by road to Mexico City, about 1593 to 1604. Sea courses are approximate. A dotted tie to Potosí is one historian's reading. Select the moment to go to it.",
+      "MS-10": "The world. Two 1603 moments are in view: the Singapore Strait and Seville. Researched legs are drawn: Macao to the Singapore Strait, 1603, short at this scale; Seville to Veracruz and home by Havana, about 1594 to 1609; and four legs of 1602 that run on to 1604: Fujian to Manila and back, and Manila to Haicheng (two Connections drawn as one line); Peru by sea to Acapulco and west to Manila; and Manila by sea to Acapulco and by road to Mexico City. Sea legs are approximate. A dotted tie to Potosí is one historian's reading. Select a moment to go to it.",
       "MS-11": "East and Southeast Asia. The 1603 view is one point at this scale, in the Singapore Strait. Macao, where the ship sailed from, and Melaka, where she was bound, are not marked. Zoom in or reset the view to see the strait's marker.",
       "MS-12": "Sumatra to Borneo. The 1603 view is one point in the Singapore Strait at this scale. Zoom in or reset the view to see its marker."
     },

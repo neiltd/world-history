@@ -556,6 +556,12 @@
       "honestyLine": "Where one of Manila's Chinese leaders went. An English merchant wrote that Li Dan escaped the Spanish galleys and came to Hirado, where in 1613 he rented a house to the English.",
       "researched": true,
       "connectionId": "cn-li-dan-from-manila-to-hirado"
+    },
+    {
+      "momentId": "seville-1603",
+      "label": "Another moment: Seville, 1603",
+      "honestyLine": "Where Seville's archbishop answered the king about this trade in 1603. No researched Connection joins the two Stories. They share a Source, the king's letter.",
+      "researched": false
     }
   ],
   "editorialState": "draft",

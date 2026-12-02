@@ -967,6 +967,10 @@
       "singapore-strait-1603": {
         "name": "Singapore Strait, 1603",
         "action": "Go to this moment."
+      },
+      "seville-1603": {
+        "name": "Seville, 1603",
+        "action": "Go to this moment."
       }
     },
     "indexNoMarkerMetaById": {

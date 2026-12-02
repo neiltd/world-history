@@ -505,7 +505,7 @@
             ]
           },
           {
-            "text": "The king asked the Cardinal-Archbishop of Seville. He answered on 28 October 1603 that, of five causes for the decline of Spain's trade with its American lands, the Philippine trade was the most harmful.",
+            "text": "The king asked the Cardinal-Archbishop of Seville. He answered on 28 October 1603. Of five causes the men he consulted gave for the decline of Spain's trade with its American lands, they held the Philippine trade the most harmful.",
             "claimIds": [
               "MX-C12"
             ]
@@ -565,7 +565,7 @@
       "paragraphs": [
         [
           {
-            "text": "**Not yet researched.** This Story stops at the end of 1604, with the king's new decrees. What the trade became after them, what the loss of silver did inside New Spain, where the goods went in Peru, and what Indigenous people of the city and the valley made of any of it have not been researched, so none is offered as a researched path. When a path is researched, it will appear here with its own Claims and Evidence.",
+            "text": "**Not yet researched.** This Story stops at the end of 1604, with the king's new decrees. What the trade became in New Spain after them, what the loss of silver did inside New Spain, where the goods went in Peru, and what Indigenous people of the city and the valley made of any of it have not been researched, so none is offered as a researched path. When a path is researched, it will appear here with its own Claims and Evidence.",
             "claimIds": []
           }
         ]
@@ -599,6 +599,13 @@
       "label": "Another moment: Haicheng, 1602",
       "honestyLine": "The same year. Chinese goods are in both Stories: sold in this city, and licensed out of that port. No Source we have read traces a single cargo from one to the other. No researched Connection joins the two Stories.",
       "researched": false
+    },
+    {
+      "momentId": "seville-1603",
+      "label": "Another moment: Seville, 1603",
+      "honestyLine": "Where the fleets came from, by way of Veracruz, New Spain's main seaport, and where the raw silk went on to. That Story is the archbishop's letter of October 1603, which this one also reports.",
+      "researched": true,
+      "connectionId": "cn-the-fleets-of-seville-and-the-silk-of-china"
     }
   ],
   "editorialState": "draft",
