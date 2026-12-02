@@ -1,0 +1,312 @@
+{
+  "sources": [
+    {
+      "id": "HR-S01",
+      "record": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+      "form": "Primary (journal and letters)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://archive.org/details/captainjvoyageof00saririch",
+      "perspective": "The commander of the East India Company's first voyage to Japan, keeping a log for his masters. He judges people by their use to the voyage.",
+      "position": {
+        "proximity": "Written day by day in 1613; the letters in 1614",
+        "category": "colonial elite",
+        "focus": "The voyage, the stay at Hirado, the house, the presents, the court journey and the trade",
+        "note": "Satow prints the manuscript log and puts Purchas's longer text in square brackets (p. 58 n. 1); rows from bracketed passages are entered under HR-S03. The landlord is \"Captain Andace\" here (p. 88)."
+      },
+      "lineage": {
+        "isRoot": true,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "HR-S02",
+      "record": "Ernest M. Satow, introduction and notes to *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. li-liv, lxxix and notes.",
+      "form": "Scholarship (editor, 1900)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://archive.org/details/captainjvoyageof00saririch",
+      "perspective": "A British diplomat and scholar of Japan. He compared the log with Purchas's version and with the surviving Japanese documents.",
+      "position": {
+        "proximity": "Published 1900",
+        "category": "later scholarship",
+        "focus": "Who the people in the journal were, what the grant contained, and the Japanese letters",
+        "note": "His guess that Li Dan \"was no doubt a Christian\" (p. li) is not used."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "HR-S03",
+      "record": "Saris's journal as printed by Samuel Purchas, *Purchas His Pilgrimes* (1625), read in Satow's square brackets (1900) and in Thomas Rundall (ed.), *Memorials of the Empire of Japon* (London: Hakluyt Society, 1850), p. 52, with Cocks's relation of what passed at Hirado (Satow p. 143).",
+      "form": "Primary, as edited and enlarged by Purchas",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "Purchas, an English editor, printed a longer version of the journal than the log; Satow calls it \"the amplified version\".",
+      "position": {
+        "proximity": "Printed 1625",
+        "category": "colonial elite",
+        "focus": "As HR-S01, with added passages",
+        "note": "Rundall's reprint prints the landlord \"Andassee\". The 1625 page itself was not seen; two historians print \"Audassee\"."
+      },
+      "lineage": {
+        "isRoot": true,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "HR-S04",
+      "record": "Richard Cocks, letter to the East India Company, Hirado, 30 November 1613, and diary entries of 1615 to 1621, in Edward Maunde Thompson (ed.), *Diary of Richard Cocks, Cape-Merchant in the English Factory in Japan, 1615-1622* (London: Hakluyt Society, 1883), vol. 1 pp. 28-32, 141, 332; vol. 2 pp. 139, 257-259, 274-277.",
+      "form": "Primary (letters and diary)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "The head of the English house for ten years, Li Dan's tenant and friend, writing to his masters and for himself.",
+      "position": {
+        "proximity": "Written 1613 to 1621",
+        "category": "colonial elite",
+        "focus": "The English house, its trade and its neighbours",
+        "note": "Thompson prints extracts of some letters (rows of asterisks). The letter Chin quotes on Li Dan at Manila is not among them (HR-S11). Cocks dates by the old English year; his \"1615[6]\" is February 1616."
+      },
+      "lineage": {
+        "isRoot": true,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "HR-S05",
+      "record": "James K. Chin, \"Junk Trade, Business Networks, and Sojourning Communities: Hokkien Merchants in Early Maritime Asia\", *Journal of Chinese Overseas* 6 (2010), 157–215 (read pp. 183–184, 188–192, 201–202; pp. 172–173 for this set).",
+      "form": "Scholarship (journal article)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "A historian of the Fujian merchants overseas. He reads the Chinese local writers and gives them in his own English, and he tells the merchants' side warmly.",
+      "position": {
+        "proximity": "Appeared in 2010",
+        "category": "later scholarship",
+        "focus": "Hokkien merchants from Champa to Japan, tenth to eighteenth centuries; Manila is pp. 186–192.",
+        "note": "His licence numbers and his Dutch episode come from Zhang Xie. He misprints Saris's port as \"Chanchu\" and dates the remark 1613 (p. 192); the 1900 page has \"Chauchu\" and the report is of 1605–09. His \"110 licenses in 1592\" falls inside the trade ban. His silver totals on p. 192 lean on a figure the Manila 1602 Story corrects. His p. 173 prints \"Audassee\" and \"Kibikida\" for the lease, neither on the page he cites (Satow p. 88), and a \"birthday\" where Cocks wrote \"berth\" (vol. 1 p. 332). He dates Cocks's letter on Li Dan \"25th February 1615\", the old English year."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "HR-S06",
+      "record": "Xing Hang, *Conflict and Commerce in Maritime East Asia* (Cambridge: Cambridge University Press, 2015), ch. 1, \"Setting the stage\" (read pp. 30–31; pp. 35 and 37 for this set).",
+      "form": "Scholarship (book chapter)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.1017/CBO9781316401224.003",
+      "perspective": "A historian of the Zheng family of Fujian. This chapter is his background sketch of the century before them.",
+      "position": {
+        "proximity": "Appeared in 2015",
+        "category": "later scholarship",
+        "focus": "The Zheng family, 1620 to 1720; Yuegang is two paragraphs.",
+        "note": "His \"allowed the English to follow suit two years later\" (p. 37) would put the English in 1611; the English company came in 1613. He calls Cocks \"gullible\" and Li Dan \"wily\", citing Iwao."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "HR-S07",
+      "record": "Callum Michael John Kelly, \"Courting Beyond the Court: Performing Commensurability in the Early European Trade with Japan, 1609-1641\" (DPhil thesis, University of Oxford, 2021), pp. 3-4, 145-146, 151.",
+      "form": "Scholarship (thesis)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "A historian of how the English and Dutch merchants at Hirado fitted into Japanese society. He reads the English and Dutch papers in the original and Japanese sources in translation.",
+      "position": {
+        "proximity": "Written 2021",
+        "category": "later scholarship",
+        "focus": "The English and Dutch houses at Hirado, 1609 to 1641",
+        "note": "His Li Dan and his 1603 date rest on Brook and Iwao (p. 4 n. 12). He names Takanobu as the lord on 12 June 1613, where Saris writes \"the King\"."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "HR-S08",
+      "record": "Wim De Winter, \"A Reflection on Cultural Interaction Through European-Chinese Relations in Seventeenth-Century Hirado: Gift-giving in a Context of Blurred Borders between Social Relations, Trade and Smuggling\", *Crossroads* 7 (2013), pp. 95-118 (read pp. 95-117).",
+      "form": "Scholarship (journal article)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "He reads the gifts between the English and Chinese at Hirado from Saris's and Cocks's journals, and argues that friendship and fraud ran together.",
+      "position": {
+        "proximity": "Published 2013",
+        "category": "later scholarship",
+        "focus": "Gifts, hospitality and Li Dan's dealings with Cocks, 1613 to 1623",
+        "note": "He quotes Clements's \"scoundrel\" and \"supreme conman\" (p. 106); the Story does not. He prints the landlord \"Audassee\" from Purchas, citing p. 446."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "HR-S09",
+      "record": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 304, 360, 363–367).",
+      "form": "Scholarship (book chapter)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.1017/CHOL9780521223553.008",
+      "perspective": "A historian of Japan writing the chapter on Christianity and the daimyo for a multi-author history of early modern Japan.",
+      "position": {
+        "proximity": "Appeared in 1991",
+        "category": "later scholarship",
+        "focus": "Christianity in Japan under the daimyo, from Omura Sumitada and the Jesuit colony of Nagasaki to Hideyoshi's edict of 1587 and after.",
+        "note": "He translates Hideyoshi's edict and notice from Japanese. His notes on pp. 327-328 cite Fróis, Lucena and Valignano's Apologia, and name no source for the burning of temples or the figure of sixty thousand. He does not cite Pacheco. His heading for pp. 326-330 is \"The Jesuit Colony of Nagasaki\"."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "HR-S10",
+      "record": "Michael Cooper, \"The Mechanics of the Macao-Nagasaki Silk Trade\", *Monumenta Nipponica* 27:4 (1972), 423-433 (read p. 425 for this set). It prints Manoel Dias's report to the Jesuit General, Macao, 18 April 1610, in Cooper's translation.",
+      "form": "Scholarship (journal article)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.2307/2383821",
+      "perspective": "A historian who translated Dias's report and sets it out for English readers. The 1610 rule on Japanese-owned silver (pp. 430-431) is Dias's account, not Cooper's own finding.",
+      "position": {
+        "proximity": "Appeared in 1972; the report it translates is from 1610",
+        "category": "later scholarship",
+        "focus": "How the Macao-Nagasaki silk trade was run and priced.",
+        "note": "Dias was a Jesuit at Macao and describes the city's system as just; the article itself reports his reputed bias (p. 426). Cooper states some motives with no footnote (p. 423)."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "HR-S11",
+      "record": "Richard Cocks, letter to the East India Company, Hirado, 25 February 1615 (old English year; February 1616), printed in James K. Chin, \"Junk Trade, Business Networks, and Sojourning Communities\", *Journal of Chinese Overseas* 6 (2010), p. 172, from Anthony Farrington (ed.), *The English Factory in Japan, 1613-1623* (1991), vol. 1 p. 381.",
+      "form": "Primary, through a scholar",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "As HR-S04. Cocks tells Li Dan's Manila story as he heard it, and gives the Spaniards a motive.",
+      "position": {
+        "proximity": "Written about nine years after the events",
+        "category": "colonial elite",
+        "focus": "Li Dan and his brother as merchants; Li Dan's past at Manila",
+        "note": "Farrington's edition is not held. The editor's bracket \"[and put him?]\" is kept."
+      },
+      "lineage": {
+        "isRoot": true,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "HR-S12",
+      "record": "The glosses of the live Claims HC-C10 (Richard von Glahn, *Fountain of Fortune*, 1996, p. 119), AY-C07 and AY-C10, restated for this set.",
+      "form": "Live Claims, restated",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "The Claims whose glosses this set restates; they carry their own Sources in their own sets.",
+      "position": {
+        "proximity": "Entered in earlier Stories of this build",
+        "category": "later scholarship",
+        "focus": "Reals of eight and the tael (HC-C10), the red-seal licence (AY-C07) and Tokugawa Ieyasu (AY-C10); and the Macao set's Japanese dates for the Portuguese at Hirado.",
+        "note": "The live Claims are in their own sets and are not changed here."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "HR-S13",
+      "record": "William Adams, letter \"to my unknowne frinds and countri-men\", dated in Japan, 22 October 1611, in Thomas Rundall (ed.), *Memorials of the Empire of Japon* (London: Hakluyt Society, 1850), pp. 18-32 (read pp. 31-32).",
+      "form": "Primary",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "An English pilot living in Japan since 1600, writing to Englishmen he had heard were trading in the East Indies.",
+      "position": {
+        "proximity": "Written 1611",
+        "category": "colonial elite",
+        "focus": "The Dutch in Japan, Japan's silver and gold, and his own story",
+        "note": "Rundall prints it from two manuscript copies. The letter says \"in Iapon\", not which town."
+      },
+      "lineage": {
+        "isRoot": true,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "HR-S14",
+      "record": "Matsura Hōin, letter to King James I, 6th day of the 10th month of Keichō 18 (9 November 1613, Old Style), in Ernest M. Satow's English translation, *The Voyage of Captain John Saris to Japan, 1613* (1900), introduction p. lxxix.",
+      "form": "Primary, in a modern translation",
+      "language": "English (translated from Japanese)",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://archive.org/details/captainjvoyageof00saririch",
+      "perspective": "The retired lord of Hirado, answering a king. A formal letter.",
+      "position": {
+        "proximity": "Written 1613",
+        "category": "royal court",
+        "focus": "The English envoy's arrival and future trade",
+        "note": "Satow translates the surviving Japanese text and finds its style \"somewhat bald\"; one word he could not read with certainty is not quoted. Saris's own version was made by two Chinese residents of Bantam."
+      },
+      "lineage": {
+        "isRoot": true,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    }
+  ]
+}

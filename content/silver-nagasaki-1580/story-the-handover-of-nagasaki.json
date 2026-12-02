@@ -798,6 +798,13 @@
       "label": "Another moment: Ayutthaya, 1617",
       "honestyLine": "The same port, thirty-seven years on. In this Story the Jesuits hold Nagasaki and then Hideyoshi takes it; in that one a Siamese ship arrives there in 1612. No researched Connection joins the two Stories. In that one no Source we have read names the port for 1617.",
       "researched": false
+    },
+    {
+      "momentId": "hirado-1613",
+      "label": "Another moment: Hirado, 1613",
+      "honestyLine": "The neighbouring port in 1613. By then Li Dan's merchant network ran across Hirado and Nagasaki, and the English and Dutch traded at Hirado. The tie's dates, 1613 to 1617, are not this Story's.",
+      "researched": true,
+      "connectionId": "cn-the-chinese-of-hirado-and-nagasaki"
     }
   ],
   "editorialState": "draft",

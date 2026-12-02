@@ -1074,6 +1074,10 @@
       "singapore-strait-1603": {
         "name": "Singapore Strait, 1603",
         "action": "Go to this moment."
+      },
+      "hirado-1613": {
+        "name": "Hirado, 1613",
+        "action": "Go to this moment."
       }
     },
     "indexNoMarkerMeta": "Place · at Manila's marker · not drawn separately at this scale",

@@ -1,0 +1,963 @@
+{
+  "id": "the-china-captains-house",
+  "title": "The China Captain's house",
+  "learnerQuestion": "In June 1613 an English ship reached the port of Hirado in Japan, and its commander rented a house from the head of the town's Chinese quarter. Who was the landlord, how had he come to Hirado, and what did the English hope he could do for them?",
+  "sensitiveContentNotice": "",
+  "sensitive": false,
+  "header": {
+    "whenLine": "1613 view · Events 1609–1614 · approximate",
+    "whereLine": "Hirado, an island port in the west of Japan",
+    "whereLineClaimIds": [
+      "HR-C34"
+    ]
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "paragraphs": [
+        [
+          {
+            "text": "This view is of Hirado in 1613. John Saris, the commander of the first English East India Company voyage to Japan, called it 'one of the western Ilands of Iapan'.",
+            "claimIds": [
+              "HR-C34",
+              "HR-C01"
+            ]
+          },
+          {
+            "text": "On 11 June his ship, the Clove, anchored half a league short of the town, carrying a letter from King James of England.",
+            "claimIds": [
+              "HR-C01",
+              "HR-C03"
+            ]
+          },
+          {
+            "text": "Five days later Saris wrote in his journal: 'I concluded with Captain Andace, Captain of the China quarter heare, for his howse'.",
+            "claimIds": [
+              "HR-C05"
+            ]
+          },
+          {
+            "text": "Saris dated his journal by the old English calendar. It ran ten days behind the 'new stile' of the Spaniards in Japan, the calendar we use, by which the lease was agreed on 26 June. And its year began on 25 March, so a letter the English dated February 1615 was written in February 1616 by our reckoning.",
+            "claimIds": [
+              "HR-C39"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The rent was 95 rials of eight for six months. Rials, or reals, of eight were Spanish silver coins. The landlord would repair the house now and the English later, and he would put mats in the rooms 'according to the fashion of the Counterye'.",
+            "claimIds": [
+              "HR-C05",
+              "HR-C35"
+            ]
+          },
+          {
+            "text": "Saris spells the landlord's name Andace. The English mostly called him Andrea Dittis, or the China Captain. Historians know him by his Chinese name, Li Dan, and so does this Story.",
+            "claimIds": [
+              "HR-C06"
+            ]
+          },
+          {
+            "text": "So the English East India Company's house in Japan was rented from a Chinese merchant. Who he was, how he came to Hirado, and what the English hoped from him, is the Story.",
+            "claimIds": [
+              "HR-C05"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "id": "orient",
+      "paragraphs": [
+        [
+          {
+            "text": "The lord of Hirado and his grandson came out to the Clove on the day she anchored. Saris called them the old king and the young king.",
+            "claimIds": [
+              "HR-C01"
+            ]
+          },
+          {
+            "text": "Ernest Satow, who edited the journal in 1900, explains that the old man was Matsura Shigenobu, known by a monk's title, Hōin. He still ran his lands while his grandson, Takanobu, ruled in name. This Story calls the old lord Hōin.",
+            "claimIds": [
+              "HR-C02"
+            ]
+          },
+          {
+            "text": "They welcomed Saris 'with promise of kinde and free intertanement'. Hōin would not open King James's letter until 'Ange' came to read it. Ange, Saris wrote, meant pilot: William Adams, an Englishman who had come to Japan as pilot of a Dutch ship.",
+            "claimIds": [
+              "HR-C03"
+            ]
+          },
+          {
+            "text": "Adams had reached Japan in 1600. In October 1611 he wrote to the English he had heard were trading in the East Indies: 'in Iapan, there is much siluer and gold'.",
+            "claimIds": [
+              "HR-C38"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Hirado had traded with strangers for a long time. A historian, Jurgis Elisonas, writes that from 1550 to 1562 Portuguese ships mainly used Hirado. After 1564 they left it for other ports, above all Nagasaki, the end of their route from 1571.",
+            "claimIds": [
+              "HR-C13"
+            ]
+          },
+          {
+            "text": "The Dutch came next. Two Dutch ships reached Hirado in 1609, and their company opened a trading house there. Richard Cocks, who was to run the English house, wrote in 1613 that it had already cost them more than 2,500 pounds.",
+            "claimIds": [
+              "HR-C14"
+            ]
+          },
+          {
+            "text": "Chinese merchants lived there too. Another historian, James Chin, writes that Hirado's Chinese community was 'virtually dominated by private Hokkien merchants', whose homelands were Quanzhou and Zhangzhou, and that it was at its height in the early 1600s, under Li Dan.",
+            "claimIds": [
+              "HR-C11"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The day after the Clove anchored, Saris asked 'the King', as he wrote, for a house on shore, and the lord of Hirado gave leave. Saris does not say whether he meant Hōin or his grandson. Cocks and another merchant were shown three or four houses. Four days later the price was agreed with Li Dan.",
+            "claimIds": [
+              "HR-C04",
+              "HR-C05"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "id": "people",
+      "paragraphs": [
+        [
+          {
+            "text": "Saris wrote little about Li Dan, and what he wrote is warm.",
+            "claimIds": [
+              "HR-C07",
+              "HR-C08"
+            ]
+          },
+          {
+            "text": "On 26 June Li Dan asked for part of his rent, and Saris had Cocks pay him 50 rials. On 1 July the house was ready. Next day Saris moved in, with a household of 26.",
+            "claimIds": [
+              "HR-C07"
+            ]
+          },
+          {
+            "text": "Li Dan had agreed to feed the workmen ashore. When a Dutch carpenter in the English crew 'abused the Captain China verye grocely', calling him names at dinner, Li Dan refused to feed them any more. Saris called him 'our great frind and willing to pleasure vs in what he can'.",
+            "claimIds": [
+              "HR-C07"
+            ]
+          },
+          {
+            "text": "In July the English gave him a present, because he 'was verye dilligent in helping vs'. He bet Saris ten rials that Adams would arrive within four days. Adams came the next day.",
+            "claimIds": [
+              "HR-C08"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Three historians say that Li Dan came from Quanzhou, in Fujian, and that he had led the Chinese of Manila before he came to Japan.",
+            "claimIds": [
+              "HR-C10"
+            ]
+          },
+          {
+            "text": "Cocks told the story in a letter dated February 1615 by the English year, February 1616 by ours, which we read as Chin quotes it. 'Andrea Dittis was governor of the Chinas at Manilla', he wrote, until 'the Spaniardes picked a quarrell on purpose to seize all he had, to the vallew of above 40,000 taies'. A tael was a Chinese unit of weight used to reckon silver.",
+            "claimIds": [
+              "HR-C09",
+              "HR-C35"
+            ]
+          },
+          {
+            "text": "The letter goes on: '[and put him?] into the gallis, from whence he escaped som 9 years since & came to Firando'. The words in the bracket are the editor's guess at a gap in the letter. Firando is how the English wrote Hirado.",
+            "claimIds": [
+              "HR-C09",
+              "HR-C06"
+            ]
+          },
+          {
+            "text": "Nine years before that letter is about 1607. Chin reads it as 1606, and Callum Kelly, a historian of the English at Hirado, puts Li Dan's leaving Manila in 1603. The pages we hold do not settle it.",
+            "claimIds": [
+              "HR-C09",
+              "HR-C10"
+            ]
+          },
+          {
+            "text": "Cocks's letter is the English side of the story. We have read no word of Li Dan's own about it, and no Spanish record of the case.",
+            "claimIds": [
+              "HR-C09"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Three historians call Li Dan the leader of the Chinese of both Hirado and Nagasaki. Xing Hang, a historian of the China seas, writes that his warm relationship with Hirado's lords let him obtain the shogun's licences for voyages overseas. A Japanese ship sailing abroad needed a licence with the shogun's red seal. Hang does not say when Li Dan first had them.",
+            "claimIds": [
+              "HR-C11",
+              "HR-C35"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "id": "complicate",
+      "paragraphs": [
+        [
+          {
+            "text": "The English had come to sell cloth. In November 1613 Cocks wrote to the Company that 'out of dowbte heare is greate store of silver in these partes'.",
+            "claimIds": [
+              "HR-C15"
+            ]
+          },
+          {
+            "text": "But, he went on, 'as yet they are soe adicted to silks, that they doe not enter into consideration of the benefitt of wearinge cloth. But tyme may altar their myndes'.",
+            "claimIds": [
+              "HR-C15"
+            ]
+          },
+          {
+            "text": "Purchas, an English editor whose printed version of the journal, of 1625, is longer than Saris's own log, adds what buyers said: 'you commend your Cloath vnto vs, but you your selues weare least thereof, the better sort of you wearing Silken garments'.",
+            "claimIds": [
+              "HR-C16"
+            ]
+          },
+          {
+            "text": "The silk Japan wanted came from China. Michael Cooper, a historian of the Macao trade, writes that the only people who could ship it to Japan in any quantity were the Portuguese.",
+            "claimIds": [
+              "HR-C16"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Silver could be had in Hirado's waters. In June a Dutchman came back from an island Saris calls Mashma. His Japanese boatmen told the English that he had sold his goods at a market there 'and retorned barrs of siluer, which they kept verye secret'.",
+            "claimIds": [
+              "HR-C17"
+            ]
+          },
+          {
+            "text": "News came that Chinese junks had reached Nagasaki: two 'laden with sugar' in June, three 'laden with silkes' in July.",
+            "claimIds": [
+              "HR-C18"
+            ]
+          },
+          {
+            "text": "A man Saris calls Melser told him there was great profit to be made, but it 'must be followed by china and Syam wares', the goods of China and Siam, which other nations had 'from Mackcawe and the phillipinas'. Satow reads Mackcawe as Macao.",
+            "claimIds": [
+              "HR-C19"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "So the English wanted Chinese goods. Satow, comparing the papers, found that their request to Tokugawa Ieyasu, the retired shogun who was still a head of Japan's government, was meant to include one more article: leave to bring 'their Chinese prizes', ships taken at sea, into Japanese ports and sell the cargoes. Saris says it was refused.",
+            "claimIds": [
+              "HR-C21",
+              "HR-C35"
+            ]
+          },
+          {
+            "text": "The English had rented their house from a Chinese merchant, and asked leave to sell Chinese cargoes taken at sea. No Source we have read says what Li Dan thought of that.",
+            "claimIds": [
+              "HR-C05",
+              "HR-C21"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "id": "connect",
+      "paragraphs": [
+        [
+          {
+            "text": "Hirado and Nagasaki were tied by their Chinese merchants. Chin writes that in the early decades of the 1600s it was common for wealthy merchants of the two communities to keep houses and warehouses in both towns.",
+            "claimIds": [
+              "HR-C12"
+            ]
+          },
+          {
+            "text": "Kelly writes that Li Dan and his brother, whom the English called Whaw or Whowe, led a community of several hundred Chinese in Hirado and Nagasaki. In August 1615 Cocks saw Li Dan come back from Nagasaki with a present from his brother there.",
+            "claimIds": [
+              "HR-C11",
+              "HR-C37"
+            ]
+          },
+          {
+            "text": "In November 1617, Cocks wrote, more than fifty Chinese came from Nagasaki to visit Li Dan 'in respect of the berth of his yong doughter', and each brought a present, 'most of plate'.",
+            "claimIds": [
+              "HR-C30"
+            ]
+          },
+          {
+            "text": "The dotted line on the map joins Hirado to Nagasaki. It marks Li Dan's merchant network across the two towns. No Source we have read gives the route between them.",
+            "claimIds": []
+          }
+        ],
+        [
+          {
+            "text": "Manila was where Li Dan had been a rich man, by Cocks's account, and where he lost it all.",
+            "claimIds": [
+              "HR-C09"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Macao's Portuguese had once traded at Hirado and had moved to Nagasaki. In 1613 the silk of the yearly ship from Macao was what English cloth could not beat.",
+            "claimIds": [
+              "HR-C13",
+              "HR-C16"
+            ]
+          },
+          {
+            "text": "Saris saw the same thing from the other side. In a letter of 1614 he told the Company that its ships should buy raw silk from the Chinese junks at Patani, on the Malay Peninsula, and at Siam, 'Comodities which at Iapan will yeald present barrs of siluer and gould'.",
+            "claimIds": [
+              "HR-C34"
+            ]
+          }
+        ]
+      ],
+      "connectionId": "cn-the-chinese-of-hirado-and-nagasaki"
+    },
+    {
+      "id": "accounts",
+      "paragraphs": [
+        [
+          {
+            "text": "Cocks ran the English house from 1613 to 1623. His diary shows Li Dan at its centre, as landlord, neighbour, merchant and broker, the man who might open China to English trade.",
+            "claimIds": [
+              "HR-C27",
+              "HR-C26",
+              "HR-C33"
+            ]
+          },
+          {
+            "text": "Historians read him in different ways. A third, Cooper, calls him 'the astute merchant'.",
+            "claimIds": [
+              "HR-C28"
+            ]
+          }
+        ]
+      ],
+      "accounts": {
+        "voices": [
+          {
+            "id": "hang",
+            "label": "Hang, 2015",
+            "note": [
+              {
+                "text": "Xing Hang, a historian of the China seas, in a book of 2015. His pages on Cocks and Li Dan cite Iwao Seiichi's study of Li Dan, which we do not hold.",
+                "claimIds": [
+                  "HR-C28"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "dewinter",
+            "label": "De Winter, 2013",
+            "note": [
+              {
+                "text": "Wim De Winter, in an article of 2013 on the gifts that passed between the English and Chinese at Hirado. He works from Saris's and Cocks's own journals and letters.",
+                "claimIds": [
+                  "HR-C28"
+                ]
+              }
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "id": "li-dan",
+            "label": "How to read Li Dan",
+            "classBadgeClaimId": "HR-C28",
+            "cells": [
+              [
+                {
+                  "text": "The efforts 'ultimately came to naught', Hang writes, 'with the money and gifts that Cocks entrusted as bribes for the officials most likely ending up in the pockets of the wily Captain China'.",
+                  "claimIds": [
+                    "HR-C28"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "He agrees that 'Li Dan was cheating the English', but proposes 'not to look at these relations as a mere piratical way of \"cheating\" naïve foreigners'. Friendship and fraud, he argues, ran together for ten years.",
+                  "claimIds": [
+                    "HR-C28"
+                  ]
+                }
+              ]
+            ],
+            "thirdVoice": {
+              "label": "The bargain, in Cocks's diary",
+              "segments": [
+                {
+                  "text": "In August 1615 Cocks gave Li Dan a writing under his hand and seal, witnessed by three Englishmen. If Li Dan, his brother Whaw and a third brother in China won the English trade with China, the English would repay what they had spent; 'but yf it tooke not effect, then the losse to light upon them selves'.",
+                  "claimIds": [
+                    "HR-C27"
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "cocks",
+            "label": "How to read Cocks",
+            "classBadgeClaimId": "HR-C29",
+            "cells": [
+              [
+                {
+                  "text": "Hang calls Cocks 'the kind but gullible head of the English factory'.",
+                  "claimIds": [
+                    "HR-C29"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "'It would be too easy to dismiss the chief merchant as a naïve person', De Winter writes. Cocks's diaries, he argues, show 'a process of gradual acculturation and learning'.",
+                  "claimIds": [
+                    "HR-C29"
+                  ]
+                }
+              ]
+            ],
+            "thirdVoice": {
+              "label": "Cocks, in 1621",
+              "segments": [
+                {
+                  "text": "In February 1621 Cocks was still sending presents 'to hould frendshipp, hoping to get traffick into China'.",
+                  "claimIds": [
+                    "HR-C27"
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "provenanceLine": [
+        {
+          "text": "Every one of these readings rests on English papers. No letter from Li Dan, his brother or a Chinese official about the money is among our Sources.",
+          "claimIds": []
+        }
+      ]
+    },
+    {
+      "id": "resolve",
+      "paragraphs": [
+        [
+          {
+            "text": "While Saris was away at Ieyasu's court, Hōin told Cocks to keep the English sailors in order, 'otherwise, the shame would bee ours, but the dishonour his'.",
+            "claimIds": [
+              "HR-C25"
+            ]
+          },
+          {
+            "text": "At Osaka, on the way back from court, crowds followed the English 'crying, Tosin, Tosin, that is, Chinaes, Chinaes'.",
+            "claimIds": [
+              "HR-C24"
+            ]
+          },
+          {
+            "text": "Cocks wrote that Saris 'obtayned all priveleges that he did demand'. Satow notes that the article on Chinese prizes is not in the Japanese grant.",
+            "claimIds": [
+              "HR-C23",
+              "HR-C21"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Hōin answered King James himself. In a letter that survives in Japanese, he wrote: 'I rejoice at the safe arrival of your envoy at this little island after so long a journey', and that 'before long we shall be able to commence trade'. His words reach us through a modern translator, Satow.",
+            "claimIds": [
+              "HR-C36"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In February 1614 Ieyasu's government issued a statement expelling the Catholic missionaries. In March, Kelly writes, Hōin made the English take down their flag, because its cross of St George was taken as a sign of Christianity.",
+            "claimIds": [
+              "HR-C32",
+              "HR-C31"
+            ]
+          },
+          {
+            "text": "In a letter of October 1614, written aboard the Clove at Plymouth, Saris wrote that at Hirado 'ther resteth onely Mr. Cocks and one more'.",
+            "claimIds": [
+              "HR-C34"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The house stayed Japanese. Kelly writes that the English kept their Japanese dwelling, with tatami mats, the mats of the lease, for the whole of their stay.",
+            "claimIds": [
+              "HR-C26"
+            ]
+          },
+          {
+            "text": "The English left Hirado in 1623, after poor returns. Li Dan died in 1625.",
+            "claimIds": [
+              "HR-C33"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Hōin's letter is the one Japanese voice of 1613 in this Story. No Japanese record of the lease, and no word in Li Dan's own hand, is among the Sources we hold.",
+            "claimIds": []
+          }
+        ]
+      ],
+      "paragraphDates": [
+        "August to October 1613 · approximate",
+        "9 November 1613 · exact",
+        "February to October 1614 · approximate",
+        "1613 to 1625 · approximate",
+        null
+      ]
+    },
+    {
+      "id": "next",
+      "paragraphs": [
+        [
+          {
+            "text": "Cocks kept the English house at Hirado until 1623. In 1613 he wrote that the Dutch there traded chiefly to Siam and Patani, for silk, brazil wood and deer skins. The Story \"Deer skins for Japan\" follows that trade from Siam.",
+            "claimIds": [
+              "HR-C29",
+              "HR-C33",
+              "HR-C20"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "**Not yet researched.** This Story stops in 1613 and follows Li Dan and the English house in dated lines to 1625. The English house's ten years, the Dutch house at Hirado and Li Dan's later trade have not been researched, so none is offered as a researched path. When a path is researched, it will appear here with its own Claims and Evidence.",
+            "claimIds": []
+          }
+        ]
+      ]
+    }
+  ],
+  "mainstreamAccountClaimId": "HR-C11",
+  "momentLinks": [
+    {
+      "momentId": "nagasaki-1580",
+      "label": "Another moment: Nagasaki, 1580",
+      "honestyLine": "The neighbouring port, thirty-three years earlier. There the Portuguese and the Jesuits; here the Chinese, the Dutch and the English. By 1613 one Chinese merchant network, Li Dan's, ran across both towns.",
+      "featured": true,
+      "researched": true,
+      "connectionId": "cn-the-chinese-of-hirado-and-nagasaki"
+    },
+    {
+      "momentId": "manila-1602",
+      "label": "Another moment: Manila, 1602",
+      "honestyLine": "Where Li Dan had been a rich man. By an English merchant's account the Spaniards seized his goods, and he escaped to Hirado about 1607. That Story tells of the Chinese of Manila and of 1603. No page we hold joins his loss to that year.",
+      "researched": true,
+      "connectionId": "cn-li-dan-from-manila-to-hirado"
+    },
+    {
+      "momentId": "macao-1590",
+      "label": "Another moment: Macao, 1590",
+      "honestyLine": "The ship whose silk Japan wanted. Its route had once ended at Hirado; by 1613 it ended at Nagasaki, and English cloth could not compete.",
+      "researched": true,
+      "connectionId": "cn-macao-silk-and-english-cloth"
+    },
+    {
+      "momentId": "ayutthaya-1617",
+      "label": "Another moment: Ayutthaya, 1617",
+      "honestyLine": "In 1613 Cocks wrote that the Dutch at Hirado traded chiefly to Siam and Patani for silk, brazil wood and deer skins. That Story follows the deer skins. No researched Connection joins the two.",
+      "researched": false
+    }
+  ],
+  "editorialState": "draft",
+  "profile": {
+    "rulesVersion": "0.1-draft",
+    "mode": "draft-preview",
+    "statusLine": "Draft · not yet editorially reviewed. The counts below come from our working records; no historian has checked them yet. Rules version 0.1, draft.",
+    "warnings": [],
+    "components": [
+      {
+        "id": "diversity",
+        "name": "Source diversity",
+        "asks": "Do the Sources come in different forms and languages, from different places, and from people in different positions?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "0 primary documents and 0 scholarly books, in 2 languages as recorded",
+        "valueText": "0 primary documents and 0 scholarly books, in 2 languages as recorded",
+        "stateText": "No number yet · 3 of 4 kinds of information recorded",
+        "origin": "computed",
+        "counted": "Kinds of document: Scholarship (journal article) 3, Scholarship (book chapter) 2, Live Claims, restated 1, Primary 1, Primary (journal and letters) 1, Primary (letters and diary) 1, Primary, as edited and enlarged by Purchas 1, Primary, in a modern translation 1, Primary, through a scholar 1, Scholarship (editor, 1900) 1, Scholarship (thesis) 1. Languages, as recorded: English 13, English (translated from Japanese) 1. Where each author stood: later scholarship 8, colonial elite 5, royal court 1.",
+        "notCounted": "We have not yet recorded where each Source was written, so that is not counted. Where each author stood is described in words on the Source's own card.",
+        "inputsRecorded": [
+          3,
+          4
+        ],
+        "verified": [
+          0,
+          14
+        ],
+        "completeness": "3 of the 4 kinds of detail are recorded for every Source; an editor has checked 0 of 14 Sources. A number appears only once the Story has been editorially reviewed and three of the four kinds of detail are recorded for every Source."
+      },
+      {
+        "id": "independence",
+        "name": "Source independence",
+        "asks": "How many of the Sources actually stand on their own, rather than drawing on one another?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "14 supporting Sources, in 0 separate groups once you trace who drew on whom; 14 not yet traceable",
+        "valueText": "14 supporting Sources, in 0 separate groups once you trace who drew on whom; 14 not yet traceable",
+        "stateText": "No number yet · 0 of 14 Sources traced",
+        "origin": "computed",
+        "counted": "124 supporting citations across 38 Claims and the Connection, from 14 Sources. Who drew on whom is as our working records have it; no editor has checked it yet.",
+        "notCounted": "",
+        "inputsRecorded": [
+          0,
+          14
+        ],
+        "verified": [
+          0,
+          14
+        ],
+        "completeness": "We know what 0 of 14 Sources draw on; an editor has checked 0 of 14. A number appears only once the Story has been editorially reviewed and we know, and an editor has checked, what every supporting Source draws on.",
+        "independence": {
+          "groups": [],
+          "notPlaced": [
+            {
+              "sourceId": "HR-S01",
+              "text": "Not placed — 14 Sources. John Saris HR-S01: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "HR-S02",
+              "text": "Not placed — 14 Sources. Ernest M. Satow HR-S02: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "HR-S03",
+              "text": "Not placed — 14 Sources. Saris's journal as printed by Samuel Purchas HR-S03: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "HR-S04",
+              "text": "Not placed — 14 Sources. Richard Cocks HR-S04: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "HR-S05",
+              "text": "Not placed — 14 Sources. James K. Chin HR-S05: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "HR-S06",
+              "text": "Not placed — 14 Sources. Xing Hang HR-S06: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "HR-S07",
+              "text": "Not placed — 14 Sources. Callum Michael John Kelly HR-S07: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "HR-S08",
+              "text": "Not placed — 14 Sources. Wim De Winter HR-S08: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "HR-S09",
+              "text": "Not placed — 14 Sources. Jurgis Elisonas HR-S09: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "HR-S10",
+              "text": "Not placed — 14 Sources. Michael Cooper HR-S10: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "HR-S11",
+              "text": "Not placed — 14 Sources. Richard Cocks HR-S11: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "HR-S12",
+              "text": "Not placed — 14 Sources. The glosses of the live Claims HC-C10 (Richard von Glahn HR-S12: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "HR-S13",
+              "text": "Not placed — 14 Sources. William Adams HR-S13: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "HR-S14",
+              "text": "Not placed — 14 Sources. Matsura Hōin HR-S14: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            }
+          ],
+          "rows": [
+            {
+              "sourceId": "HR-S01",
+              "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+              "group": "not placed",
+              "claimCount": 16,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "HR-S02",
+              "citation": "Ernest M. Satow, introduction and notes to *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. li-liv, lxxix and notes.",
+              "group": "not placed",
+              "claimCount": 9,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "HR-S03",
+              "citation": "Saris's journal as printed by Samuel Purchas, *Purchas His Pilgrimes* (1625), read in Satow's square brackets (1900) and in Thomas Rundall (ed.), *Memorials of the Empire of Japon* (London: Hakluyt Society, 1850), p. 52, with Cocks's relation of what passed at Hirado (Satow p. 143).",
+              "group": "not placed",
+              "claimCount": 6,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "HR-S04",
+              "citation": "Richard Cocks, letter to the East India Company, Hirado, 30 November 1613, and diary entries of 1615 to 1621, in Edward Maunde Thompson (ed.), *Diary of Richard Cocks, Cape-Merchant in the English Factory in Japan, 1615-1622* (London: Hakluyt Society, 1883), vol. 1 pp. 28-32, 141, 332; vol. 2 pp. 139, 257-259, 274-277.",
+              "group": "not placed",
+              "claimCount": 12,
+              "onConnection": true,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "HR-S05",
+              "citation": "James K. Chin, \"Junk Trade, Business Networks, and Sojourning Communities: Hokkien Merchants in Early Maritime Asia\", *Journal of Chinese Overseas* 6 (2010), 157–215 (read pp. 183–184, 188–192, 201–202; pp. 172–173 for this set).",
+              "group": "not placed",
+              "claimCount": 7,
+              "onConnection": true,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "HR-S06",
+              "citation": "Xing Hang, *Conflict and Commerce in Maritime East Asia* (Cambridge: Cambridge University Press, 2015), ch. 1, \"Setting the stage\" (read pp. 30–31; pp. 35 and 37 for this set).",
+              "group": "not placed",
+              "claimCount": 6,
+              "onConnection": true,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "HR-S07",
+              "citation": "Callum Michael John Kelly, \"Courting Beyond the Court: Performing Commensurability in the Early European Trade with Japan, 1609-1641\" (DPhil thesis, University of Oxford, 2021), pp. 3-4, 145-146, 151.",
+              "group": "not placed",
+              "claimCount": 11,
+              "onConnection": true,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "HR-S08",
+              "citation": "Wim De Winter, \"A Reflection on Cultural Interaction Through European-Chinese Relations in Seventeenth-Century Hirado: Gift-giving in a Context of Blurred Borders between Social Relations, Trade and Smuggling\", *Crossroads* 7 (2013), pp. 95-118 (read pp. 95-117).",
+              "group": "not placed",
+              "claimCount": 7,
+              "onConnection": true,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "HR-S09",
+              "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 304, 360, 363–367).",
+              "group": "not placed",
+              "claimCount": 2,
+              "onConnection": true,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "HR-S10",
+              "citation": "Michael Cooper, \"The Mechanics of the Macao-Nagasaki Silk Trade\", *Monumenta Nipponica* 27:4 (1972), 423-433 (read p. 425 for this set). It prints Manoel Dias's report to the Jesuit General, Macao, 18 April 1610, in Cooper's translation.",
+              "group": "not placed",
+              "claimCount": 3,
+              "onConnection": true,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "HR-S11",
+              "citation": "Richard Cocks, letter to the East India Company, Hirado, 25 February 1615 (old English year; February 1616), printed in James K. Chin, \"Junk Trade, Business Networks, and Sojourning Communities\", *Journal of Chinese Overseas* 6 (2010), p. 172, from Anthony Farrington (ed.), *The English Factory in Japan, 1613-1623* (1991), vol. 1 p. 381.",
+              "group": "not placed",
+              "claimCount": 1,
+              "onConnection": true,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "HR-S12",
+              "citation": "The glosses of the live Claims HC-C10 (Richard von Glahn, *Fountain of Fortune*, 1996, p. 119), AY-C07 and AY-C10, restated for this set.",
+              "group": "not placed",
+              "claimCount": 2,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "HR-S13",
+              "citation": "William Adams, letter \"to my unknowne frinds and countri-men\", dated in Japan, 22 October 1611, in Thomas Rundall (ed.), *Memorials of the Empire of Japon* (London: Hakluyt Society, 1850), pp. 18-32 (read pp. 31-32).",
+              "group": "not placed",
+              "claimCount": 2,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "HR-S14",
+              "citation": "Matsura Hōin, letter to King James I, 6th day of the 10th month of Keichō 18 (9 November 1613, Old Style), in Ernest M. Satow's English translation, *The Voyage of Captain John Saris to Japan, 1613* (1900), introduction p. lxxix.",
+              "group": "not placed",
+              "claimCount": 1,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            }
+          ],
+          "byClaimSentence": "0 of the 38 Claims rest on a single group; 0 on two; 0 on three; for 38 we cannot tell (HR-C01, HR-C02, HR-C03, HR-C04, HR-C05, HR-C06, HR-C07, HR-C08, HR-C09, HR-C10, HR-C11, HR-C12, HR-C13, HR-C14, HR-C15, HR-C16, HR-C17, HR-C18, HR-C19, HR-C20, HR-C21, HR-C23, HR-C24, HR-C25, HR-C26, HR-C27, HR-C28, HR-C29, HR-C30, HR-C31, HR-C32, HR-C33, HR-C34, HR-C35, HR-C36, HR-C37, HR-C38, HR-C39). 124 citations are not 124 confirmations. And independent does not mean reliable: this check counts how many Sources stand on their own, not how good any one of them is."
+        }
+      },
+      {
+        "id": "coverage",
+        "name": "Perspective coverage",
+        "asks": "Of the viewpoints this Story needs, how many have evidence we can actually use?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "An editor has not yet listed which viewpoints this Story needs",
+        "valueText": "An editor has not yet listed which viewpoints this Story needs",
+        "stateText": "No number yet · 1 of 2 things in place",
+        "origin": "computed",
+        "counted": "Nothing yet. Until an editor lists the viewpoints this Story needs, there is nothing to measure against.",
+        "notCounted": "The standpoints we do have among the supporting Sources: colonial elite, later scholarship, royal court.",
+        "inputsRecorded": [
+          1,
+          2
+        ],
+        "verified": [
+          0,
+          14
+        ],
+        "completeness": "1 of the 2 things this check needs are in place; an editor has checked 0 of 14 Sources. A number appears only once the Story has been editorially reviewed and an editor has listed the viewpoints this Story needs and every supporting Source has a standpoint recorded."
+      },
+      {
+        "id": "agreement",
+        "name": "Scholarly agreement",
+        "asks": "Do the historians who have studied this agree with one another?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "Not assessed",
+        "valueText": "Not assessed",
+        "stateText": "0 of 2 recorded",
+        "origin": "computed",
+        "counted": "We have not yet recorded what different historians make of this Story. The one mainstream account (`HR-C11`) does not yet say which field it comes from or when it was made. Agreement among historians is not proof. It shows where the field stands today, and fields move.",
+        "notCounted": "We have not yet recorded which historians accept the mainstream account.",
+        "inputsRecorded": [
+          0,
+          2
+        ],
+        "completeness": "0 of 2 recorded."
+      },
+      {
+        "id": "uncertainty",
+        "name": "Historical uncertainty",
+        "asks": "How sure are we about the key dates and places, how things worked, and who was involved?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "Medium uncertainty about the dates and places only; nothing else graded yet",
+        "valueText": "Medium uncertainty about the dates and places only; nothing else graded yet",
+        "stateText": "1 of 3 recorded",
+        "origin": "computed",
+        "counted": "How precisely the 38 Claims this Story cites are dated: to the year: 12; roughly: 26; to the century: 0; not tied to a date: 0; disputed or unknown: 0. The Event itself is dated 16 June 1613 · exact.",
+        "notCounted": "Nobody has yet assessed how things worked or who was involved.",
+        "inputsRecorded": [
+          1,
+          3
+        ],
+        "completeness": "1 of 3 recorded."
+      },
+      {
+        "id": "controversy",
+        "name": "Controversy",
+        "asks": "Is this account still being argued over, and does the argument change anything?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "Not assessed",
+        "valueText": "Not assessed",
+        "stateText": "0 of 1 recorded",
+        "origin": "computed",
+        "counted": "Nobody has yet recorded whether this account is argued over. \"Not assessed\" does not mean \"low\".",
+        "notCounted": "No editor has yet assessed how actively it is disputed.",
+        "inputsRecorded": [
+          0,
+          1
+        ],
+        "completeness": "0 of 1 recorded."
+      },
+      {
+        "id": "missing",
+        "name": "Missing Voices",
+        "asks": "Who was involved or affected, but barely shows up in the evidence?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "5 voices listed · we are still looking",
+        "valueText": "5 voices listed · we are still looking",
+        "stateText": "editor's list",
+        "origin": "editorial",
+        "counted": "Each voice below says why it is missing and which Claims it bears on.",
+        "notCounted": "A voice is listed only once we can say why it is missing and which Claim it bears on. Names we have not verified stay with the editor.",
+        "inputsRecorded": [
+          5,
+          5
+        ],
+        "completeness": "5 of 5 recorded.",
+        "voices": [
+          {
+            "voice": "Li Dan, in his own words",
+            "reason": "Search not yet complete",
+            "basisClaimIds": [
+              "HR-C05",
+              "HR-C27"
+            ]
+          },
+          {
+            "voice": "Hirado's Chinese merchants, apart from what the English wrote of them",
+            "reason": "Search not yet complete",
+            "basisClaimIds": [
+              "HR-C11",
+              "HR-C30"
+            ]
+          },
+          {
+            "voice": "Japanese records of the lease and of the English house",
+            "reason": "Search not yet complete",
+            "basisClaimIds": [
+              "HR-C36",
+              "HR-C04"
+            ]
+          },
+          {
+            "voice": "Spanish records of Li Dan at Manila",
+            "reason": "Search not yet complete",
+            "basisClaimIds": [
+              "HR-C09"
+            ]
+          },
+          {
+            "voice": "Chinese officials, on the money Cocks sent",
+            "reason": "Search not yet complete",
+            "basisClaimIds": [
+              "HR-C28"
+            ]
+          }
+        ],
+        "closing": "A voice listed here is missing from the records we have gathered. Absence from the record is not absence from history."
+      }
+    ],
+    "compactLine": [
+      {
+        "kind": "missing-voices",
+        "text": "Some voices missing",
+        "strong": true
+      },
+      {
+        "kind": "not-scored",
+        "text": "No number yet",
+        "strong": false
+      }
+    ]
+  }
+}

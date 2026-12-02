@@ -549,6 +549,13 @@
       "honestyLine": "The home port of the ships, in the same year. That Story's Connection begins here, at Manila: it tells what the port did when the ships came back with coin. They share Sources, von Glahn and Borao among them.",
       "researched": true,
       "connectionId": "cn-manila-silver-and-haicheng-ship-duties"
+    },
+    {
+      "momentId": "hirado-1613",
+      "label": "Another moment: Hirado, 1613",
+      "honestyLine": "Where one of Manila's Chinese leaders went. An English merchant wrote that Li Dan escaped the Spanish galleys and came to Hirado, where in 1613 he rented a house to the English.",
+      "researched": true,
+      "connectionId": "cn-li-dan-from-manila-to-hirado"
     }
   ],
   "editorialState": "draft",

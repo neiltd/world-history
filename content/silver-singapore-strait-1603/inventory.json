@@ -641,6 +641,10 @@
       "nagasaki-1580": {
         "name": "Nagasaki, 1580",
         "action": "Go to this moment."
+      },
+      "hirado-1613": {
+        "name": "Hirado, 1613",
+        "action": "Go to this moment."
       }
     },
     "indexNoMarkerMeta": "Place · open water · at the Event's marker · not a surveyed position",

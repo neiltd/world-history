@@ -411,6 +411,12 @@
       "label": "Another moment: Nagasaki, 1580",
       "honestyLine": "The same port, thirty-seven years earlier. In this Story a Siamese ship arrives at Nagasaki in 1612; that Story is how the port came to be held by the Jesuits in 1580, and then by Hideyoshi. No researched Connection joins the two Stories. This Story's Connection runs about 1604 to 1635, and does not reach 1580.",
       "researched": false
+    },
+    {
+      "momentId": "hirado-1613",
+      "label": "Another moment: Hirado, 1613",
+      "honestyLine": "Four years earlier, at the English house in Japan. Richard Cocks, who writes in this Story, ran that house, rented in 1613 from a Chinese merchant, Li Dan. In 1613 he wrote that the Dutch at Hirado traded chiefly to Siam and Patani. No researched Connection joins the two Stories.",
+      "researched": false
     }
   ],
   "editorialState": "draft",

@@ -542,6 +542,13 @@
       "honestyLine": "The same port, thirteen years on, and a ship that sailed west. This Story is the ship that sailed east to Nagasaki; that Story is a Macao carrack taken by the Dutch and Johor's boats in the Singapore Strait. They share one Source, Cooper.",
       "researched": true,
       "connectionId": "cn-the-macao-ship-and-the-singapore-strait"
+    },
+    {
+      "momentId": "hirado-1613",
+      "label": "Another moment: Hirado, 1613",
+      "honestyLine": "Where the English tried to sell cloth to a Japan that wanted Macao's silk. The Portuguese had used Hirado before Nagasaki.",
+      "researched": true,
+      "connectionId": "cn-macao-silk-and-english-cloth"
     }
   ],
   "editorialState": "draft",

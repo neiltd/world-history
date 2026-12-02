@@ -1,0 +1,2521 @@
+{
+  "claims": [
+    {
+      "id": "HR-C01",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "John Saris commanded the first English East India Company voyage to Japan. On 11 June 1613 his ship, the Clove, came to anchor half a league short of Hirado, because the tide was spent. Saris had one gun fired, 'it being the custome, as I am informed by the naturalls, so to doe'. Soon after, the old king, Foine Same, and his grandson, Tone Same, visited the ship. Cocks, writing in November, gives 12 June as the day they anchored in the haven.",
+      "temporal": {
+        "precision": "exact",
+        "label": "11 June 1613 · exact"
+      },
+      "notes": "Quote: SAR p. 79, \"The 11th [June] about 3 a clock in the afternowne we came to Anckor ½ a league short of Ferando, the Tyde spent that we could not get further in. I caused 1 peece ordnance to be shott of at Anckoring, it being the custome, as I am informed by the naturalls, so to doe. And soone after I was vizited by the ould king called Foine Same and his nephew Tone Same, at present Gouernor of the Iland vnder the ould man afforesaid his Graundfather.\" SAT p. li, \"They both came on board the Clove as soon as she anchored at Kōchi, below the town\". COC vol. 2 p. 257, \"The 12th of June we came to an ancor in the haven of Firando, in Japan, where the kinge of the place receaved us very kyndlie\". KEL p. 145, \"John Saris, commander of the initial voyage to Japan\". SAT p. liii, \"doubtless Adams would have served the East India Company more zealously\".\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: Saris anchors outside on the 11th and moves into the road on the 12th (p. 82, Read). Cocks's 12 June is the haven. Both hold."
+      },
+      "independenceNote": "4 Sources cited; lineage as recorded: Saris; Satow; Cocks; Kelly.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Hirado · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-hirado-1613"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 79"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. li"
+            },
+            "citation": "Ernest M. Satow, introduction and notes to *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. li-liv, lxxix and notes.",
+            "form": "Scholarship (editor, 1900)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "vol. 2 p. 257"
+            },
+            "citation": "Richard Cocks, letter to the East India Company, Hirado, 30 November 1613, and diary entries of 1615 to 1621, in Edward Maunde Thompson (ed.), *Diary of Richard Cocks, Cape-Merchant in the English Factory in Japan, 1615-1622* (London: Hakluyt Society, 1883), vol. 1 pp. 28-32, 141, 332; vol. 2 pp. 139, 257-259, 274-277.",
+            "form": "Primary (letters and diary)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 145"
+            },
+            "citation": "Callum Michael John Kelly, \"Courting Beyond the Court: Performing Commensurability in the Early European Trade with Japan, 1609-1641\" (DPhil thesis, University of Oxford, 2021), pp. 3-4, 145-146, 151.",
+            "form": "Scholarship (thesis)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. liii"
+            },
+            "citation": "Ernest M. Satow, introduction and notes to *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. li-liv, lxxix and notes.",
+            "form": "Scholarship (editor, 1900)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C02",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Satow writes that Hō-in was a monk's title borne by Matsura Shigenobu, daimyo of Hirado and Iki, who, as was the custom, still ran his lands while his grandson, 'the young King', was nominally in power. The grandson was Takanobu. 'Nephew', Satow notes, is old English for grandson. Hōin died in 1614, aged 65.",
+      "temporal": {
+        "precision": "year",
+        "label": "1613 · year"
+      },
+      "notes": "Quote: SAT p. 79 n. 1, \"Hō-in was a monkish title borne by Matsura Shigenobu, the daimiō or baron of Hirado and Iki\"; \"He died in 1614, at the age of 65\"; \"he was succeeded by his grandson Takanobu, mentioned in Saris's journal as the young king\". SAT p. li, \"Matsura Hōin, the ex-daimiō (\"King\") of Hirado, who, as the Japanese custom was, continued to direct the government of his fief, although his grandson (\"the young King\") was nominally in power\". SAT p. 79 n. 2 (Image), \"'Nephew,' old English for 'grandson.'\"\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: Satow's names for Saris's 'kings'. The journal gives only Foine Same and Tone Same."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Satow.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Hirado and Iki · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 79 n. 1"
+            },
+            "citation": "Ernest M. Satow, introduction and notes to *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. li-liv, lxxix and notes.",
+            "form": "Scholarship (editor, 1900)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. li"
+            },
+            "citation": "Ernest M. Satow, introduction and notes to *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. li-liv, lxxix and notes.",
+            "form": "Scholarship (editor, 1900)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 79 n. 2"
+            },
+            "citation": "Ernest M. Satow, introduction and notes to *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. li-liv, lxxix and notes.",
+            "form": "Scholarship (editor, 1900)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C03",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "The lord and his grandson welcomed Saris 'with promise of kinde and free intertanement'. Saris gave the lord the letter of King James of England, which he received 'with great Joye', saying he would not open it until 'Ange' came to interpret it. Ange, Saris wrote, meant pilot, and meant William Adams, who had come to Japan as pilot of a Dutch ship. Saris wrote at once to Adams, then at Edo, and Hōin had the letter sent on.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "11 to 12 June 1613 · approximate"
+      },
+      "notes": "Quote: SAR p. 80, \"They bad me welcome, with promise of kinde and free intertanement. I deliuered him the Kings Majestys letter, which he Receaued with great Joye, saing he would not open it tell Ange came, whoe could interpret it vnto him, which Ange in there langage is pilott, and ment Mr. Addams, whoe is heare so called, for that he came pilatt of a Fleming into this Counterye\". SAT p. li, \"Saris at once wrote to William Adams, who was then at Yedo, and Hōin undertook to have the letter forwarded without delay.\" COC vol. 2 p. 258, \"the coming of this ship with his Maties. letters of England\".\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: Read from the page images."
+      },
+      "independenceNote": "3 Sources cited; lineage as recorded: Saris; Satow; Cocks.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Hirado · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 80"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. li"
+            },
+            "citation": "Ernest M. Satow, introduction and notes to *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. li-liv, lxxix and notes.",
+            "form": "Scholarship (editor, 1900)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "vol. 2 p. 258"
+            },
+            "citation": "Richard Cocks, letter to the East India Company, Hirado, 30 November 1613, and diary entries of 1615 to 1621, in Edward Maunde Thompson (ed.), *Diary of Richard Cocks, Cape-Merchant in the English Factory in Japan, 1615-1622* (London: Hakluyt Society, 1883), vol. 1 pp. 28-32, 141, 332; vol. 2 pp. 139, 257-259, 274-277.",
+            "form": "Primary (letters and diary)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C04",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "On 12 June Saris asked 'the King' for a convenient house ashore, 'which he willingly granted'. The King took Cocks and Peacock ashore and showed them three or four houses, letting them choose and pay the owners as they could agree. In Satow's reading Saris's 'King' is the old lord, Hōin, and the 'young King' his grandson; Kelly names the grandson, Takanobu, here. The Story says only that the lord of Hirado gave leave.",
+      "temporal": {
+        "precision": "exact",
+        "label": "12 June 1613 · exact"
+      },
+      "notes": "Quote: SAR p. 84, \"I Spake vnto the King to haue a convenyent howse ashoare, which he willingly granted. And tooke Mr. Cocks and Mr. Peacock ashoare with him, to whome he showed 3 or 4 howses, willing them to take there choise, paing the owners as we could agree. They retorned aboard, hauing taken the one, but not fully agreed vpone price.\" KEL p. 145, \"On 12 June 1613, John Saris, commander of the initial voyage to Japan conferred with Matsura Takanobu, daimyo of Hirado, 'to have a convenyent howse ashoare, which he willingly granted', and eventually settled on one owned by Li Dan, the head of Hirado's Chinese community.\"\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: Neutral wording: the Story says only that the lord of Hirado gave leave. The date: the entry runs on from 12 June (p. 82, Read) to 13 June (p. 85, Read)."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Saris; Kelly.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Hirado · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-hirado-1613"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 84"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 145"
+            },
+            "citation": "Callum Michael John Kelly, \"Courting Beyond the Court: Performing Commensurability in the Early European Trade with Japan, 1609-1641\" (DPhil thesis, University of Oxford, 2021), pp. 3-4, 145-146, 151.",
+            "form": "Scholarship (thesis)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C05",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "On 16 June 1613 Saris 'concluded with Captain Andace, Captain of the China quarter heare, for his howse, to paye 95 rials of 8 for the monsone of 6 monethes, he to repare it at present and we to repare it heare after, and alter what we pleased, he to furnish all convenyent roomes with matts according to the fashion of the Counterye'. Satow summarises: the English rented a house 'from the head of the Chinese factory for 95 dollars for the six months'. Chin writes that the house was rented for setting up the English factory.",
+      "temporal": {
+        "precision": "exact",
+        "label": "16 June 1613 · exact"
+      },
+      "notes": "Quote: SAR p. 88, the entry as quoted (manuscript log, not a bracket). SAT p. li, \"No difficulty was made about the English obtaining a house on shore, and they eventually rented one from the head of the Chinese factory for 95 dollars for the six months.\" PUR, Rundall p. 52, \"The sixteenth, I concluded with captain Andassee, captain of the China quarter here, for his house, to pay ninetie fiue ryals of eight for the monson of six moneths, he to repair it at present, and wee to repair it hereafter, and alter what we pleased: he to furnish all conuenient roomes with mats according to the fashion of the Countrey.\" CHN p. 173, \"to rent one of his houses ... for the purpose of setting up the English Factory, at 95 reals for six months (Sir Ernest M. Satow 1900: 88)\". SAT p. liii, \"the factory had already been established in that centre\".\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: The Event's Claim. The manuscript and Purchas agree on every term. Chin's page adds 'Audassee' and 'Kibikida'; neither is on p. 88. They are not used."
+      },
+      "independenceNote": "4 Sources cited; lineage as recorded: Saris; Satow; Purchas; Chin.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Hirado · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-hirado-1613"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 88"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. li"
+            },
+            "citation": "Ernest M. Satow, introduction and notes to *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. li-liv, lxxix and notes.",
+            "form": "Scholarship (editor, 1900)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "Rundall p. 52"
+            },
+            "citation": "Saris's journal as printed by Samuel Purchas, *Purchas His Pilgrimes* (1625), read in Satow's square brackets (1900) and in Thomas Rundall (ed.), *Memorials of the Empire of Japon* (London: Hakluyt Society, 1850), p. 52, with Cocks's relation of what passed at Hirado (Satow p. 143).",
+            "form": "Primary, as edited and enlarged by Purchas",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 173"
+            },
+            "citation": "James K. Chin, \"Junk Trade, Business Networks, and Sojourning Communities: Hokkien Merchants in Early Maritime Asia\", *Journal of Chinese Overseas* 6 (2010), 157–215 (read pp. 183–184, 188–192, 201–202; pp. 172–173 for this set).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. liii"
+            },
+            "citation": "Ernest M. Satow, introduction and notes to *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. li-liv, lxxix and notes.",
+            "form": "Scholarship (editor, 1900)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C06",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "The landlord appears under several names. Saris's log calls him Captain Andace on 16 June and Aandace on 28 July. Purchas's version, as reprinted by Rundall in 1850, prints Andassee. Two historians, Chin and De Winter, print Audassee; we have not seen the 1625 page they rely on. Satow notes that 'Cocks usually calls him Andrea Dittis'. Saris and Cocks also call him 'the Captain China' or 'the China Capt.'. Historians give his Chinese name as Li Dan. The English wrote the town's own name Ferando or Firando.",
+      "temporal": {
+        "precision": "year",
+        "label": "1613 · year"
+      },
+      "notes": "Quote: SAR p. 88, \"Captain Andace\"; n. 2, \"Cocks usually calls him Andrea Dittis.\" SAR p. 108, \"Aandace our landlord\"; n. 4 \"See p. 88.\" PUR Rundall p. 52, \"captain Andassee\". SAR p. 94, \"the Captain China\". CHN p. 172, \"Li Dan (李旦) or Andrea Dittis, as it usually appears in the records of Western literature\". HNG p. 35, \"Li Dan (d. 1625)\"; \"the respectful nickname of 'Captain China.'\" KEL p. 3, \"Li Dan, known to the English at Hirado as 'Andrea Dittis' or the 'China Captain'\". DEW p. 103 n. 21, \"Audassee was the name Saris gave to Li Dan – Andrea Dittis\". CHN p. 173, \"Chinese Captain Audassee (Li Dan)\". SAR App. A p. 207, \"Ferando is the place whear your factorie is settled\". COC vol. 2 p. 259, \"At Firando in Japan, the 30th November, 1613.\" SAT p. li, \"The subsequent history of the Dutch factory at Hirado\".\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: The manuscript's 'Andace' is used in quotes; the narrator says Li Dan. The u-or-n question is open until someone sees Purchas 1625."
+      },
+      "independenceNote": "8 Sources cited; lineage as recorded: Saris; Purchas; Chin; Hang; Kelly; De Winter; Cocks; Satow.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Hirado · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 88"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 108"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "Rundall p. 52"
+            },
+            "citation": "Saris's journal as printed by Samuel Purchas, *Purchas His Pilgrimes* (1625), read in Satow's square brackets (1900) and in Thomas Rundall (ed.), *Memorials of the Empire of Japon* (London: Hakluyt Society, 1850), p. 52, with Cocks's relation of what passed at Hirado (Satow p. 143).",
+            "form": "Primary, as edited and enlarged by Purchas",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 94"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 172"
+            },
+            "citation": "James K. Chin, \"Junk Trade, Business Networks, and Sojourning Communities: Hokkien Merchants in Early Maritime Asia\", *Journal of Chinese Overseas* 6 (2010), 157–215 (read pp. 183–184, 188–192, 201–202; pp. 172–173 for this set).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S06",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 35"
+            },
+            "citation": "Xing Hang, *Conflict and Commerce in Maritime East Asia* (Cambridge: Cambridge University Press, 2015), ch. 1, \"Setting the stage\" (read pp. 30–31; pp. 35 and 37 for this set).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 3"
+            },
+            "citation": "Callum Michael John Kelly, \"Courting Beyond the Court: Performing Commensurability in the Early European Trade with Japan, 1609-1641\" (DPhil thesis, University of Oxford, 2021), pp. 3-4, 145-146, 151.",
+            "form": "Scholarship (thesis)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S08",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 103 n. 21"
+            },
+            "citation": "Wim De Winter, \"A Reflection on Cultural Interaction Through European-Chinese Relations in Seventeenth-Century Hirado: Gift-giving in a Context of Blurred Borders between Social Relations, Trade and Smuggling\", *Crossroads* 7 (2013), pp. 95-118 (read pp. 95-117).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 173"
+            },
+            "citation": "James K. Chin, \"Junk Trade, Business Networks, and Sojourning Communities: Hokkien Merchants in Early Maritime Asia\", *Journal of Chinese Overseas* 6 (2010), 157–215 (read pp. 183–184, 188–192, 201–202; pp. 172–173 for this set).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "App. A p. 207"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "vol. 2 p. 259"
+            },
+            "citation": "Richard Cocks, letter to the East India Company, Hirado, 30 November 1613, and diary entries of 1615 to 1621, in Edward Maunde Thompson (ed.), *Diary of Richard Cocks, Cape-Merchant in the English Factory in Japan, 1615-1622* (London: Hakluyt Society, 1883), vol. 1 pp. 28-32, 141, 332; vol. 2 pp. 139, 257-259, 274-277.",
+            "form": "Primary (letters and diary)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. li"
+            },
+            "citation": "Ernest M. Satow, introduction and notes to *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. li-liv, lxxix and notes.",
+            "form": "Scholarship (editor, 1900)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C07",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "On 26 June, at the landlord's request, Saris had Cocks pay him 50 rials in part payment of his rent. On 29 June a Dutch carpenter of the English crew 'abused the Captain China verye grocely'. The Captain had agreed to feed the workmen while they worked ashore, and refused to go on. Saris calls him 'our great frind and willing to pleasure vs in what he can'. On 1 July 'the howse now readye', the merchants moved ashore; on 2 July Saris did too, with a household of 26.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "26 June to 2 July 1613 · approximate"
+      },
+      "notes": "Quote: SAR p. 93, \"The 26th [June] at request of our landlord, I ordered Mr. Cocks to lett him haue 50 rials in part pament of his Rent.\" SAR p. 94, \"one Jasper, a Fleming, one of our Carpenters, who had abused the Captain China verye grocely, with whome I had agreed to finde them victualls so long as they wrought ashoare\"; \"as he refused to provide for them any more\"; \"whoe we finde our great frind and willing to pleasure vs in what he can\"; \"July, 1613. The primo, the howse now readye, I send [sent] the marchants and the Spanyard to lye ashoare\". SAR p. 95, \"The 2 [July] I went to lye ashoare ... so that our houshold is 26 persons\".\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: Saris's 'Fleming' is a Dutchman. The beating that followed is not entered here."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Saris.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Hirado · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-hirado-1613"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 93"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 94"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 95"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C08",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "On 13 July Cocks and the merchants thought it fitting to give a present to 'our landlord, whoe was verye dilligent in helping vs'. On 28 July 'Aandace our landlord layed a wager' with Saris of ten rials of eight that Adams would arrive within four days. Saris took it, 'wishing to leese' if only Adams came. Adams arrived the next day.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "13 to 29 July 1613 · approximate"
+      },
+      "notes": "Quote: SAR p. 103, \"The 13th [July] being thought fitting by Mr. Cocks and the marchants to bestowe a present of our landlord, whoe was verye dilligent in helping vs\". SAR p. 108, \"Aandace our landlord layed a wager with me of 10 rials of 8, that Mr. Addams would be heare in 4 dayes, which I accepted of, wishing to leese so he weare com\"; n. 5, \"Lose.\"; \"The 29th [July] about 10 a clock before nowne Mr. Addams ariued aboard the Cloaue\".\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: Read from the page images."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Saris.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Hirado · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-hirado-1613"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 103"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 108"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C09",
+      "claimClass": "Disputed",
+      "sensitive": false,
+      "wording": "Cocks wrote to the East India Company, as Chin quotes him, that 'Andrea Dittis was governor of the Chinas at Manilla in the Phillippinas and in the end the Spaniardes picked a quarrell on purpose to seize all he had, to the vallew of above 40,000 taies, [and put him?] into the gallis, from whence he escaped som 9 years since & came to Firando, where he hath lived ever since'. The words in the bracket are the editor's. Chin dates the letter 25 February 1615 and infers an escape in 1606. English years then began on 25 March, and a Cocks letter of that date which Thompson prints as '1615[6]' reports the fall of Osaka in 1615, so the letter was most likely written in February 1616 by today's reckoning, which points to about 1607. Kelly writes that Li Dan left for Japan in 1603.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "c. 1603–1607 · approximate"
+      },
+      "notes": "Quote: CL15 printed in CHN p. 172, \"Andrea Dittis was governor of the Chinas at Manilla in the Phillippinas and in the end the Spaniardes picked a quarrell on purpose to seize all he had, to the vallew of above 40,000 taies, [and put him?] into the gallis, from whence he escaped som 9 years since & came to Firando, where he hath lived ever since.\" CHN p. 172, \"before he escaped from the Spanish galleys in 1606, soon after the first Chinese massacre of 1603 in Manila\". KEL pp. 3 to 4, \"he had been the leader of the Chinese community at Manila before leaving for Japan in 1603\". COC vol. 2 p. 274, \"Firando in Japon, the 25th February, 1615[6]\". COC vol. 2 p. 275, the fall of Osaka (\"Osakay and Sackay, two greate citties, burned to the grownd\"). SAR p. 1 n. 1, \"the year then began on March 25th\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Cocks's letter is quoted from Farrington's edition, which we do not hold. Thompson prints only extracts of the 1615[6] letter, and the Li Dan passage is not among them; that Chin's letter is the same one is an inference from the date. Kelly's 1603 rests on Brook and Iwao, not held. The motive ('on purpose') is Cocks's. No page says Li Dan's loss was part of the 1603 killing."
+      },
+      "independenceNote": "5 Sources cited; lineage as recorded: Cocks (letter of 1615, in Chin); Chin; Kelly; Cocks; Saris.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Manila and Hirado · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S11",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "in Chin p. 172"
+            },
+            "citation": "Richard Cocks, letter to the East India Company, Hirado, 25 February 1615 (old English year; February 1616), printed in James K. Chin, \"Junk Trade, Business Networks, and Sojourning Communities\", *Journal of Chinese Overseas* 6 (2010), p. 172, from Anthony Farrington (ed.), *The English Factory in Japan, 1613-1623* (1991), vol. 1 p. 381.",
+            "form": "Primary, through a scholar",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 172"
+            },
+            "citation": "James K. Chin, \"Junk Trade, Business Networks, and Sojourning Communities: Hokkien Merchants in Early Maritime Asia\", *Journal of Chinese Overseas* 6 (2010), 157–215 (read pp. 183–184, 188–192, 201–202; pp. 172–173 for this set).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 3 to 4"
+            },
+            "citation": "Callum Michael John Kelly, \"Courting Beyond the Court: Performing Commensurability in the Early European Trade with Japan, 1609-1641\" (DPhil thesis, University of Oxford, 2021), pp. 3-4, 145-146, 151.",
+            "form": "Scholarship (thesis)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "vol. 2 p. 274"
+            },
+            "citation": "Richard Cocks, letter to the East India Company, Hirado, 30 November 1613, and diary entries of 1615 to 1621, in Edward Maunde Thompson (ed.), *Diary of Richard Cocks, Cape-Merchant in the English Factory in Japan, 1615-1622* (London: Hakluyt Society, 1883), vol. 1 pp. 28-32, 141, 332; vol. 2 pp. 139, 257-259, 274-277.",
+            "form": "Primary (letters and diary)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "vol. 2 p. 275"
+            },
+            "citation": "Richard Cocks, letter to the East India Company, Hirado, 30 November 1613, and diary entries of 1615 to 1621, in Edward Maunde Thompson (ed.), *Diary of Richard Cocks, Cape-Merchant in the English Factory in Japan, 1615-1622* (London: Hakluyt Society, 1883), vol. 1 pp. 28-32, 141, 332; vol. 2 pp. 139, 257-259, 274-277.",
+            "form": "Primary (letters and diary)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 1 n. 1"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C10",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Three historians write that Li Dan came from Quanzhou, in Fujian, and had done business at Manila, where he led its Chinese community, before he moved to Hirado.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "before 1613 · approximate"
+      },
+      "notes": "Quote: CHN p. 172, \"a remarkable Hokkien merchant from Quanzhou\". KEL pp. 3 to 4, \"Originally from Quanzhou, he had been the leader of the Chinese community at Manila before leaving for Japan in 1603\". DEW p. 105, \"a famous Chinese merchant originating from Quanzhou 泉州 in Fujian, with the Chinese name Li Dan 李旦 (d. 1625). He originally carried out his business from Manila before moving to Hirado, where he became the head of the local Chinese community, and landlord for the English settlement.\"\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: Three pages agree. They are not independent: Kelly and De Winter both cite Iwao 1958, and Chin cites Iwao 1936 and 1958."
+      },
+      "independenceNote": "3 Sources cited; lineage as recorded: Chin; Kelly; De Winter.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Quanzhou, Manila and Hirado · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 172"
+            },
+            "citation": "James K. Chin, \"Junk Trade, Business Networks, and Sojourning Communities: Hokkien Merchants in Early Maritime Asia\", *Journal of Chinese Overseas* 6 (2010), 157–215 (read pp. 183–184, 188–192, 201–202; pp. 172–173 for this set).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 3 to 4"
+            },
+            "citation": "Callum Michael John Kelly, \"Courting Beyond the Court: Performing Commensurability in the Early European Trade with Japan, 1609-1641\" (DPhil thesis, University of Oxford, 2021), pp. 3-4, 145-146, 151.",
+            "form": "Scholarship (thesis)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S08",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 105"
+            },
+            "citation": "Wim De Winter, \"A Reflection on Cultural Interaction Through European-Chinese Relations in Seventeenth-Century Hirado: Gift-giving in a Context of Blurred Borders between Social Relations, Trade and Smuggling\", *Crossroads* 7 (2013), pp. 95-118 (read pp. 95-117).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C11",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Chin writes that Hirado's Chinese community was 'virtually dominated by private Hokkien merchants' and reached its height in the early seventeenth century under Li Dan. Quanzhou and Zhangzhou, he writes, were 'homelands of Hokkien merchants overseas'. Hang writes that Li Dan was 'an informal leader of the Chinese communities in Hirado and Nagasaki', and that 'his warm relationship with the Matsuura daimyo of Hirado allowed him to acquire the Tokugawa shogun's shuin passes'. Kelly writes that he and his brother Li Huayu ('Whowe' to the English) 'marshalled a community of several hundred Chinese in Hirado and Nagasaki'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "early 1600s · approximate"
+      },
+      "notes": "Quote: CHN p. 172, \"the Chinese sojourning community of Hirado was virtually dominated by private Hokkien merchants\"; \"reached its heyday in the early 17th century, especially under the leadership of Li Dan\". HNG p. 35, \"An informal leader of the Chinese communities in Hirado and Nagasaki, he went by the respectful nickname of 'Captain China.'\"; \"his warm relationship with the Matsuura daimyo of Hirado allowed him to acquire the Tokugawa shogun's shuin passes\". KEL p. 4, \"He and his brother Li Huayu ('Whowe' to the English) marshalled a community of several hundred Chinese in Hirado and Nagasaki\". CHN p. 173, \"Whowe was from Zhangzhou whilst Li Dan was from Quanzhou though both were homelands of Hokkien merchants overseas\".\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: The Story's mainstream account. Hang does not date the passes; the Story says so. Hang spells the family Matsuura; Satow and Kelly, Matsura. The narrator uses Matsura and does not name the family in Hang's sentence."
+      },
+      "independenceNote": "3 Sources cited; lineage as recorded: Chin; Hang; Kelly.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Hirado and Nagasaki · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 172"
+            },
+            "citation": "James K. Chin, \"Junk Trade, Business Networks, and Sojourning Communities: Hokkien Merchants in Early Maritime Asia\", *Journal of Chinese Overseas* 6 (2010), 157–215 (read pp. 183–184, 188–192, 201–202; pp. 172–173 for this set).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S06",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 35"
+            },
+            "citation": "Xing Hang, *Conflict and Commerce in Maritime East Asia* (Cambridge: Cambridge University Press, 2015), ch. 1, \"Setting the stage\" (read pp. 30–31; pp. 35 and 37 for this set).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 4"
+            },
+            "citation": "Callum Michael John Kelly, \"Courting Beyond the Court: Performing Commensurability in the Early European Trade with Japan, 1609-1641\" (DPhil thesis, University of Oxford, 2021), pp. 3-4, 145-146, 151.",
+            "form": "Scholarship (thesis)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 173"
+            },
+            "citation": "James K. Chin, \"Junk Trade, Business Networks, and Sojourning Communities: Hokkien Merchants in Early Maritime Asia\", *Journal of Chinese Overseas* 6 (2010), 157–215 (read pp. 183–184, 188–192, 201–202; pp. 172–173 for this set).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C12",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Chin writes that in the early decades of the seventeenth century the Hokkien communities of Hirado and Nagasaki were closely connected, and that it was common for wealthy Hokkien merchants to have their residences and warehouses in both towns, 'as is confirmed by Richard Cocks' diary'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "early 1600s · approximate"
+      },
+      "notes": "Quote: CHN p. 173, \"In the early decades of the 17th century, the two Hokkien sojourning communities in Hirado and Nagasaki were closely connected. It was common for wealthy Hokkien merchants to have their residences and warehouses in both towns, as is confirmed by Richard Cocks' diary.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: The Connection to Nagasaki rests on this and HR-C11, C30. Chin gives no diary page for the houses."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Chin.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Hirado and Nagasaki · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-hirado-1613",
+          "e-nagasaki-1613"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 173"
+            },
+            "citation": "James K. Chin, \"Junk Trade, Business Networks, and Sojourning Communities: Hokkien Merchants in Early Maritime Asia\", *Journal of Chinese Overseas* 6 (2010), 157–215 (read pp. 183–184, 188–192, 201–202; pp. 172–173 for this set).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C13",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Elisonas writes that from 1550 to 1562 the Portuguese mainly used Hirado, 'the ancient lair of the Matsuura-tō', and that after 1564 they abandoned it for other ports in Hizen, the most notable being Nagasaki, 'the recognized terminus of their trade with Japan from 1571 onward'. The live Macao Story gives a Japanese historian's dates, 1550 to 1561 and 1570.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1550–1571 · approximate"
+      },
+      "notes": "Quote: ELI p. 304, \"From 1550 to 1562, they mainly used Hirado, the ancient lair of the Matsuura-tō, although on occasion they called at Kagoshima and Yamagawa\"; \"After 1564, they abandoned Hirado for other ports in Hizen. The most notable of those was Nagasaki, which became the recognized terminus of their trade with Japan from 1571 onward.\" Live: Macao set (Kobata p. 253), \"after 1550 they entered Hirado harbour every year until 1561\"; \"in 1570 Nagasaki was opened\".\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: Two sets of dates, a year apart. The Story uses Elisonas's and the Claim shows both. 'Ancient lair' stays in the Claim only."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Elisonas; the live gloss Claims.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Hirado and Nagasaki · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S09",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 304"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 304, 360, 363–367).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S12",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "Macao set, Kobata p. 253"
+            },
+            "citation": "The glosses of the live Claims HC-C10 (Richard von Glahn, *Fountain of Fortune*, 1996, p. 119), AY-C07 and AY-C10, restated for this set.",
+            "form": "Live Claims, restated",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C14",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Two Dutch ships came to Japan in 1609 and went to Firando, Adams wrote in 1611, and the Dutch East India Company set up its trading house at Hirado. Cocks, who was to run the English house, wrote in November 1613 that the Dutch 'had setled them selves heare 3 or 4 yeares before our arivall, and have built them a howse in this place, which hath cost them allready above 2500l. str.' The English arrived in June 1613.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1609–1613 · approximate"
+      },
+      "notes": "Quote: KEL p. 3, \"Nine years later, the first ships of the Dutch East India Company ... would arrive to establish a factory in Hirado\" (after 1600). HNG p. 37, \"In 1609, the two companies finally got their big break ... the Matsuura daimyo welcomed the VOC to open a factory at Hirado, and allowed the English to follow suit two years later.\" COC vol. 2 p. 258, as quoted. SAR p. 79 (11 June 1613). Rundall p. 31 (Adams, 1611), \"In the yeere of our Lord 1609, two Holland ships came to Iapon\"; \"they cam to Firando\". SAT p. 1 n. 3 (Cocks), \"Afterwards Cape-merchant of the English factory established by Saris at Hirado.\" HNG p. 37, \"The kind but gullible head of the English factory at Hirado, Richard Cocks\". COC vol. 2 p. 277, \"2 yeares at one hundred powndes\"; \"he thought 100l. very littell\" (the abbreviation l. is pounds).\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: Hang's 'two years later' would put the English in 1611. Saris and Cocks put the English company in June 1613. Adams, one Englishman, was in Japan from 1600 and wrote from there in October 1611 (HR-C38). The Story does not use Hang's phrase. 'More than 2,500 pounds' in the Story reads l. as pounds from Cocks's own p. 277."
+      },
+      "independenceNote": "6 Sources cited; lineage as recorded: Kelly; Hang; Cocks; Saris; Adams; Satow.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Hirado · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 3"
+            },
+            "citation": "Callum Michael John Kelly, \"Courting Beyond the Court: Performing Commensurability in the Early European Trade with Japan, 1609-1641\" (DPhil thesis, University of Oxford, 2021), pp. 3-4, 145-146, 151.",
+            "form": "Scholarship (thesis)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S06",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 37"
+            },
+            "citation": "Xing Hang, *Conflict and Commerce in Maritime East Asia* (Cambridge: Cambridge University Press, 2015), ch. 1, \"Setting the stage\" (read pp. 30–31; pp. 35 and 37 for this set).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "vol. 2 p. 258"
+            },
+            "citation": "Richard Cocks, letter to the East India Company, Hirado, 30 November 1613, and diary entries of 1615 to 1621, in Edward Maunde Thompson (ed.), *Diary of Richard Cocks, Cape-Merchant in the English Factory in Japan, 1615-1622* (London: Hakluyt Society, 1883), vol. 1 pp. 28-32, 141, 332; vol. 2 pp. 139, 257-259, 274-277.",
+            "form": "Primary (letters and diary)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 79"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S13",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 31"
+            },
+            "citation": "William Adams, letter \"to my unknowne frinds and countri-men\", dated in Japan, 22 October 1611, in Thomas Rundall (ed.), *Memorials of the Empire of Japon* (London: Hakluyt Society, 1850), pp. 18-32 (read pp. 31-32).",
+            "form": "Primary",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 1 n. 3"
+            },
+            "citation": "Ernest M. Satow, introduction and notes to *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. li-liv, lxxix and notes.",
+            "form": "Scholarship (editor, 1900)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "vol. 2 p. 277"
+            },
+            "citation": "Richard Cocks, letter to the East India Company, Hirado, 30 November 1613, and diary entries of 1615 to 1621, in Edward Maunde Thompson (ed.), *Diary of Richard Cocks, Cape-Merchant in the English Factory in Japan, 1615-1622* (London: Hakluyt Society, 1883), vol. 1 pp. 28-32, 141, 332; vol. 2 pp. 139, 257-259, 274-277.",
+            "form": "Primary (letters and diary)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C15",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Cocks wrote to the Company from Hirado on 30 November 1613 that 'out of dowbte heare is greate store of silver in these partes, and, could we gett any greate quantety of broad cloth to vent, it wold prove a greate matter, allthough at low rates; but as yet they are soe adicted to silks, that they doe not enter into consideration of the benefitt of wearinge cloth. But tyme may altar their myndes'.",
+      "temporal": {
+        "precision": "exact",
+        "label": "30 November 1613 · exact"
+      },
+      "notes": "Quote: COC vol. 2 p. 259, as quoted; \"At Firando in Japan, the 30th November, 1613.\" COO p. 425, the same lines, cited to Murakami's edition.\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: Read from the page images."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Cocks; Cooper.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Hirado · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "vol. 2 p. 259"
+            },
+            "citation": "Richard Cocks, letter to the East India Company, Hirado, 30 November 1613, and diary entries of 1615 to 1621, in Edward Maunde Thompson (ed.), *Diary of Richard Cocks, Cape-Merchant in the English Factory in Japan, 1615-1622* (London: Hakluyt Society, 1883), vol. 1 pp. 28-32, 141, 332; vol. 2 pp. 139, 257-259, 274-277.",
+            "form": "Primary (letters and diary)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S10",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 425"
+            },
+            "citation": "Michael Cooper, \"The Mechanics of the Macao-Nagasaki Silk Trade\", *Monumenta Nipponica* 27:4 (1972), 423-433 (read p. 425 for this set). It prints Manoel Dias's report to the Jesuit General, Macao, 18 April 1610, in Cooper's translation.",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C16",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "In Purchas's version of the journal, Saris writes that the English sold little, and that buyers of broadcloth were more backward than before 'because they saw that we our selues were no forwarder in wearing the thing which wee recommended vnto them. For, said they, you commend your Cloath vnto vs, but you your selues weare least thereof, the better sort of you wearing Silken garments, the meaner Fustians'. Cooper writes that the best silk available was Chinese 'and the only people who could ship it to Japan in any quantity were the Portuguese'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "November 1613 · approximate"
+      },
+      "notes": "Quote: PUR in SAR p. 142 (bracket), as quoted. COO p. 425, \"As a result the best silk available was Chinese and the only people who could ship it to Japan in any quantity were the Portuguese.\" COO p. 425, \"the official annual voyage of the Portuguese carrack\". SAR p. 58 n. 1, \"the matter enclosed between square brackets is not from the MS. log, but from the amplified version printed by Purchas.\" DEW p. 103 n. 22, \"Saris and Purchas 1625\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: The buyers' words are reported speech in an English book. It is the nearest thing to a Japanese buyer's voice the Story has."
+      },
+      "independenceNote": "4 Sources cited; lineage as recorded: Purchas; Cooper; Saris; De Winter.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Japan · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "in Satow p. 142, in square brackets"
+            },
+            "citation": "Saris's journal as printed by Samuel Purchas, *Purchas His Pilgrimes* (1625), read in Satow's square brackets (1900) and in Thomas Rundall (ed.), *Memorials of the Empire of Japon* (London: Hakluyt Society, 1850), p. 52, with Cocks's relation of what passed at Hirado (Satow p. 143).",
+            "form": "Primary, as edited and enlarged by Purchas",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S10",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 425"
+            },
+            "citation": "Michael Cooper, \"The Mechanics of the Macao-Nagasaki Silk Trade\", *Monumenta Nipponica* 27:4 (1972), 423-433 (read p. 425 for this set). It prints Manoel Dias's report to the Jesuit General, Macao, 18 April 1610, in Cooper's translation.",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 58 n. 1"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S08",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 103 n. 22"
+            },
+            "citation": "Wim De Winter, \"A Reflection on Cultural Interaction Through European-Chinese Relations in Seventeenth-Century Hirado: Gift-giving in a Context of Blurred Borders between Social Relations, Trade and Smuggling\", *Crossroads* 7 (2013), pp. 95-118 (read pp. 95-117).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C17",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "A Dutchman came back to Hirado from an island Saris calls Mashma, where he had sold pepper, cloth and ivory. He would not admit to the English that he had sold anything, but his Japanese watermen told them he had sold a good quantity of goods at a market there 'and retorned barrs of siluer, which they kept verye secret'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "17 June 1613 · approximate"
+      },
+      "notes": "Quote: SAR p. 89, \"There came in a Fleming from the Iland Mashma, wheare he had beene, and sould good store of pepper, cloath and ollyuants teeth, but would not be known to vs to have sould anye thing, yet brought nothing back in the boate with him; but the Japons his watermen Tould vs the truth, and that he had sould good quantytye of Goods at a mart there which he carryed ouer with him, and retorned barrs of siluer, which they kept verye secret.\" n. 3 \"Elephant's teeth; i.e., ivory.\" PUR Rundall p. 52, the same, \"returned with barres of siluer\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: The entry is between 16 and 18 June. Satow's note on Mashma points to p. 77, which has not been read here; the island is not named on the map."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Saris; Purchas.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Hirado · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-hirado-1613"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 89"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "Rundall p. 52"
+            },
+            "citation": "Saris's journal as printed by Samuel Purchas, *Purchas His Pilgrimes* (1625), read in Satow's square brackets (1900) and in Thomas Rundall (ed.), *Memorials of the Empire of Japon* (London: Hakluyt Society, 1850), p. 52, with Cocks's relation of what passed at Hirado (Satow p. 143).",
+            "form": "Primary, as edited and enlarged by Purchas",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C18",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "On 23 June the English had news of two Chinese junks at Nagasaki 'laden with sugar', and on 11 July of three 'laden with silkes'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "June to July 1613 · approximate"
+      },
+      "notes": "Quote: SAR p. 92, \"The 23th [June] we had newes of 2 China Junkes arived at Langasaque laden with sugar.\" SAR p. 103, \"I had intelligence of 3 China Junkes ariued at Langasaque laden with silkes.\"\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: Read from the page images."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Saris.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Nagasaki · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 92"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 103"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C19",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "On 12 July a man Saris calls Melser gave him 'som good notes of the course of trade in these parts, acknowledging there was great profitt to be made, but must be followed by china and Syam wares', which some had from Patani and 'the other natyons had theres from Mackcawe and the phillipinas'. Satow glosses pottanye as Patani and Mackcawe as Macao.",
+      "temporal": {
+        "precision": "exact",
+        "label": "12 July 1613 · exact"
+      },
+      "notes": "Quote: SAR p. 103, \"The 12th [July] Melser came to vizite me, and gaue me som good notes of the course of trade in these parts, acknowledging there was great profitt to be made, but must be followed by china and Syam wares, as the portinggalle, Spannyard and there natyon did, being furnished at pottanye of all sorts and in what quantytye yearlye they listed, but the other natyons had theres from Mackcawe and the phillipinas\"; n. 3 \"Patani.\"; n. 4 \"Macao.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: The sentence's grammar is loose; the Story quotes only the clear parts. Who Melser was: the man on the same page Satow identifies as Melchior Sandvoord is called 'Jonford' there; they are not assumed to be one."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Saris.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Hirado · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 103"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C20",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Cocks wrote that the chief trade the Dutch had found from Hirado was to Siam and Patani, 'from whence they bring silke, brasill wood, and deare skynns, which is all ready money heare'.",
+      "temporal": {
+        "precision": "exact",
+        "label": "30 November 1613 · exact"
+      },
+      "notes": "Quote: COC vol. 2 p. 258, \"But the chifest place which as yet they have fownd out is from hence to Syam and Pattania, from whence they bring silke, brasill wood, and deare skynns, which is all ready money heare.\"\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: Not in the beats. It is the link to the live Ayutthaya Story."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Cocks.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Siam, Patani and Hirado · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "vol. 2 p. 258"
+            },
+            "citation": "Richard Cocks, letter to the East India Company, Hirado, 30 November 1613, and diary entries of 1615 to 1621, in Edward Maunde Thompson (ed.), *Diary of Richard Cocks, Cape-Merchant in the English Factory in Japan, 1615-1622* (London: Hakluyt Society, 1883), vol. 1 pp. 28-32, 141, 332; vol. 2 pp. 139, 257-259, 274-277.",
+            "form": "Primary (letters and diary)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C21",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Satow writes that Ieyasu approved Saris's shortened memorandum of privileges, and that 'the grant was intended to contain an article permitting the English to bring their Chinese prizes into Japanese ports and there dispose of the cargoes, and Saris says that this article was disallowed; but there is no trace of it in the Japanese document'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "September to October 1613 · approximate"
+      },
+      "notes": "Quote: SAT p. liii, as quoted; \"and was approved by Iyeyasu.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Saris's own words on the disallowed article are not on a page read here; the Claim is Satow's."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Satow.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Japan · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. liii"
+            },
+            "citation": "Ernest M. Satow, introduction and notes to *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. li-liv, lxxix and notes.",
+            "form": "Scholarship (editor, 1900)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C22",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Hang writes that at first the Dutch and English companies in Japan 'made profits by plundering the cargoes of the larger but weaker Chinese junks on the Manila and Macao routes, and selling the booty in Japan', and that in 1619 they briefly formed a joint Fleet of Defense to coordinate their seizures at sea.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "c. 1609–1619 · approximate"
+      },
+      "notes": "Quote: HNG p. 37, \"At first, both of them made profits by plundering the cargoes of the larger but weaker Chinese junks on the Manila and Macao routes, and selling the booty in Japan. In 1619, the Dutch and English even put aside their differences and briefly formed a joint Fleet of Defense to coordinate their seizures at sea.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Not dated to 1613; the beats do not use it as a 1613 fact. It is not in the beats, to keep the 1613 line clean."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Hang.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Manila, Macao and Japan · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S06",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 37"
+            },
+            "citation": "Xing Hang, *Conflict and Commerce in Maritime East Asia* (Cambridge: Cambridge University Press, 2015), ch. 1, \"Setting the stage\" (read pp. 30–31; pp. 35 and 37 for this set).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C23",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Saris received Ieyasu's answer to King James and the privileges on 8 October 1613. Cocks wrote that 'he obtayned all priveleges that he did demand'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "8 October 1613 · approximate"
+      },
+      "notes": "Quote: SAT p. liv (Read), \"On October 8 Saris received Iyeyasu's answer to King James, and also the privileges\". COC vol. 2 p. 257, \"Yet he obtayned all priveleges that he did demand.\"\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: Cocks's 'all' sits beside Satow's finding in HR-C21. The Story shows both."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Satow; Cocks.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Japan · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. liv"
+            },
+            "citation": "Ernest M. Satow, introduction and notes to *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. li-liv, lxxix and notes.",
+            "form": "Scholarship (editor, 1900)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "vol. 2 p. 257"
+            },
+            "citation": "Richard Cocks, letter to the East India Company, Hirado, 30 November 1613, and diary entries of 1615 to 1621, in Edward Maunde Thompson (ed.), *Diary of Richard Cocks, Cape-Merchant in the English Factory in Japan, 1615-1622* (London: Hakluyt Society, 1883), vol. 1 pp. 28-32, 141, 332; vol. 2 pp. 139, 257-259, 274-277.",
+            "form": "Primary (letters and diary)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C24",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "In Purchas's version, Saris writes that at Osaka 'wee found the people very rude, following vs, crying, Tosin, Tosin, that is, Chinaes, Chinaes; others calling vs Coré, Coré, and flinging stones at vs'. Satow glosses Tosin as 'Tōjin, literally Chinaman'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "October 1613 · approximate"
+      },
+      "notes": "Quote: PUR in SAR p. 142, as quoted; n. 1 \"Tōjin, literally Chinaman. ... Coré seems to be Kōrai, Corea\". DEW p. 102 (Read), the same passage.\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: The stones are kept out of the Story; the cry is the point."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Purchas; De Winter.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Osaka · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "in Satow p. 142, in square brackets"
+            },
+            "citation": "Saris's journal as printed by Samuel Purchas, *Purchas His Pilgrimes* (1625), read in Satow's square brackets (1900) and in Thomas Rundall (ed.), *Memorials of the Empire of Japon* (London: Hakluyt Society, 1850), p. 52, with Cocks's relation of what passed at Hirado (Satow p. 143).",
+            "form": "Primary, as edited and enlarged by Purchas",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S08",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 102"
+            },
+            "citation": "Wim De Winter, \"A Reflection on Cultural Interaction Through European-Chinese Relations in Seventeenth-Century Hirado: Gift-giving in a Context of Blurred Borders between Social Relations, Trade and Smuggling\", *Crossroads* 7 (2013), pp. 95-118 (read pp. 95-117).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C25",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Cocks, reporting what passed at Hirado while Saris was at court, writes that the old king 'willed me to put the Master in minde to looke well to them aboord, and that I should haue a care on shoare, that matters might be as well managed in the Generals absence as when hee was heere present; otherwise, the shame would bee ours, but the dishonour his'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "August 1613 · approximate"
+      },
+      "notes": "Quote: PUR in SAR p. 143, as quoted. SAR p. 143 n. 1, \"From Purchas His Pilgrimes, vol. i, pp. 395-405.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: A Japanese lord's words, reported by an Englishman. The Story says so."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Purchas; Saris.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Hirado · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "in Satow p. 143, in square brackets"
+            },
+            "citation": "Saris's journal as printed by Samuel Purchas, *Purchas His Pilgrimes* (1625), read in Satow's square brackets (1900) and in Thomas Rundall (ed.), *Memorials of the Empire of Japon* (London: Hakluyt Society, 1850), p. 52, with Cocks's relation of what passed at Hirado (Satow p. 143).",
+            "form": "Primary, as edited and enlarged by Purchas",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 143 n. 1"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C26",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Kelly writes that the English, unlike the Dutch, 'retained their Japanese dwelling, furnished with tatami mats according to \"the fashion of the Counterye\" throughout the period 1613-23'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1613–1623 · approximate"
+      },
+      "notes": "Quote: KEL pp. 145 to 146, \"The English, by contrast, retained their Japanese dwelling, furnished with tatami mats according to 'the fashion of the Counterye' throughout the period 1613-23.\" KEL p. 145, \"By 25 November 1614, the English had emulated the Dutch in fire-proofing their house, an endeavour which cost the factory £300.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: P. 146 (the sentence's end) is Read; p. 145 is Image."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Kelly.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Hirado · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 145 to 146"
+            },
+            "citation": "Callum Michael John Kelly, \"Courting Beyond the Court: Performing Commensurability in the Early European Trade with Japan, 1609-1641\" (DPhil thesis, University of Oxford, 2021), pp. 3-4, 145-146, 151.",
+            "form": "Scholarship (thesis)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 145"
+            },
+            "citation": "Callum Michael John Kelly, \"Courting Beyond the Court: Performing Commensurability in the Early European Trade with Japan, 1609-1641\" (DPhil thesis, University of Oxford, 2021), pp. 3-4, 145-146, 151.",
+            "form": "Scholarship (thesis)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C27",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "On 1 August 1615 Cocks noted that the China Captain told him his brother Whaw at Nagasaki wanted Cocks's written word about procuring trade into China: they had laid out 3,000 taels and reckoned on 5,000 more, which the English would pay back if free trade were won, 'But yf they do not procure us free trade into China, the losse to stand upon them selves.' On 3 August Cocks delivered to Li Dan 'a writing ... under my hand and seale', witnessed by three Englishmen, with Li Dan, Whaw and 'a therd brother which they have in China': if they won the English trade into China the English would repay their outlay, 'but yf it tooke not effect, then the losse to light upon them selves'. In February 1621 Cocks was still sending presents 'to hould frendshipp, hoping to get traffick into China'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1615–1621 · approximate"
+      },
+      "notes": "Quote: COC vol. 1 p. 29 (1 August 1615), \"And I thought good to note downe that the China Capt., Andrea Dittis, came and tould me how his brother Whaw at Langasaque desired to have it under my hand writing tuching procuring trade into China. For, as he sayeth, they have laid out 3,000 taies allready to make way, and make reconying it will cost them 5,000 taies more, is all 8,000 taies (I say eight thousand taies); which, yf in case they procure us free trade into China, we are to pay them the said eight thousand taies back, with what else shall be thought fiting. But yf they do not procure us free trade into China, the losse to stand upon them selves.\" COC vol. 1 p. 32 (3 August 1615), \"And I had allmost forgot to note downe how I delivered a writing to Andrea Dittis, the China Capt., under my hand and seale, witnessed by Mr. Ric. Wickham, Mr. Wm. Nealson, and Mr. Ed. Sayer; wherin I consorted with hym and Capt. Whaw, his brother, and a therd brother which they have in China, that yf they procure us trade into China, to repay them all such sums of money and money worth as they should lay out in procuring thereof; but yf it tooke not effect, then the losse to light upon them selves.\" COC vol. 2 p. 139 (12 February 1621), \"These presents I sent to hould frendshipp, hoping to get traffick into China, this Niquan being emploied therein.\"\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: Li Dan's side of the bargain, in Cocks's words. The 1 August passage sits under that day's date (p. 28) and before 2 August (p. 30)."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Cocks.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Hirado and Nagasaki · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "vol. 1 p. 29"
+            },
+            "citation": "Richard Cocks, letter to the East India Company, Hirado, 30 November 1613, and diary entries of 1615 to 1621, in Edward Maunde Thompson (ed.), *Diary of Richard Cocks, Cape-Merchant in the English Factory in Japan, 1615-1622* (London: Hakluyt Society, 1883), vol. 1 pp. 28-32, 141, 332; vol. 2 pp. 139, 257-259, 274-277.",
+            "form": "Primary (letters and diary)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "vol. 1 p. 32"
+            },
+            "citation": "Richard Cocks, letter to the East India Company, Hirado, 30 November 1613, and diary entries of 1615 to 1621, in Edward Maunde Thompson (ed.), *Diary of Richard Cocks, Cape-Merchant in the English Factory in Japan, 1615-1622* (London: Hakluyt Society, 1883), vol. 1 pp. 28-32, 141, 332; vol. 2 pp. 139, 257-259, 274-277.",
+            "form": "Primary (letters and diary)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "vol. 2 p. 139"
+            },
+            "citation": "Richard Cocks, letter to the East India Company, Hirado, 30 November 1613, and diary entries of 1615 to 1621, in Edward Maunde Thompson (ed.), *Diary of Richard Cocks, Cape-Merchant in the English Factory in Japan, 1615-1622* (London: Hakluyt Society, 1883), vol. 1 pp. 28-32, 141, 332; vol. 2 pp. 139, 257-259, 274-277.",
+            "form": "Primary (letters and diary)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C28",
+      "claimClass": "Disputed",
+      "sensitive": false,
+      "wording": "Historians differ on how to read Li Dan's dealings with Cocks. Hang writes that the efforts 'ultimately came to naught, with the money and gifts that Cocks entrusted as bribes for the officials most likely ending up in the pockets of the wily Captain China'. Cooper calls him 'the astute merchant Li Tan'. De Winter writes that 'Li Dan was cheating the English', but proposes 'not to look at these relations as a mere piratical way of \"cheating\" naïve foreigners, but as mutually opposing tendencies inside one process of cultural interaction on the local scale of Hirado', in which positive social relations and fraud evolved together over ten years.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1613–1623 · approximate"
+      },
+      "notes": "Quote: HNG p. 37, as quoted. COO p. 425, \"negotiate through the astute merchant Li Tan the establishment of commercial links with China\". DEW p. 117, \"The fact that Li Dan was cheating the English does by no means make general exchanges and practices less valid. It is rather a simultaneous occurrence of positive social relations and fraud, both tendencies evolving together over a period of ten years. Therefore, I propose not to look at these relations as a mere piratical way of 'cheating' naïve foreigners, but as mutually opposing tendencies inside one process of cultural interaction on the local scale of Hirado.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: The historians agree the money did not open China. They differ on what the relationship was. No Chinese source on the money is held."
+      },
+      "independenceNote": "3 Sources cited; lineage as recorded: Hang; Cooper; De Winter.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Hirado · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S06",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 37"
+            },
+            "citation": "Xing Hang, *Conflict and Commerce in Maritime East Asia* (Cambridge: Cambridge University Press, 2015), ch. 1, \"Setting the stage\" (read pp. 30–31; pp. 35 and 37 for this set).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S10",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 425"
+            },
+            "citation": "Michael Cooper, \"The Mechanics of the Macao-Nagasaki Silk Trade\", *Monumenta Nipponica* 27:4 (1972), 423-433 (read p. 425 for this set). It prints Manoel Dias's report to the Jesuit General, Macao, 18 April 1610, in Cooper's translation.",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S08",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 117"
+            },
+            "citation": "Wim De Winter, \"A Reflection on Cultural Interaction Through European-Chinese Relations in Seventeenth-Century Hirado: Gift-giving in a Context of Blurred Borders between Social Relations, Trade and Smuggling\", *Crossroads* 7 (2013), pp. 95-118 (read pp. 95-117).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C29",
+      "claimClass": "Disputed",
+      "sensitive": false,
+      "wording": "Hang calls Cocks 'the kind but gullible head of the English factory'. De Winter writes that 'it would be too easy to dismiss the chief merchant as a naïve person, as some scholars have done', and that Cocks's diaries show 'a process of gradual acculturation and learning'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1613–1623 · approximate"
+      },
+      "notes": "Quote: HNG p. 37, \"The kind but gullible head of the English factory at Hirado, Richard Cocks (1566–1624), cultivated a friendship with Li Dan, hoping to use his connections to the Fujian authorities to persuade them to open up trade.\" DEW p. 115, \"It would be too easy to dismiss the chief merchant as a naïve person, as some scholars have done\"; \"one could read his diaries as demonstrating a process of gradual acculturation and learning\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Read from the page images."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Hang; De Winter.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Hirado · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S06",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 37"
+            },
+            "citation": "Xing Hang, *Conflict and Commerce in Maritime East Asia* (Cambridge: Cambridge University Press, 2015), ch. 1, \"Setting the stage\" (read pp. 30–31; pp. 35 and 37 for this set).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S08",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 115"
+            },
+            "citation": "Wim De Winter, \"A Reflection on Cultural Interaction Through European-Chinese Relations in Seventeenth-Century Hirado: Gift-giving in a Context of Blurred Borders between Social Relations, Trade and Smuggling\", *Crossroads* 7 (2013), pp. 95-118 (read pp. 95-117).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C30",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "On 23 November 1617 Cocks wrote that the China Captain had 'many Chinas com from Langasaque to vizet hym in respect of the berth of his yong doughter, the Chinas being above 50 persons; and each one hath brought a present, most of plate, and some of eatable stuffe'. Chin, citing this page, calls it a birthday celebration for his younger daughter.",
+      "temporal": {
+        "precision": "exact",
+        "label": "23 November 1617 · exact"
+      },
+      "notes": "Quote: COC vol. 1 p. 332, as quoted. CHN p. 173, \"on 23rd November 1617, Li Dan held a grand birthday celebration for his younger daughter at Hirado ... more than 50 were prominent Hokkiens from the community of Nagasaki\".\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: Cocks writes 'berth'. The Story follows Cocks. 'Plate' is not glossed: no held page defines it."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Cocks; Chin.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Hirado and Nagasaki · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "vol. 1 p. 332"
+            },
+            "citation": "Richard Cocks, letter to the East India Company, Hirado, 30 November 1613, and diary entries of 1615 to 1621, in Edward Maunde Thompson (ed.), *Diary of Richard Cocks, Cape-Merchant in the English Factory in Japan, 1615-1622* (London: Hakluyt Society, 1883), vol. 1 pp. 28-32, 141, 332; vol. 2 pp. 139, 257-259, 274-277.",
+            "form": "Primary (letters and diary)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 173"
+            },
+            "citation": "James K. Chin, \"Junk Trade, Business Networks, and Sojourning Communities: Hokkien Merchants in Early Maritime Asia\", *Journal of Chinese Overseas* 6 (2010), 157–215 (read pp. 183–184, 188–192, 201–202; pp. 172–173 for this set).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C31",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Kelly writes that in March 1614 Matsura Shigenobu ordered the English to take down their flag, 'as the cross of St. George was considered an outward expression of Christianity'. Cocks protested that it was 'a badge or token' of the English nation, but the flag was removed.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "March 1614 · approximate"
+      },
+      "notes": "Quote: KEL p. 151, \"In March 1614, Matsura Shigenobu ordered the English to take down their flag, as the cross of St. George was considered an outward expression of Christianity. Although Cocks protested, claiming that the flag was not a religious symbol but 'a badge or token' of the English nation, Shigenobu would not be swayed, and the flag was removed.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Kelly cites Cocks to Wickham, 7 March 1614, in Farrington (not held)."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Kelly.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Hirado · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 151"
+            },
+            "citation": "Callum Michael John Kelly, \"Courting Beyond the Court: Performing Commensurability in the Early European Trade with Japan, 1609-1641\" (DPhil thesis, University of Oxford, 2021), pp. 3-4, 145-146, 151.",
+            "form": "Scholarship (thesis)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C32",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "On 1 February 1614 the Tokugawa regime issued the 'Statement on the Expulsion of the Bateren', drafted by the Zen monk Konchiin Sūden at Ieyasu's behest. Elisonas writes that from that year a general persecution followed.",
+      "temporal": {
+        "precision": "exact",
+        "label": "1 February 1614 · exact"
+      },
+      "notes": "Quote: ELI p. 367, \"The basic rationale for that judgment was laid out on February 1, 1614 (Keichō 18.12.23) ... This 'Statement on the Expulsion of the Bateren,' which was drafted by the Zen monk Konchiin Sūden (1563–1633)\". ELI p. 368 (Read), \"from this year 1614 onward, there followed a general persecution in Japan.\"\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: 'Bateren' are the padres. The Story says 'Catholic missionaries'."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Elisonas.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Japan · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S09",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 367"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 304, 360, 363–367).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S09",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 368"
+            },
+            "citation": "Jurgis Elisonas, \"Christianity and the Daimyo\", ch. 7 in *The Cambridge History of Japan*, vol. 4, *Early Modern Japan*, ed. John Whitney Hall (Cambridge: Cambridge University Press, 1991), pp. 301–372 (read pp. 304, 360, 363–367).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C33",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "The English stayed at Hirado until 1623, when poor returns and a general financial crisis across the Company's factories led them to withdraw. Li Dan died in 1625.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1623–1625 · approximate"
+      },
+      "notes": "Quote: KEL p. 3, \"The English and Dutch remained in Hirado until poor returns and a general financial crisis across the EIC's southward factories in 1623 resulted in English withdrawal from the region\". HNG p. 35, \"Li Dan (d. 1625)\". DEW p. 105, \"Li Dan 李旦 (d. 1625)\".\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: Read from the page images."
+      },
+      "independenceNote": "3 Sources cited; lineage as recorded: Kelly; Hang; De Winter.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Hirado · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 3"
+            },
+            "citation": "Callum Michael John Kelly, \"Courting Beyond the Court: Performing Commensurability in the Early European Trade with Japan, 1609-1641\" (DPhil thesis, University of Oxford, 2021), pp. 3-4, 145-146, 151.",
+            "form": "Scholarship (thesis)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S06",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 35"
+            },
+            "citation": "Xing Hang, *Conflict and Commerce in Maritime East Asia* (Cambridge: Cambridge University Press, 2015), ch. 1, \"Setting the stage\" (read pp. 30–31; pp. 35 and 37 for this set).",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S08",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 105"
+            },
+            "citation": "Wim De Winter, \"A Reflection on Cultural Interaction Through European-Chinese Relations in Seventeenth-Century Hirado: Gift-giving in a Context of Blurred Borders between Social Relations, Trade and Smuggling\", *Crossroads* 7 (2013), pp. 95-118 (read pp. 95-117).",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C34",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "In a letter to the Company written aboard the Clove at Plymouth in October 1614, Saris wrote that Japan had 'Syluer and gould in greate aboundance', the silver in bars, one of which he sent as a sample. 'Ferando is the place whear your factorie is settled, and is one of the western Ilands of Iapan; but ther resteth onely Mr. Cocks and one more.' He advised that the Company's ships buy raw silk, brazil wood and skins from the Chinese junks at Patani and Siam, 'Comodities which at Iapan will yeald present barrs of siluer and gould'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "October 1614 · approximate"
+      },
+      "notes": "Quote: SAR App. A p. 207, \"Syluer and gould in greate aboundance\"; \"the siluer is in Barrs, whearof I send you one for a sample\"; \"Ferando is the place whear your factorie is settled, and is one of the western Ilands of Iapan; but ther resteth onely Mr. Cocks and one more.\" SAR App. A p. 208, \"In the begininge of February the China Iuncks com both to Patania and Syam, so that it wilbe fitt that the one be at Patania to lade raw silke and pepper ... and the other at Syam to lade silkes, brassell wood and skinnes, Comodities which at Iapan will yeald present barrs of siluer and gould.\" SAR App. A p. 203, letter heading \"dated aboard the Cloue the 17th October, 1614\".\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: The header's place line rests on this Claim. All three pages are Image."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Saris.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Hirado, Patani and Siam · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "App. A p. 207"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "App. A p. 208"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "App. A p. 203"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C35",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Reals of eight were Spanish silver coins. A tael was a Chinese unit of weight used to reckon silver. A Japanese ship sailing abroad needed a licence with the shogun's red seal. Tokugawa Ieyasu had been shogun from 1603 to 1605; as retired shogun he was still a head of the government.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1603–1613 · approximate"
+      },
+      "notes": "Quote: Live HC-C10 (von Glahn p. 119, \"silver coins (Spanish rials-of-eight)\"; the tael). Live AY-C07 (\"A Japanese ship sailing abroad needed a licence with the shogun's red seal\"). Live AY-C10 (Ieyasu, shogun 1603 to 1605, retired shogun and still a head of the government; Elisonas pp. 366-367).\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: Glosses only, restated from the live Claims."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: the live gloss Claims.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Japan · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S12",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "HC-C10 (von Glahn p. 119)"
+            },
+            "citation": "The glosses of the live Claims HC-C10 (Richard von Glahn, *Fountain of Fortune*, 1996, p. 119), AY-C07 and AY-C10, restated for this set.",
+            "form": "Live Claims, restated",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S12",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "AY-C07"
+            },
+            "citation": "The glosses of the live Claims HC-C10 (Richard von Glahn, *Fountain of Fortune*, 1996, p. 119), AY-C07 and AY-C10, restated for this set.",
+            "form": "Live Claims, restated",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S12",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "AY-C10 (Elisonas pp. 366-367)"
+            },
+            "citation": "The glosses of the live Claims HC-C10 (Richard von Glahn, *Fountain of Fortune*, 1996, p. 119), AY-C07 and AY-C10, restated for this set.",
+            "form": "Live Claims, restated",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C36",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Matsura Hōin answered King James's letter. Satow translates the surviving Japanese text: 'I rejoice at the safe arrival of your envoy at this little island after so long a journey. I am not able immediately to find any of our productions which may be suitable for exchange, but before long we shall be able to commence trade with some of the articles of which we mutually stand in need.' It is signed 'Hōin of Hirado Island in Japan' and dated the 6th day of the 10th moon of Keichō 18, which Satow gives as 9 November 1613, Old Style. Saris's own version of the letter was prepared for him by two Chinese residents of Bantam.",
+      "temporal": {
+        "precision": "exact",
+        "label": "9 November 1613 · exact"
+      },
+      "notes": "Quote: SAT p. lxxix, \"the text of Matsura Hōin's reply is extant, and a translation here follows\"; \"as prepared for him by two Chinese residents at Bantam\"; the two quoted sentences; \"Hōin of Hirado Island in Japan.\"; \"6th day of the 10th moon of this country, 18th year of Keichō (9 November 1613, O. S.)\". Source HR-S14, with HR-S02 as context.\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: A translation; Satow calls the Japanese style 'somewhat bald'. The one doubtful word, 'officers' (his n. 1), is not quoted."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Hōin; Satow.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Hirado · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S14",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. lxxix"
+            },
+            "citation": "Matsura Hōin, letter to King James I, 6th day of the 10th month of Keichō 18 (9 November 1613, Old Style), in Ernest M. Satow's English translation, *The Voyage of Captain John Saris to Japan, 1613* (1900), introduction p. lxxix.",
+            "form": "Primary, in a modern translation",
+            "language": "English (translated from Japanese)",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. lxxix"
+            },
+            "citation": "Ernest M. Satow, introduction and notes to *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. li-liv, lxxix and notes.",
+            "form": "Scholarship (editor, 1900)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C37",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "On 1 August 1615 the China Captain came back to Hirado from Nagasaki and brought Cocks a present from his brother there, whom Cocks calls Whaw.",
+      "temporal": {
+        "precision": "exact",
+        "label": "1 August 1615 · exact"
+      },
+      "notes": "Quote: COC vol. 1 p. 28, \"August 1.—The China Capt., Andrea Dittis, retorned from Langasaque and brought me a present from his brother\". COC vol. 1 p. 29, \"his brother Whaw at Langasaque\".\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: The anchor of the Nagasaki tie. Cocks's p. 31, imaged, shows him lending Li Dan reals again, not repaying him, so no repayment is entered. The same p. 28 has 'our host Andrea at Langasaque', a different man."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Cocks.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Hirado and Nagasaki · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-hirado-1613",
+          "e-nagasaki-1613"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "vol. 1 p. 28"
+            },
+            "citation": "Richard Cocks, letter to the East India Company, Hirado, 30 November 1613, and diary entries of 1615 to 1621, in Edward Maunde Thompson (ed.), *Diary of Richard Cocks, Cape-Merchant in the English Factory in Japan, 1615-1622* (London: Hakluyt Society, 1883), vol. 1 pp. 28-32, 141, 332; vol. 2 pp. 139, 257-259, 274-277.",
+            "form": "Primary (letters and diary)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "vol. 1 p. 29"
+            },
+            "citation": "Richard Cocks, letter to the East India Company, Hirado, 30 November 1613, and diary entries of 1615 to 1621, in Edward Maunde Thompson (ed.), *Diary of Richard Cocks, Cape-Merchant in the English Factory in Japan, 1615-1622* (London: Hakluyt Society, 1883), vol. 1 pp. 28-32, 141, 332; vol. 2 pp. 139, 257-259, 274-277.",
+            "form": "Primary (letters and diary)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C38",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "An English pilot, William Adams, reached Japan in 1600 on the Dutch ship Liefde. In a letter 'Dated in Iapon the two and twentieth of October 1611' he wrote that two Dutch ships had come to Japan in 1609 and gone to Firando; that 'in Iapan, there is much siluer and gold'; and that, hearing of 'a settled trade by my countrey-men in the Est Indies', he was writing to them.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1600–1611 · approximate"
+      },
+      "notes": "Quote: KEL p. 3, \"In 1600, the first recorded northern Europeans arrived in Japan when the Dutch vessel Liefde (Love) washed up at Sashio, Bungo Province, carrying a host of Dutch merchants and their English pilot, William Adams.\" Rundall p. 31, \"In the yeere of our Lord 1609, two Holland ships came to Iapon\"; \"they cam to Firando\"; \"For in Iapan, there is much siluer and gold to serue for the Hollanders to handell wher they will in the Est Indies\"; \"now vnderstanding by this Holland ship lately arriued here, that there is a settled trade by my countrey-men in the Est Indies\". Rundall p. 32, \"Dated in Iapon the two and twentieth of October 1611.\" Source HR-S13, with HR-S07.\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: The held letter does not say where in Japan Adams wrote it."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Kelly; Adams.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Japan · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 3"
+            },
+            "citation": "Callum Michael John Kelly, \"Courting Beyond the Court: Performing Commensurability in the Early European Trade with Japan, 1609-1641\" (DPhil thesis, University of Oxford, 2021), pp. 3-4, 145-146, 151.",
+            "form": "Scholarship (thesis)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S13",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 31"
+            },
+            "citation": "William Adams, letter \"to my unknowne frinds and countri-men\", dated in Japan, 22 October 1611, in Thomas Rundall (ed.), *Memorials of the Empire of Japon* (London: Hakluyt Society, 1850), pp. 18-32 (read pp. 31-32).",
+            "form": "Primary",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S13",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 32"
+            },
+            "citation": "William Adams, letter \"to my unknowne frinds and countri-men\", dated in Japan, 22 October 1611, in Thomas Rundall (ed.), *Memorials of the Empire of Japon* (London: Hakluyt Society, 1850), pp. 18-32 (read pp. 31-32).",
+            "form": "Primary",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "HR-C39",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "English writers of Saris's time dated by the old calendar, in which the year began on 25 March. England adopted the Gregorian calendar only in 1752. Cocks marks letters from Spaniards in Japan 'new stile', and in June 1616 counts a letter dated 'the 12th currant, new stile' as '10 dayes past' on his own 12 June, the ten days between the two.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1613–1616 · approximate"
+      },
+      "notes": "Quote: SAR p. 1 n. 1, \"I.e., 1612-13, as the year then began on March 25th. The Gregorian calendar was adopted in England in 1752, September 3 being called September 14.\" COC vol. 1 p. 32, \"receved 1 from Jno. de Lievano of the 11th of August, new stile\". COC vol. 2 p. 275, \"an other Castalliano called Jno. [de Lievana]\". COC vol. 1 p. 141 (12 June 1616), \"I receved a letter from Jo. Durois, dated the 12th currant, new stile, which is 10 dayes past, with a note in it, dated the 18th ditto, new stile\". COC vol. 2 p. 274, \"the 25th February, 1615[6]\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: 26 June 1613 is 16 June plus Cocks's ten days. Reading his 'which is 10 dayes past' as the calendar gap is a reading of his entry, not his own statement; the note dated the 18th, new style, received on his 12th, fits it."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Saris; Cocks.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "England and Japan · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "HR-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 1 n. 1"
+            },
+            "citation": "John Saris, journal of the voyage to Japan (the manuscript log), and two letters of 1614, in Ernest M. Satow (ed.), *The Voyage of Captain John Saris to Japan, 1613* (London: Hakluyt Society, 1900), pp. 1-185 and Appendix A pp. 200-211 (read pp. 1, 79-108, 142-143, 203-208).",
+            "form": "Primary (journal and letters)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "vol. 1 p. 32"
+            },
+            "citation": "Richard Cocks, letter to the East India Company, Hirado, 30 November 1613, and diary entries of 1615 to 1621, in Edward Maunde Thompson (ed.), *Diary of Richard Cocks, Cape-Merchant in the English Factory in Japan, 1615-1622* (London: Hakluyt Society, 1883), vol. 1 pp. 28-32, 141, 332; vol. 2 pp. 139, 257-259, 274-277.",
+            "form": "Primary (letters and diary)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "vol. 2 p. 275"
+            },
+            "citation": "Richard Cocks, letter to the East India Company, Hirado, 30 November 1613, and diary entries of 1615 to 1621, in Edward Maunde Thompson (ed.), *Diary of Richard Cocks, Cape-Merchant in the English Factory in Japan, 1615-1622* (London: Hakluyt Society, 1883), vol. 1 pp. 28-32, 141, 332; vol. 2 pp. 139, 257-259, 274-277.",
+            "form": "Primary (letters and diary)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "vol. 1 p. 141"
+            },
+            "citation": "Richard Cocks, letter to the East India Company, Hirado, 30 November 1613, and diary entries of 1615 to 1621, in Edward Maunde Thompson (ed.), *Diary of Richard Cocks, Cape-Merchant in the English Factory in Japan, 1615-1622* (London: Hakluyt Society, 1883), vol. 1 pp. 28-32, 141, 332; vol. 2 pp. 139, 257-259, 274-277.",
+            "form": "Primary (letters and diary)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "HR-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "vol. 2 p. 274"
+            },
+            "citation": "Richard Cocks, letter to the East India Company, Hirado, 30 November 1613, and diary entries of 1615 to 1621, in Edward Maunde Thompson (ed.), *Diary of Richard Cocks, Cape-Merchant in the English Factory in Japan, 1615-1622* (London: Hakluyt Society, 1883), vol. 1 pp. 28-32, 141, 332; vol. 2 pp. 139, 257-259, 274-277.",
+            "form": "Primary (letters and diary)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    }
+  ]
+}
