@@ -29,7 +29,7 @@
             ]
           },
           {
-            "text": "Before he answered, the archbishop asked men of Seville's trade with the Americas. They told him that trade was in decline. Of the five causes they agreed on, they held the Philippine trade the most harmful.",
+            "text": "Before he answered, the archbishop asked men who knew the Indies trade. They told him that trade was in decline. Of the five causes they agreed on, they held the Philippine trade the most harmful.",
             "claimIds": [
               "SV-C12"
             ]
@@ -201,7 +201,7 @@
       "paragraphs": [
         [
           {
-            "text": "In September 1603 the king wrote to the archbishop from Valladolid. By his viceroys' and governors' letters, he wrote, more than two million in silver and coin was carried away each year, 'most of it to the kingdoms of infidels'. The letter names no coin for the two million. 'Infidels' is the king's word. Our translation from the Spanish.",
+            "text": "In September 1603 the king wrote to the archbishop from Valladolid. By the letters of his viceroys, audiencias and governors, and the reports of others, he wrote, more than two million in silver and coin was carried away each year, 'most of it to the kingdoms of infidels'. The letter names no coin for the two million. 'Infidels' is the king's word. Our translation from the Spanish.",
             "claimIds": [
               "SV-C14"
             ]
@@ -219,20 +219,23 @@
             ]
           },
           {
-            "text": "He saw a second danger. If the Indies, Spain's lands in America, could live without Spain's goods, with wine from Peru's own vineyards and the silks, linens and iron of the Philippines, Spain could not be sure of keeping them.",
+            "text": "The men he consulted did not ask for the trade to be closed. They judged that closing it would be the complete remedy, but feared the islands would then be left without people and the preaching there would stop.",
             "claimIds": [
               "SV-C13"
             ]
           },
           {
-            "text": "But he did not ask for the trade to be closed. He feared the islands would be abandoned and the preaching there would end.",
+            "text": "The men he consulted gave a second harm. If the Indies, Spain's lands in America, could live without Spain's goods, with wine from Peru's own vineyards and the silks, linens and iron of the Philippines, Spain could not be sure of keeping them.",
             "claimIds": [
               "SV-C13"
             ]
           },
           {
-            "text": "The letter goes on to propose a remedy of its own. This Story does not give it, because the printed copy's figure for the size of the ships looks like a printer's slip.",
-            "claimIds": []
+            "text": "The letter then gives the remedy the men proposed. It does not close the trade. It would let no more than two ships a year come from the Philippines, with a cap on the larger one's size, and would take the China goods found in Peru. The printed copy gives the cap as '50 toneladas', which may be a copyist's slip. The letter's end speaks for the shippers in the archbishop's own words. Our translation.",
+            "claimIds": [
+              "SV-C47",
+              "SV-C43"
+            ]
           }
         ],
         [
@@ -351,7 +354,7 @@
             "cells": [
               [
                 {
-                  "text": "He did not ask for the trade to be closed. He feared the islands would be abandoned.",
+                  "text": "He did not ask for the trade to be closed. The men he consulted feared the islands would be left without people.",
                   "claimIds": [
                     "SV-C13"
                   ]
@@ -373,7 +376,7 @@
             "cells": [
               [
                 {
-                  "text": "He passed on what men of Seville's trade told him, in answer to the king's letter.",
+                  "text": "He passed on what men who knew the Indies trade told him, in answer to the king's letter.",
                   "claimIds": [
                     "SV-C12"
                   ]
@@ -619,7 +622,7 @@
         ],
         [
           {
-            "text": "**Not yet researched.** This Story stops at the end of 1603 and follows Seville's quarrel in dated lines to 1628. The guild's own papers of 1603, the remedy the archbishop proposed, and the later course of the Atlantic trade have not been researched, so none is offered as a researched path. When a path is researched, it will appear here with its own Claims and Evidence.",
+            "text": "**Not yet researched.** This Story stops at the end of 1603 and follows Seville's quarrel in dated lines to 1628. The guild's own papers of 1603 and the later course of the Atlantic trade have not been researched, so none is offered as a researched path. When a path is researched, it will appear here with its own Claims and Evidence.",
             "claimIds": []
           }
         ]
@@ -686,7 +689,7 @@
         "valueText": "10 supporting Sources, in 0 separate groups once you trace who drew on whom; 10 not yet traceable",
         "stateText": "No number yet · 0 of 10 Sources traced",
         "origin": "computed",
-        "counted": "77 supporting citations across 41 Claims and the Connection, from 10 Sources. Who drew on whom is as our working records have it; no editor has checked it yet.",
+        "counted": "80 supporting citations across 42 Claims and the Connection, from 10 Sources. Who drew on whom is as our working records have it; no editor has checked it yet.",
         "notCounted": "",
         "inputsRecorded": [
           0,
@@ -744,9 +747,9 @@
           "rows": [
             {
               "sourceId": "SV-S01",
-              "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole; pp. 566, 568, 569 on the page image). In Spanish; no published English translation is known.",
+              "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole on the page image). In Spanish; no published English translation is known.",
               "group": "not placed",
-              "claimCount": 3,
+              "claimCount": 4,
               "onConnection": false,
               "subjectOnly": false,
               "accessLevel": "full text reviewed"
@@ -833,7 +836,7 @@
               "accessLevel": "full text reviewed"
             }
           ],
-          "byClaimSentence": "0 of the 41 Claims rest on a single group; 0 on two; 0 on three; for 41 we cannot tell (SV-C01, SV-C02, SV-C03, SV-C04, SV-C06, SV-C07, SV-C08, SV-C09, SV-C10, SV-C11, SV-C12, SV-C13, SV-C14, SV-C15, SV-C16, SV-C17, SV-C18, SV-C19, SV-C20, SV-C21, SV-C22, SV-C23, SV-C24, SV-C25, SV-C26, SV-C27, SV-C28, SV-C29, SV-C30, SV-C31, SV-C33, SV-C34, SV-C35, SV-C36, SV-C37, SV-C38, SV-C39, SV-C43, SV-C44, SV-C45, SV-C46). Seventy-seven citations are not seventy-seven confirmations. And independent does not mean reliable: this check counts how many Sources stand on their own, not how good any one of them is."
+          "byClaimSentence": "0 of the 42 Claims rest on a single group; 0 on two; 0 on three; for 42 we cannot tell (SV-C01, SV-C02, SV-C03, SV-C04, SV-C06, SV-C07, SV-C08, SV-C09, SV-C10, SV-C11, SV-C12, SV-C13, SV-C14, SV-C15, SV-C16, SV-C17, SV-C18, SV-C19, SV-C20, SV-C21, SV-C22, SV-C23, SV-C24, SV-C25, SV-C26, SV-C27, SV-C28, SV-C29, SV-C30, SV-C31, SV-C33, SV-C34, SV-C35, SV-C36, SV-C37, SV-C38, SV-C39, SV-C43, SV-C44, SV-C45, SV-C46, SV-C47). Eighty citations are not eighty confirmations. And independent does not mean reliable: this check counts how many Sources stand on their own, not how good any one of them is."
         }
       },
       {
@@ -883,7 +886,7 @@
         "valueText": "Medium uncertainty about the dates and places only; nothing else graded yet",
         "stateText": "1 of 3 recorded",
         "origin": "computed",
-        "counted": "How precisely the 41 Claims this Story cites are dated: to the year: 16; roughly: 24; to the century: 1; not tied to a date: 0; disputed or unknown: 0. The Event itself is dated 28 October 1603 · exact.",
+        "counted": "How precisely the 42 Claims this Story cites are dated: to the year: 17; roughly: 24; to the century: 1; not tied to a date: 0; disputed or unknown: 0. The Event itself is dated 28 October 1603 · exact.",
         "notCounted": "Nobody has yet assessed how things worked or who was involved.",
         "inputsRecorded": [
           1,

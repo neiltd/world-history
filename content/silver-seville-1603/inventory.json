@@ -45,7 +45,8 @@
         "SV-C28",
         "SV-C33",
         "SV-C35",
-        "SV-C37"
+        "SV-C37",
+        "SV-C47"
       ],
       "editorialState": "draft",
       "coordinate": {
@@ -175,7 +176,7 @@
         ]
       },
       {
-        "text": "The archbishop wrote in 1603 that the fleets from Spain could not sell what they carried in New Spain and Peru.",
+        "text": "The archbishop's letter of 1603 passed on a report that the fleets from Spain could not sell what they carried in New Spain and Peru.",
         "claimIds": [
           "SV-C12"
         ]
@@ -224,13 +225,13 @@
         ]
       },
       {
-        "text": "The archbishop, passing on what men of the trade told him",
+        "text": "The archbishop, passing on what men who knew the Indies trade told him",
         "claimIds": [
           "SV-C12"
         ]
       }
     ],
-    "evidenceIndependenceNote": "Four historians (Hamilton, Phillips, Gasch-Tomás, Lamikiz) work from the archive at Seville or from studies of it: the fleet accounts, the registers of ships arriving, the customs papers. The archbishop's letter is the one voice of 1603, and it is Seville's side.",
+    "evidenceIndependenceNote": "Four historians (Hamilton, Phillips, Gasch-Tomás, Lamikiz) work from the archive at Seville or from studies of it: the fleet accounts, the registers of ships arriving, the customs papers. The archbishop's letter is the one voice of 1603, and it is written from Seville.",
     "reverseDisclosure": {
       "summary": "What about the other direction?",
       "body": "The round runs both ways. Cloth went out from Seville; silver and raw silk came home by Havana. The Mexico City Story tells how Chinese goods reached Mexico City from Manila."
@@ -303,7 +304,7 @@
           "locator": {
             "status": "pending"
           },
-          "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole; pp. 566, 568, 569 on the page image). In Spanish; no published English translation is known.",
+          "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole on the page image). In Spanish; no published English translation is known.",
           "form": "Primary letters, in a nineteenth-century printed collection",
           "language": "Spanish",
           "accessLevel": "full text reviewed"

@@ -511,10 +511,10 @@
         "precision": "exact",
         "label": "28 October 1603 · exact"
       },
-      "notes": "Quote: LTR p. 568, \"La primera de las Filipinas la tienen por la mas dañosa y perjudicial\"; LTR p. 568, \"hinchen de sedas y lienzos de poco valor á Nueva España y al Perú\"; LTR p. 569, \"no hallan salida de lo que llevan\"; LTR p. 572, \"De Sevilla 28 de octubre de 1603\". GT ch. 4 p. 115, \"the Cardinal-Archbishop of Seville himself, Fernando Niño de Guevara (1601–1609)\"; GT ch. 4 p. 115, \"This trade [the trans-Atlantic trade] has become so weak that if Your Majesty does not act quickly, in a few years this trade may collapse completely\"; GT ch. 4 p. 115, note 70, \"(28 October 1603)\".\nCheck: Live, Image (pp. 566, 568, 569), p. 572 Read; Gasch-Tomás p. 115 Image",
+      "notes": "Quote: LTR p. 568, \"La primera de las Filipinas la tienen por la mas dañosa y perjudicial\"; LTR p. 568, \"hinchen de sedas y lienzos de poco valor á Nueva España y al Perú\"; LTR p. 569, \"no hallan salida de lo que llevan\"; LTR p. 572, \"De Sevilla 28 de octubre de 1603\". GT ch. 4 p. 115, \"the Cardinal-Archbishop of Seville himself, Fernando Niño de Guevara (1601–1609)\"; GT ch. 4 p. 115, \"This trade [the trans-Atlantic trade] has become so weak that if Your Majesty does not act quickly, in a few years this trade may collapse completely\"; GT ch. 4 p. 115, note 70, \"(28 October 1603)\".\nCheck: Image (pp. 566, 568, 569, 572); Gasch-Tomás p. 115 Image",
       "confidence": {
         "level": "high",
-        "rationale": "high that the letter says it. The archbishop reports what men of the trade at Seville told him; 'la tienen por' gives the judgement to them. The count of five is the letter's; the printed copy orders them loosely, so no number is given to the Philippine trade. The copy does not name him; the name is the historian's. The warning that the trade was weakening is the letter's, in the historian's English."
+        "rationale": "high that the letter says it. The archbishop reports what men who knew the Indies trade told him; 'la tienen por' gives the judgement to them. The count of five is the letter's; the printed copy orders them loosely, so no number is given to the Philippine trade. The copy does not name him; the name is the historian's. The warning that the trade was weakening is the consulted men's at p. 568 and the archbishop's own at p. 572, and the historian's English gives the first."
       },
       "independenceNote": "2 Sources cited; lineage as recorded: the letters of 1603; Gasch-Tomás.",
       "editorialState": "draft",
@@ -535,7 +535,7 @@
               "status": "verified",
               "text": "p. 568"
             },
-            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole; pp. 566, 568, 569 on the page image). In Spanish; no published English translation is known.",
+            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole on the page image). In Spanish; no published English translation is known.",
             "form": "Primary letters, in a nineteenth-century printed collection",
             "language": "Spanish",
             "accessLevel": "full text reviewed"
@@ -547,7 +547,7 @@
               "status": "verified",
               "text": "p. 569"
             },
-            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole; pp. 566, 568, 569 on the page image). In Spanish; no published English translation is known.",
+            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole on the page image). In Spanish; no published English translation is known.",
             "form": "Primary letters, in a nineteenth-century printed collection",
             "language": "Spanish",
             "accessLevel": "full text reviewed"
@@ -559,7 +559,7 @@
               "status": "verified",
               "text": "p. 572"
             },
-            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole; pp. 566, 568, 569 on the page image). In Spanish; no published English translation is known.",
+            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole on the page image). In Spanish; no published English translation is known.",
             "form": "Primary letters, in a nineteenth-century printed collection",
             "language": "Spanish",
             "accessLevel": "full text reviewed"
@@ -597,15 +597,15 @@
       "id": "SV-C13",
       "claimClass": "Supported fact",
       "sensitive": false,
-      "wording": "In his answer he did not ask for the trade to be closed. He feared the islands would be abandoned and the preaching there would end. But he warned the king of a second danger: if the Indies, with Peru's vineyards and the silks, linens and iron the Philippines supplied, could live without Spain, Spain could not be sure of keeping them. (Our translation.)",
+      "wording": "In his answer he did not ask for the trade to be closed. The men he consulted wrote that closing it would be the complete remedy, but that the islands, they feared, would then be left without people and the preaching of the gospel would stop. They gave a second harm of the Philippine trade: if the Indies, with Peru's vineyards and the silks, linens and iron the Philippines supplied, could live without Spain, there would be no safety in keeping them. He passed this on to the king. (Our translation.)",
       "temporal": {
         "precision": "year",
         "label": "1603 · year"
       },
-      "notes": "Quote: LTR p. 569, \"se han de despoblar, y el miedo de que ha de cesar la predicación\"; LTR p. 569, \"pueden vivir sin nescesidad de España, no habrá seguridad dellas\". GT ch. 4 p. 115, \"if the Indies can survive without Spain there is no sure way to keep them\".\nCheck: Live, Image; Gasch-Tomás p. 115 Image",
+      "notes": "Quote: LTR p. 569, \"se han de despoblar, y el miedo de que ha de cesar la predicacion\"; LTR p. 569, \"pueden vivir sin nescesidad de España, no habrá seguridad dellas\". GT ch. 4 p. 115, \"if the Indies can survive without Spain there is no sure way to keep them\".\nCheck: Live, Image; Gasch-Tomás p. 115 Image",
       "confidence": {
         "level": "high",
-        "rationale": "high that he wrote it: a Seville churchman's fear, not a fact about New Spain. The English is ours. A historian's English of the same sentence agrees."
+        "rationale": "high that the letter says it. The fear and the second harm are the consulted men's, as he reports them; he sends them on without comment. The English is ours. A historian's English of the same sentence agrees."
       },
       "independenceNote": "2 Sources cited; lineage as recorded: the letters of 1603; Gasch-Tomás.",
       "editorialState": "draft",
@@ -626,7 +626,7 @@
               "status": "verified",
               "text": "p. 569"
             },
-            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole; pp. 566, 568, 569 on the page image). In Spanish; no published English translation is known.",
+            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole on the page image). In Spanish; no published English translation is known.",
             "form": "Primary letters, in a nineteenth-century printed collection",
             "language": "Spanish",
             "accessLevel": "full text reviewed"
@@ -652,15 +652,15 @@
       "id": "SV-C14",
       "claimClass": "Supported fact",
       "sensitive": false,
-      "wording": "In September 1603 the king wrote from Valladolid to the Cardinal-Archbishop. Seville's merchants, he wrote, had asked him to forbid the trade altogether. By his viceroys' and governors' letters, more than two million in silver and coin was carried away each year, most of it, in his words, 'to the kingdoms of infidels'. The letter names no coin for the two million. He added that the Philippines complained that the trade was carried on by people of New Spain and Peru, and that the islands' own residents did not get the benefit. (Our translation.)",
+      "wording": "In September 1603 the king wrote from Valladolid to the Cardinal-Archbishop. Seville's merchants, he wrote, had asked him to forbid the trade altogether. By the letters of his viceroys, audiencias and governors, and the reports of others, he wrote, more than two million in silver and coin was carried away each year, most of it, in his words, 'to the kingdoms of infidels'. The letter names no coin for the two million. He added that the Philippines complained that the trade was carried on by people of New Spain and Peru, and that the islands' own residents did not get the benefit. (Our translation.)",
       "temporal": {
         "precision": "exact",
         "label": "21 September 1603 · exact"
       },
-      "notes": "Quote: LTR p. 566, \"suplicádoseme mandase prohibir de todo punto aquella contratación\"; \"pasan de dos millones en plata y reales lo que se lleva dello cada año\"; \"la mayor parte dello á los reinos de infieles\"; \"se hace aquella contratación por mano de otras personas de la Nueva España y el Perú\"; \"sin que gocen aquel beneficio los vecinos de las islas\".\nCheck: Live, Image",
+      "notes": "Quote: LTR p. 566, \"suplicádoseme mandase prohibir de todo punto aquella contratacion\"; \"pasan de dos millones en plata y reales lo que se lleva dello cada año\"; \"la mayor parte dello á los reinos de infieles\"; \"se hace aquella contratacion por mano de otras personas de la Nueva España y el Perú\"; \"sin que gocen aquel beneficio los vecinos de las islas\".\nCheck: Live, Image",
       "confidence": {
         "level": "high",
-        "rationale": "high that he wrote it. The two million is the viceroys' figure as he repeats it, not a count. 'Infidels' is the king's word. The request to forbid the trade is the merchants', in the king's report of it. The day is the record's. The English is ours."
+        "rationale": "high that he wrote it. The two million is the figure he repeats from the letters of his viceroys, audiencias and governors and the reports of others, not a count. 'Infidels' is the king's word. The request to forbid the trade is the merchants', in the king's report of it: 'por parte del prior y cónsules de la universidad de los mercaderes desa ciudad' (p. 566). The day is the record's. The English is ours."
       },
       "independenceNote": "1 Source cited; lineage as recorded: the letters of 1603.",
       "editorialState": "draft",
@@ -679,7 +679,7 @@
               "status": "verified",
               "text": "p. 566"
             },
-            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole; pp. 566, 568, 569 on the page image). In Spanish; no published English translation is known.",
+            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole on the page image). In Spanish; no published English translation is known.",
             "form": "Primary letters, in a nineteenth-century printed collection",
             "language": "Spanish",
             "accessLevel": "full text reviewed"
@@ -1903,15 +1903,15 @@
       "id": "SV-C43",
       "claimClass": "Disputed",
       "sensitive": false,
-      "wording": "A historian, José Luis Gasch-Tomás, reads the archbishop more strongly than the letter does. He writes that the archbishop 'interceded with the King on behalf of the Sevillian oligarchies', in rhetoric 'perhaps exaggerated to reflect the archbishop's interests', and later groups him with Seville's merchants, 'who had sought the closure of trans-Pacific trade and abandonment of the Philippines'. The letter answers the king's own request. It does not ask for closure, and it fears that the islands would be abandoned. For the archbishop, the historian's notes cite this letter only.",
+      "wording": "A historian, José Luis Gasch-Tomás, reads the archbishop more strongly than the letter does. He writes that the archbishop 'interceded with the King on behalf of the Sevillian oligarchies', in rhetoric 'perhaps exaggerated to reflect the archbishop's interests', and later groups him with Seville's merchants, 'who had sought the closure of trans-Pacific trade and abandonment of the Philippines'. The letter answers the king's own request. It does not ask for closure, and it reports the consulted men's fear that the islands would be left without people. At the end, in his own words, he tells the king that the duties are very heavy and asks him to favour the shippers. For the archbishop, the historian's notes cite this letter only.",
       "temporal": {
         "precision": "year",
         "label": "1603 · year"
       },
-      "notes": "Quote: GT ch. 4 p. 115, \"interceded with the King on behalf of the Sevillian oligarchies\"; \"The rhetoric, though perhaps exaggerated to reflect the archbishop's interests, reveals how much the Manila Galleon trade was damaging the businesses of Seville's merchants\"; note 70, the letter in vol. 52 of the printed collection. GT ch. 4 p. 117, \"Levanto was less radical than the Cardinal-Archbishop and the Sevillian merchants, who had sought the closure of trans-Pacific trade and abandonment of the Philippines\".\nChallenges: LTR p. 569 (Live, Image), \"se han de despoblar, y el miedo de que ha de cesar la predicación\".\nCheck: Image; the challenge row Live",
+      "notes": "Quote: GT ch. 4 p. 115, \"interceded with the King on behalf of the Sevillian oligarchies\"; \"The rhetoric, though perhaps exaggerated to reflect the archbishop's interests, reveals how much the Manila Galleon trade was damaging the businesses of Seville's merchants\"; note 70, the letter in vol. 52 of the printed collection. GT ch. 4 p. 117, \"Levanto was less radical than the Cardinal-Archbishop and the Sevillian merchants, who had sought the closure of trans-Pacific trade and abandonment of the Philippines\".\nChallenges: LTR p. 569 (Live, Image), \"se han de despoblar, y el miedo de que ha de cesar la predicacion\".\nContext: LTR p. 572 (Image), \"se les hacen muy graves y excesivos\"; LTR p. 572 (Image), \"me paresce conviene mucho al servicio de V. M. favorescer esta contratacion, animando y haciendo mucha merced á los cargadores\".\nCheck: Image; the challenge row Live; the p. 572 row Image",
       "confidence": {
         "level": "medium",
-        "rationale": "medium: a historian's reading set against the letter he cites. The sentence on p. 117 has no note of its own, and no other source for the archbishop appears in his chapter."
+        "rationale": "medium: a historian's reading set against the letter he cites. The sentence on p. 117 has no note of its own, and no other source for the archbishop appears in his chapter. The letter does speak for the Indies shippers at p. 572, but not on closure."
       },
       "independenceNote": "2 Sources cited; lineage as recorded: Gasch-Tomás; the letters of 1603.",
       "editorialState": "draft",
@@ -1956,13 +1956,26 @@
               "status": "verified",
               "text": "p. 569"
             },
-            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole; pp. 566, 568, 569 on the page image). In Spanish; no published English translation is known.",
+            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole on the page image). In Spanish; no published English translation is known.",
             "form": "Primary letters, in a nineteenth-century printed collection",
             "language": "Spanish",
             "accessLevel": "full text reviewed"
           }
         ],
-        "contextualizes": []
+        "contextualizes": [
+          {
+            "sourceId": "SV-S01",
+            "stance": "contextualizes",
+            "locator": {
+              "status": "verified",
+              "text": "p. 572"
+            },
+            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole on the page image). In Spanish; no published English translation is known.",
+            "form": "Primary letters, in a nineteenth-century printed collection",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          }
+        ]
       }
     },
     {
@@ -2082,6 +2095,73 @@
             "form": "Scholarship (book chapter)",
             "language": "English",
             "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "SV-C47",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "The men the archbishop consulted judged that closing the Philippine trade would be the complete remedy, and ruled it out for fear that the islands would be left without people and the preaching of the gospel would stop. They proposed instead that the king order the Philippines to send no more than two ships a year to New Spain, with a cap on the larger ship's size, and that the China goods found in Peru be confiscated, with the gravest penalties on merchants who carried them. The printed copy gives the cap as '50 toneladas', which may be a copyist's slip. The archbishop sent this to the king. (Our translation.)",
+      "temporal": {
+        "precision": "exact",
+        "label": "28 October 1603 · exact"
+      },
+      "notes": "Quote: LTR p. 569, \"que dellas no pudiesen venir cada año mas de dos navíos, que el mayor no escediese de 50 toneladas\"; LTR p. 570, \"declarar por perdidas y confiscadas para su real cámara todas las mercadurías de la China\"; LTR p. 569, \"fuera el total remedio mandar V. M. cerrar de todo punto este trato con las Filipinas\"; LTR p. 567, \"me informé de algunas personas graves ... y lo que de sus relaciones resulta es lo siguiente\"\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high that the letter says it. The proposals are the consulted men's, sent on by the archbishop. The size cap is as printed; the copy is a copy."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: the letters of 1603.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Seville · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-seville-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "SV-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 569"
+            },
+            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole on the page image). In Spanish; no published English translation is known.",
+            "form": "Primary letters, in a nineteenth-century printed collection",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          },
+          {
+            "sourceId": "SV-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 570"
+            },
+            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole on the page image). In Spanish; no published English translation is known.",
+            "form": "Primary letters, in a nineteenth-century printed collection",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          },
+          {
+            "sourceId": "SV-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 567"
+            },
+            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole on the page image). In Spanish; no published English translation is known.",
+            "form": "Primary letters, in a nineteenth-century printed collection",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
           }
         ],
         "challenges": [],

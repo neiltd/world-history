@@ -1811,7 +1811,7 @@
       "id": "MR-C39",
       "claimClass": "Supported fact",
       "sensitive": false,
-      "wording": "In September 1603 the king wrote from Valladolid that, by the letters of his viceroys and governors, more than two million in silver and coin was carried away each year, most of it, in his words, 'to the kingdoms of infidels'. He wrote too that merchants came from Peru to New Spain with silver for Chinese goods, though that was forbidden. (Our translation.)",
+      "wording": "In September 1603 the king wrote from Valladolid that, by the letters of his viceroys, audiencias and governors, and the reports of others, more than two million in silver and coin was carried away each year, most of it, in his words, 'to the kingdoms of infidels'. He wrote too that merchants came from Peru to New Spain with silver for Chinese goods, though that was forbidden. (Our translation.)",
       "temporal": {
         "precision": "year",
         "label": "1603 · year"
@@ -1819,7 +1819,7 @@
       "notes": "Quote: \"pasan de dos millones en plata y reales lo que se lleva dello cada año\" (the king's letter, p. 566); \"la mayor parte dello á los reinos de infieles\" (the king's letter, p. 566); \"van allí por ellas los mercaderes con gran cantidad de plata cada año\" (the king's letter, p. 566)\nCheck: Image",
       "confidence": {
         "level": "high",
-        "rationale": "high that he wrote it: a figure with an owner, a date and a stated basis, the letters of his viceroys and governors. It is not a measurement. \"Infidels\" is the king's word. The English is ours."
+        "rationale": "high that he wrote it: a figure with an owner, a date and a stated basis, the letters of his viceroys, audiencias and governors, and the reports of others. It is not a measurement. \"Infidels\" is the king's word. The English is ours."
       },
       "independenceNote": "1 Source cited; lineage as recorded: the king's letter.",
       "editorialState": "draft",
@@ -1838,7 +1838,7 @@
               "status": "verified",
               "text": "p. 566"
             },
-            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole; pp. 566, 568, 569 on the page image). In Spanish; no published English translation is known.",
+            "citation": "Philip III to the Cardinal-Archbishop of Seville, Valladolid, 21 September 1603, and the Cardinal-Archbishop's answer, Seville, 28 October 1603, on the trade of the Philippines with New Spain and Peru. *Colección de Documentos Inéditos para la Historia de España*, vol. 52 (Madrid: Imprenta de la Viuda de Calero, 1868), pp. 565–572 (read whole on the page image). In Spanish; no published English translation is known.",
             "form": "Primary letters, in a nineteenth-century printed collection",
             "language": "Spanish",
             "accessLevel": "full text reviewed"
