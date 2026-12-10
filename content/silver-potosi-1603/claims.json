@@ -1,0 +1,2972 @@
+{
+  "claims": [
+    {
+      "id": "PT-R1",
+      "claimClass": "Supported fact",
+      "sensitive": true,
+      "wording": "From 1573 the *mita* conscripted rotational labour for Potosí from sixteen highland provinces of the Viceroyalty of Peru.",
+      "temporal": {
+        "precision": "year",
+        "label": "from 1573 · year"
+      },
+      "notes": "Quote: BR p. 200, \"whole families of workers from 16 provinces went to the mines\"; ZG p. 378, the sixteen corregimientos listed.\nCheck: Image",
+      "independenceNote": "2 Sources cited; lineage as recorded: Barragán; Zagalsky (2014).",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "provinces-unlocated",
+        "whereLabel": "Villa Imperial de Potosí; the provinces are not located",
+        "precisionLabel": "the provinces are not located",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 200"
+            },
+            "citation": "Rossana Barragán, \"Working Silver for the World: Mining Labor and Popular Economy in Colonial Potosí\", *Hispanic American Historical Review*, May 2017, 193–222 (pp. 200, 202, 203 on the page image; pp. 201, 204, 205 text layer)",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S10",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 378"
+            },
+            "citation": "Paula C. Zagalsky, \"La mita de Potosí: una imposición colonial invariable en un contexto de múltiples transformaciones (siglos XVI-XVII; Charcas, virreinato del Perú)\", *Chungará* 46, no. 3 (2014), 375–395 (pp. 375, 378, 388, 389 on the page image). DOI 10.4067/s0717-73562014000300005.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C01",
+      "claimClass": "Supported fact",
+      "sensitive": true,
+      "wording": "Toledo set up the *mita* at Potosí between 1573 and 1575. Whole families from 16 provinces came under their caciques' lead, more than 40,000 people a year, each household about every seventh year. Zagalsky adds that Toledo's allotment of 1578 fixed the large *mita* at about 14,200 Indians and the ordinary one, the third that worked each week, at about 4,400, and drew on sixteen *corregimientos*, which she names. In 1577 to 1578, Barragán writes, about 3,800 men worked each week, from a pool of about 14,181.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1573 to 1578 · approximate"
+      },
+      "notes": "Quote: BR p. 200, \"Viceroy Toledo introduced significant changes between 1573 and 1575\"; \"whole families of workers from 16 provinces went to the mines under the leadership of their Indian authorities (caciques or curacas), with more than 40,000\"; BR p. 201, \"people arriving in Potosí every year ... about every seventh year\"; BR pp. 201 to 202, \"From 1577 to 1578, the weekly group consisted of approximately 3,800 mitayos out of a total pool of about 14,181.\"; ZG p. 378, \"la mita gruesa se fijó en alrededor de 14.200 indios, la ordinaria cerca de 4.400 mitayos\"; \"obligaba a la mita ... a la población tributaria de 16 corregimientos: Chichas, Porco, Chayanta, Cochabamba, Paria, Carangas, Sicasica, Pacajes, Omasuyos, Chucuito, Paucarcolla, Lampa, Asangaro, Canas y Canches, Quispicanches y Condesuyos.\"\nCheck: Image BR p. 200 and ZG p. 378; Read BR p. 201",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: two historians' counts agree on sixteen; the 40,000 is Barragán's, from Bakewell and Cole, which we do not hold. Lane's 'seventeen districts' is in D1."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Barragán; Zagalsky (2014).",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 200"
+            },
+            "citation": "Rossana Barragán, \"Working Silver for the World: Mining Labor and Popular Economy in Colonial Potosí\", *Hispanic American Historical Review*, May 2017, 193–222 (pp. 200, 202, 203 on the page image; pp. 201, 204, 205 text layer)",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 201"
+            },
+            "citation": "Rossana Barragán, \"Working Silver for the World: Mining Labor and Popular Economy in Colonial Potosí\", *Hispanic American Historical Review*, May 2017, 193–222 (pp. 200, 202, 203 on the page image; pp. 201, 204, 205 text layer)",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 201 to 202"
+            },
+            "citation": "Rossana Barragán, \"Working Silver for the World: Mining Labor and Popular Economy in Colonial Potosí\", *Hispanic American Historical Review*, May 2017, 193–222 (pp. 200, 202, 203 on the page image; pp. 201, 204, 205 text layer)",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S10",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 378"
+            },
+            "citation": "Paula C. Zagalsky, \"La mita de Potosí: una imposición colonial invariable en un contexto de múltiples transformaciones (siglos XVI-XVII; Charcas, virreinato del Perú)\", *Chungará* 46, no. 3 (2014), 375–395 (pp. 375, 378, 388, 389 on the page image). DOI 10.4067/s0717-73562014000300005.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C02",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Lane writes that the villages in the *mita* zone were each to send 16 per cent of their able-bodied men a year, one in seven years, a total of 13,500 men at any one time on Toledo's census of 1572, and that 4,500 of them worked underground in the Cerro Rico in rotation. Mine work after 1572 was 'continuous: day and night'. Lane counts 'seventeen districts'.",
+      "temporal": {
+        "precision": "year",
+        "label": "1572 · year"
+      },
+      "notes": "Quote: LN p. 71, \"Divided into seventeen districts, the hundreds of villages and kin units falling within the Potosí mita catchment zone were each to provide the mines and mills with 16 percent of their able-bodied men each year (one was to serve every seven years), a total of 13,500 men at any one time based on Toledo's 1572 census. Of this number, 4,500 men worked underground in the Cerro Rico in rotation.\"; \"Mine work after 1572 was continuous: day and night.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one historian's figures from Toledo's census. They count men allotted, not men in the mountain (D1)."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Lane.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 71"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C03",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Lane writes that *mita* work 'was not unpaid. It was not permanent. It was not slavery. Yet it was coerced and vastly undercompensated'. Barragán adds that calling *mitayos* 'unpaid' is 'misleading': Toledo set their wages, and was proud of them, and the owners complained. In the last years of the sixteenth century, she writes, prices rose and wages 'became insufficient'.",
+      "temporal": {
+        "precision": "year",
+        "label": "1596 · year"
+      },
+      "notes": "Quote: LN p. 72, \"Mita work was not unpaid. It was not permanent. It was not slavery. Yet it was coerced and vastly undercompensated, and it severely disrupted native Andean subsistence patterns.\"; BR p. 202, \"The common identification of mitayos as unpaid, in contrast to mingas, is therefore misleading.\"; \"in the last years of the sixteenth century various sources report that prices rose significantly and that wages became insufficient.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: two historians who agree. 'Slavery' is Lane's word for what it was not."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Lane; Barragán.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 72"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 202"
+            },
+            "citation": "Rossana Barragán, \"Working Silver for the World: Mining Labor and Popular Economy in Colonial Potosí\", *Hispanic American Historical Review*, May 2017, 193–222 (pp. 200, 202, 203 on the page image; pp. 201, 204, 205 text layer)",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C04",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "In 1596 the Jesuit Antonio de Ayáns estimated that a *mitayo*'s keep at Potosí cost at least 26 pesos a month, and that wages were 'scarcely 10 pesos a month, assuming they were paid as promised'. His breakdown: a half-bushel of chuño 10 pesos; one alpaca 4; fish, chilis and salt 2; firewood and straw 4; coca 5; chicha 1.",
+      "temporal": {
+        "precision": "year",
+        "label": "1596 · year"
+      },
+      "notes": "Quote: LN p. 72, \"in 1596 the Jesuit Antonio de Ayáns estimated that a Potosí mitayo's subsistence costs totaled at least 26 pesos per month. Wages were scarcely 10 pesos a month, assuming they were paid as promised.\"; \"a half-bushel of chuño, 10 pesos; one alpaca, 4 pesos; fish, chilis, and salt, 2 pesos; firewood and straw, 4 pesos; coca, 5 pesos; chicha, 1 peso; total, 26 pesos.\" Notes: Ayáns, in Vargas Ugarte, *Pareceres*, p. 38.\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one man's estimate, in a historian's English; the original is in the Vargas Ugarte volume, not read for this Story."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Lane.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 72"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C05",
+      "claimClass": "Disputed",
+      "sensitive": false,
+      "wording": "Barragán argues that many *mingas*, the paid workers called 'free', were *mitayos* working in their two rest weeks, so that 'mingas were less free than previously thought'. We see Peter Bakewell's view only through her: she writes that he held *minga* labour was 'voluntarily undertaken'. Lane writes that the free workers were 'usually more skilled than the drafted mitayos', which says what they were like, not whether they were different people.",
+      "temporal": {
+        "precision": "year",
+        "label": "1603 · year"
+      },
+      "notes": "Quote: BR p. 202, \"Bakewell asserted hypothetically that if all the mingas had come from the pool of mitayos, minga labor would have been 'informally obligatory.' However, he firmly believed that minga labor was 'voluntarily undertaken.'\"; \"I propose that an important number of the mingas were in fact recruited from among the mitayos\"; BR p. 203, \"then mingas were less free than previously thought.\"; LN p. 72, \"these free workers were usually more skilled than the drafted mitayos.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Barragán's proposal, with examples she says come from several periods, some later. How many mitayos took paid work in 1603 is not known. Bakewell is not held."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Barragán; Lane.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 202"
+            },
+            "citation": "Rossana Barragán, \"Working Silver for the World: Mining Labor and Popular Economy in Colonial Potosí\", *Hispanic American Historical Review*, May 2017, 193–222 (pp. 200, 202, 203 on the page image; pp. 201, 204, 205 text layer)",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 203"
+            },
+            "citation": "Rossana Barragán, \"Working Silver for the World: Mining Labor and Popular Economy in Colonial Potosí\", *Hispanic American Historical Review*, May 2017, 193–222 (pp. 200, 202, 203 on the page image; pp. 201, 204, 205 text layer)",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 72"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C06",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Toledo set the *mitayo*'s wage in 1574 to 1575 at 3 to 4 reales a day, 2.25 to 3 pesos a week, and *mingas* got 'a bit more than 3'. By 1600 to 1603 *minga* wages seem to have risen to 7 to 9 pesos a week. The anonymous description of 1603 reports paid workers in the mountain at 9 pesos a week and drafted workers at 2.5 pesos a week. (Our translation from the Spanish.)",
+      "temporal": {
+        "precision": "year",
+        "label": "1603 · year"
+      },
+      "notes": "Quote: BR p. 203, \"The daily wage of a mitayo established by Toledo in 1574–1575 was between 3 and 4 reales per day (or 2.25 to 3 pesos per week), while the mingas received a bit more than 3 pesos per week. But mingas' wages seem to have risen to somewhere between 7 and 9 pesos per week in 1600–1603\"; note 26, \"In 1603, the weekly wage of a minga was 72 reales (9 pesos) in the mines and 35 reales (4 pesos) in the refineries\". DS p. 134, \"los mili aventureros, que se alquilan ellos á razón de 9 pesos cada uno cada semana\"; \"los 5 mil indios de mita ordinaria lleva cada uno cada semana 2 1/2 pesos\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: the description reports the figures, and Barragán gives the same ones from Bakewell's book. They probably share a root, but no page says so."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Barragán; the 1603 description.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 203"
+            },
+            "citation": "Rossana Barragán, \"Working Silver for the World: Mining Labor and Popular Economy in Colonial Potosí\", *Hispanic American Historical Review*, May 2017, 193–222 (pp. 200, 202, 203 on the page image; pp. 201, 204, 205 text layer)",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S08",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 134"
+            },
+            "citation": "Descripción de la villa y minas de Potosí, año de 1603 (anonymous), in M. Jiménez de la Espada, ed., *Relaciones geográficas de Indias: Perú*, vol. 2 (Madrid, 1885), pp. 113–136 (pp. 121–124, 129–131, 134, 136 on the page image). A copy by Muñoz, made at Seville on 8 April 1784, which the editor calls \"bastante incorrecta\"; a second copy is collated in the notes.",
+            "form": "Primary document (a report)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C07",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Lane writes that by 1600 Potosí's *mita* workers numbered about 10,000 and over half the mineworkers in town were paid wages. The guild of the mine and mill owners, the *gremio de azogueros*, 'fought bitterly to keep the mita until the very end of the colonial period'.",
+      "temporal": {
+        "precision": "year",
+        "label": "1600 · year"
+      },
+      "notes": "Quote: LN p. 72, \"Already by 1600, Potosí's mita workers numbered about 10,000, and over half the mineworkers in town were receiving wages.\"; \"A growing guild of mining capitalists, the gremio de azogueros, fought bitterly to keep the mita until the very end of the colonial period.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one historian's estimate. It counts the draft as a whole, not the men in the mountain (D1)."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Lane.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 72"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C08",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "The anonymous description of Potosí, dated 1603, counts 'más de 30 mil' Indians in the trades it lists, living with their wives and children, and 'más de otros 30 mil' in other work, in 14 parishes. One of the 14 is for Spaniards; 13 are Indian. Lane gives 'at least 60,000'. Newson gives about 60,000 for 1603. They may both take it from this text. We do not count them as separate confirmations. (Our translation from the Spanish.)",
+      "temporal": {
+        "precision": "year",
+        "label": "1603 · year"
+      },
+      "notes": "Quote: DS p. 122, \"Todos estos indios de la ocupacion de los ministerios dichos son más de 30 mil ... y están avecindados en sus casas, mujeres é hijos á vueltas, con más de otros 30 mil indios que hay en esta villa ocupados en diversos oficios y entretenimientos ... en 14 parroquias que de ellos hay en esta villa.\"; DS p. 123, \"14 parroquias, una de españoles ... Y las 13 parroquias son de indios\"; LN4 p. 94, \"the Imperial Villa was said to be permanent home to at least 60,000 native Andeans living in thirteen parishes\"; NW p. 172, \"in 1603 there were about 60,000 Indians resident in Potosí\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one anonymous describer. The describer's own figures come in sums of lines; Lane's total is the sum."
+      },
+      "independenceNote": "3 Sources cited; lineage as recorded: the 1603 description; Lane; Newson.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S08",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 122"
+            },
+            "citation": "Descripción de la villa y minas de Potosí, año de 1603 (anonymous), in M. Jiménez de la Espada, ed., *Relaciones geográficas de Indias: Perú*, vol. 2 (Madrid, 1885), pp. 113–136 (pp. 121–124, 129–131, 134, 136 on the page image). A copy by Muñoz, made at Seville on 8 April 1784, which the editor calls \"bastante incorrecta\"; a second copy is collated in the notes.",
+            "form": "Primary document (a report)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S08",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 123"
+            },
+            "citation": "Descripción de la villa y minas de Potosí, año de 1603 (anonymous), in M. Jiménez de la Espada, ed., *Relaciones geográficas de Indias: Perú*, vol. 2 (Madrid, 1885), pp. 113–136 (pp. 121–124, 129–131, 134, 136 on the page image). A copy by Muñoz, made at Seville on 8 April 1784, which the editor calls \"bastante incorrecta\"; a second copy is collated in the notes.",
+            "form": "Primary document (a report)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 94"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 172"
+            },
+            "citation": "Linda Newson, \"The Demographic Impact of Colonization\", in *The Cambridge Economic History of Latin America*, vol. 1 (Cambridge University Press, 2006), ch. 5, p. 172 (on the page image)",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C09",
+      "claimClass": "Supported fact",
+      "sensitive": true,
+      "wording": "The anonymous description reports 4,000 Spaniards and 2,000 women, found from the priests' list. It reports 450 Black men and women arriving each year from Brazil at 250 pesos each. Lane gives about 250 a year, and about 5,000 Africans in the town; the description, as printed, does not give that figure. It counts 24 shops 'de ropa de Castilla', clothing from Castile, and 25 shops owned by Indians that sold hats. Lane writes that the Africans who arrived were enslaved. (Our translation from the Spanish.)",
+      "temporal": {
+        "precision": "year",
+        "label": "1603 · year"
+      },
+      "notes": "Quote: DS p. 123, \"Hay 4 mil españoles y 2 mil mugeres, averiguado por la minuta de los curas.\"; DS p. 131, \"Vienen cada año del Brasil 450 negros y negras, que á 250 pesos ensayados, son 92 mill 500 pesos\"; editor's note (f), \"Son 112,500.\"; DS p. 130, \"24 tiendas de ropa de Castilla\"; DS p. 124, \"Hay 25 tiendas de indios que venden sombreros\"; LN4 p. 95, \"About 250 enslaved Africans arrived annually via Buenos Aires and Brazil each year.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: the description's total does not match 450 times 250, and its editor corrects it. It calls the shops 'ropa de Castilla', clothing from Castile. That they also sold Chinese silk is Lane's gloss, from merchants' inventories (p. 96), and is not in the description."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: the 1603 description; Lane.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S08",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 123"
+            },
+            "citation": "Descripción de la villa y minas de Potosí, año de 1603 (anonymous), in M. Jiménez de la Espada, ed., *Relaciones geográficas de Indias: Perú*, vol. 2 (Madrid, 1885), pp. 113–136 (pp. 121–124, 129–131, 134, 136 on the page image). A copy by Muñoz, made at Seville on 8 April 1784, which the editor calls \"bastante incorrecta\"; a second copy is collated in the notes.",
+            "form": "Primary document (a report)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S08",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 131"
+            },
+            "citation": "Descripción de la villa y minas de Potosí, año de 1603 (anonymous), in M. Jiménez de la Espada, ed., *Relaciones geográficas de Indias: Perú*, vol. 2 (Madrid, 1885), pp. 113–136 (pp. 121–124, 129–131, 134, 136 on the page image). A copy by Muñoz, made at Seville on 8 April 1784, which the editor calls \"bastante incorrecta\"; a second copy is collated in the notes.",
+            "form": "Primary document (a report)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S08",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 130"
+            },
+            "citation": "Descripción de la villa y minas de Potosí, año de 1603 (anonymous), in M. Jiménez de la Espada, ed., *Relaciones geográficas de Indias: Perú*, vol. 2 (Madrid, 1885), pp. 113–136 (pp. 121–124, 129–131, 134, 136 on the page image). A copy by Muñoz, made at Seville on 8 April 1784, which the editor calls \"bastante incorrecta\"; a second copy is collated in the notes.",
+            "form": "Primary document (a report)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S08",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 124"
+            },
+            "citation": "Descripción de la villa y minas de Potosí, año de 1603 (anonymous), in M. Jiménez de la Espada, ed., *Relaciones geográficas de Indias: Perú*, vol. 2 (Madrid, 1885), pp. 113–136 (pp. 121–124, 129–131, 134, 136 on the page image). A copy by Muñoz, made at Seville on 8 April 1784, which the editor calls \"bastante incorrecta\"; a second copy is collated in the notes.",
+            "form": "Primary document (a report)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 95"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C10",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Lane writes that the 1603 description was 'evidently commissioned' by Peru's Viceroy Luis de Velasco the Younger, who had been promoted to Lima from Mexico City in 1596, and that reforming the *mita* was one of his aims. 'A string of future viceroys would make the same righteous claim to fame, but to little avail.' The description itself names no commissioner, and none of Lane's notes gives one.",
+      "temporal": {
+        "precision": "year",
+        "label": "1603 · year"
+      },
+      "notes": "Quote: LN4 p. 94, \"The 1603 report was evidently commissioned by Peru's Viceroy Luis de Velasco the Younger. He had been promoted to Lima from Mexico City in 1596, and reforming the Potosí mita was one of his aims. A string of future viceroys would make the same righteous claim to fame, but to little avail.\" DS (whole): no commissioner named.\nCheck: Image p. 94; Read for \"names none\"",
+      "confidence": {
+        "level": "low",
+        "rationale": "low: 'evidently' is Lane's, and no note of his names who commissioned the description. The description itself names no one."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Lane.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Lima and Potosí · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 94"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C11",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Toledo repeatedly asked King Philip II to approve the expanded *mita*; 'the king remained silent'. Toledo consulted theologians, including the archbishop of Lima, and won their blessing, because they believed the checks he set would protect native people. Lane adds that Lima's theologians 'approved of the mita only to reject it on their deathbeds as mortally sinful'; that sentence is his and no source is named on the page.",
+      "temporal": {
+        "precision": "year",
+        "label": "1573 · year"
+      },
+      "notes": "Quote: LN p. 75, \"he repeatedly asked King Philip II to approve of the expanded mita he had devised for Potosí. The king remained silent.\"; \"Toledo consulted theologians including the archbishop of Lima, ultimately winning their blessing, as they believed the checks and controls he had put in place would serve to protect native peoples.\"; LN p. 71, \"Theologians in Lima approved of the mita only to reject it on their deathbeds as mortally sinful.\" Note 13: Bakewell, *Miners*, pp. 74–75.\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: the silence rests on Bakewell, whom we do not hold; the deathbed line is Lane's own."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Lane.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 75"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 71"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C12",
+      "claimClass": "Supported fact",
+      "sensitive": true,
+      "wording": "In 1596 the Jesuit Antonio de Ayáns wrote one of the broadest critiques of the *mita*. He 'focused mostly on the disruptive trek to the mines'. He wrote that regional governors forced *mitayos* and their families to serve in their households and fields, to buy goods they did not want, to pay overcharged taxes, 'and even to serve them sexually in way stations or *tambos*'. He did not ask to end the *mita*, but for law enforcement, and warned the Altiplano would be depopulated.",
+      "temporal": {
+        "precision": "year",
+        "label": "1596 · year"
+      },
+      "notes": "Quote: LN p. 75, \"One of the broadest critiques of the Potosí mita was penned by the Jesuit Antonio de Ayáns in 1596.\"; \"he focused mostly on the disruptive trek to the mines\"; \"and even to serve them sexually in way stations or tambos. Ayáns did not propose abolition of the mita, calling instead for law enforcement to curb its excesses. If these abuses were not remedied, according to Ayáns, the Andean Altiplano would soon be depopulated.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one man's critique through Lane. Lane's note gives Ayáns, *Pareceres*, p. 38 and pp. 112–113 for related quotes; not read."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Lane.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "the road to Potosí · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 75"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C13",
+      "claimClass": "Supported fact",
+      "sensitive": true,
+      "wording": "In 1585 Luis Capoche, a mill owner, wrote to 'Your Excellency' of a collapse in the La Muñiza mine. The royal inspector, Francisco de Oruño, had ordered work stopped until repairs were made. The owner appealed. Two days later the mine fell in on all 28 Indians working the night shift. The owner was jailed and fined 8,000 assayed pesos, shared between the crown's chamber and the widows by their number of children. Capoche wrote that 'we could say it was rather blood than ore'.",
+      "temporal": {
+        "precision": "year",
+        "label": "1585 · year"
+      },
+      "notes": "Quote: LN p. 73, \"such that we could say it was rather blood than ore. And such was the case in the mine they call La Muñiza\"; \"the mine collapsed, catching all twenty-eight Indians underground, the ones sent to work at night\"; \"he was condemned by the Royal Audiencia to a fine of 8,000 assayed pesos, part for the royal chamber and the rest to be distributed among the widows according to the number of children they had.\" Note 9: Capoche, BAE 122, p. 158.\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: an owner's account through Lane; the original is not held."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Lane; Capoche.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 73"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": [
+          {
+            "sourceId": "PT-S06",
+            "stance": "contextualizes",
+            "locator": {
+              "status": "verified",
+              "text": "p. 158"
+            },
+            "citation": "Luis Capoche, *Relación general de la Villa Imperial de Potosí* (1585). Modern edition: Biblioteca de Autores Españoles vol. 122, ed. Lewis Hanke, Madrid, 1959. Reached through Lane only (his nn. 9, 11, 12: pp. 158–159).",
+            "form": "Primary document — manuscript report",
+            "language": "Spanish",
+            "accessLevel": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PT-C14",
+      "claimClass": "Supported fact",
+      "sensitive": true,
+      "wording": "Capoche, 'a direct beneficiary of the mita' in Lane's words, also wrote that 'more than fifty' of the wounded Indians in the hospital died each year, and that officials were pursuing 'more than seventy criminal cases related to Indian deaths'. He called the mountain a 'fierce beast' that 'swallows them alive'. Lane does not date this passage apart from Capoche's report of 1585.",
+      "temporal": {
+        "precision": "year",
+        "label": "1585 · year"
+      },
+      "notes": "Quote: LN p. 74, \"For Capoche, a direct beneficiary of the mita, what Toledo had created was not a 'great machine' but rather a 'fierce beast,' thirsty for Indian blood\"; \"the hospital is full of wounded Indians, and more than fifty of them die each year, and this fierce beast swallows them alive. And at this moment, between the tribunals of the judge of native affairs and the mine magistrate, they are pursuing more than seventy criminal cases related to Indian deaths.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: an owner's count of hospital deaths. D3: it is not a count of all deaths."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Lane; Capoche.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 74"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": [
+          {
+            "sourceId": "PT-S06",
+            "stance": "contextualizes",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 158–159"
+            },
+            "citation": "Luis Capoche, *Relación general de la Villa Imperial de Potosí* (1585). Modern edition: Biblioteca de Autores Españoles vol. 122, ed. Lewis Hanke, Madrid, 1959. Reached through Lane only (his nn. 9, 11, 12: pp. 158–159).",
+            "form": "Primary document — manuscript report",
+            "language": "Spanish",
+            "accessLevel": "unverified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PT-C15",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "The Hieronymite friar Diego de Ocaña lived in Potosí for nearly fifteen months around 1600. He was a Spaniard visiting to beg alms. In his memoir he called the mountain 'a portrait of hell to enter inside'. Lane says he 'did not write a formal appeal'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "about 1600 · approximate"
+      },
+      "notes": "Quote: LN p. 77, \"the Hieronymite friar Diego de Ocaña, who lived in Potosí for nearly fifteen months around the year 1600. Ocaña did not write a formal appeal\"; \"It is a portrait of hell to enter inside\". Note 18: Ocaña, *Viaje por el Nuevo Mundo de Guadalupe a Potosí, 1599-1605*, ed. López de Mariscal and Madroñal (2010), pp. 257–258.\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Lane's translation of a visitor's memoir."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Lane.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 77"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C16",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "In 1603 Alfonso Mesía Venegas, a Jesuit priest, wrote a memorial for Viceroy Luis de Velasco on the cédula of 1601, asking what obligation the viceroy had to carry it out and what he could leave undone with a good conscience. The memorial has no date of its own. 1603 is the editor's heading. The copy printed is addressed to Rodrigo de Aguiar y Acuña, of the Council of the Indies, and the editor dates that copy to 1607. Lane writes of it as a letter. (Our translation from the Spanish.)",
+      "temporal": {
+        "precision": "year",
+        "label": "1603 · year"
+      },
+      "notes": "Quote: MM p. 10, \"MEMORIAL del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios. 1603.\"; \"se pregunta qué obligación tiene el Señor Virrey á su cumplimiento, y qué es lo que de dicha cédula se podrá cumplir ó dejar de cumplir con buena conciencia\"; MM p. 31, \"Para el Señor D. Rodrigo de Aguiar y Acuña, del Consejo del Rey, Nuestro Señor, y su oidor en el de Indias.\"; ED p. 23, \"el que dió al mismo D. Luis de Velasco el P. Alonso Messia Venegas, en 1603 y, más tarde, á D. Rodrigo de Aguiar y Acuña, del Consejo de S.M. en Madrid, en 1607\"; ZG p. 378, \"el jesuita Alfonso Mesía Venegas en su memorial al virrey Luis de Velasco (1596-1604)\"; LN p. 75, \"In 1603, Padre Alonso Mesía Venegas echoed Ayáns in a letter to Viceroy Luis de Velasco\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: the memorial is held and imaged, but its date is the editor's and the printed text is the later copy. The place of writing is not given; Lane's 'eyewitness' (p. 76) says where he saw things, not where he wrote. Jesuit: Zagalsky, with Lane's and the editor's implications as support."
+      },
+      "independenceNote": "4 Sources cited; lineage as recorded: Mesía Venegas; Vargas Ugarte; Zagalsky (2014); Lane.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 10"
+            },
+            "citation": "Alonso Mesía Venegas, \"Memorial del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios\", 1603 (the editor's date; the copy printed is addressed to Rodrigo de Aguiar y Acuña and dated 1607 by the editor), in Rubén Vargas Ugarte, \"Pareceres jurídicos en asuntos de Indias (Conclusión)\", *Derecho* (PUCP) 12 (1952), pp. 10–31, and the Jesuit paper of 1610 printed in the same volume, pp. 39–43 (on the page image). DOI 10.18800/derechopucp.195201.001. CC BY 4.0 per Crossref. Also in the Lima book of 1951 (about pp. 112–113 for the headman, by the journal's 84-page gap); earlier printed, with many errors, in Lorente, *Relaciones de los Virreyes*, vol. 2; and, per Zagalsky, in Torres de Mendoza, ed., 1866, vol. 6, pp. 118–165.",
+            "form": "Primary document (a memorial)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 31"
+            },
+            "citation": "Alonso Mesía Venegas, \"Memorial del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios\", 1603 (the editor's date; the copy printed is addressed to Rodrigo de Aguiar y Acuña and dated 1607 by the editor), in Rubén Vargas Ugarte, \"Pareceres jurídicos en asuntos de Indias (Conclusión)\", *Derecho* (PUCP) 12 (1952), pp. 10–31, and the Jesuit paper of 1610 printed in the same volume, pp. 39–43 (on the page image). DOI 10.18800/derechopucp.195201.001. CC BY 4.0 per Crossref. Also in the Lima book of 1951 (about pp. 112–113 for the headman, by the journal's 84-page gap); earlier printed, with many errors, in Lorente, *Relaciones de los Virreyes*, vol. 2; and, per Zagalsky, in Torres de Mendoza, ed., 1866, vol. 6, pp. 118–165.",
+            "form": "Primary document (a memorial)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S09",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 23"
+            },
+            "citation": "Rubén Vargas Ugarte, introduction to \"Pareceres jurídicos en asuntos de Indias\", *Derecho* (PUCP) 11 (1951), pp. 7, 23–24 (on the page image). DOI 10.18800/derechopucp.195101.001. CC BY 4.0 per Crossref.",
+            "form": "Scholarship (an editor's introduction)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S10",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 378"
+            },
+            "citation": "Paula C. Zagalsky, \"La mita de Potosí: una imposición colonial invariable en un contexto de múltiples transformaciones (siglos XVI-XVII; Charcas, virreinato del Perú)\", *Chungará* 46, no. 3 (2014), 375–395 (pp. 375, 378, 388, 389 on the page image). DOI 10.4067/s0717-73562014000300005.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 75"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C17",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Mesía Venegas also proposed a grain market (*alhóndiga*) at Potosí, 'like those in Seville and populous cities of Spain', stocked from the tribute in kind of Omasuyo, Pacajes, Chucuito and Paria, and sold at a moderate price so that the Indians could be fed and clothed cheaply. He advised the viceroy to take opinions in writing and send them to the Audiencia of Charcas, to be dealt with there with practical, expert people. Lane writes that the priest's suggestions 'were ignored', in the paragraph about the granary. The memorial's own closing note says the viceroy acted on many of its points and does not name them. We do not know which. (Our translation from the Spanish.)",
+      "temporal": {
+        "precision": "year",
+        "label": "1603 · year"
+      },
+      "notes": "Quote: MM p. 25, \"una alhóndiga (1) en Potosí, como las hay en Sevilla y ciudades populosas de España, y son necesarias donde hay falta de comida. Esta alhóndiga se podría poner de las Provincias de Omasuyo, Pacajes, Chucuito y Paria de todos los tributos que pagan á S.M., no arrendándolos de aquí adelante, sino cobrándolos en especie\"; \"se podría dar en un precio moderado\"; editor's note (1), \"Mercado de cereales\"; \"los remitiese á la Audiencia de los Charcas, para que allá se trate con personas prácticas y expertas de la tierra\"; LN p. 76, \"he offered various fixes, proposing construction of a granary in Potosí specifically for Andean mineworkers. The priest's suggestions were ignored.\"; MM p. 31, \"S.E. acudió con gran celo y cristiandad al remedio de muchas de las cosas que se notan en él\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Lane's 'ignored' follows the granary. The memorial's own closing note says the viceroy took up many of its points and does not name them, so the Claim does not say the whole memorial was ignored. Lane's 'specifically for mineworkers' is narrower than the memorial's market for food and cloth."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Mesía Venegas; Lane.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 25"
+            },
+            "citation": "Alonso Mesía Venegas, \"Memorial del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios\", 1603 (the editor's date; the copy printed is addressed to Rodrigo de Aguiar y Acuña and dated 1607 by the editor), in Rubén Vargas Ugarte, \"Pareceres jurídicos en asuntos de Indias (Conclusión)\", *Derecho* (PUCP) 12 (1952), pp. 10–31, and the Jesuit paper of 1610 printed in the same volume, pp. 39–43 (on the page image). DOI 10.18800/derechopucp.195201.001. CC BY 4.0 per Crossref. Also in the Lima book of 1951 (about pp. 112–113 for the headman, by the journal's 84-page gap); earlier printed, with many errors, in Lorente, *Relaciones de los Virreyes*, vol. 2; and, per Zagalsky, in Torres de Mendoza, ed., 1866, vol. 6, pp. 118–165.",
+            "form": "Primary document (a memorial)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 76"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 31"
+            },
+            "citation": "Alonso Mesía Venegas, \"Memorial del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios\", 1603 (the editor's date; the copy printed is addressed to Rodrigo de Aguiar y Acuña and dated 1607 by the editor), in Rubén Vargas Ugarte, \"Pareceres jurídicos en asuntos de Indias (Conclusión)\", *Derecho* (PUCP) 12 (1952), pp. 10–31, and the Jesuit paper of 1610 printed in the same volume, pp. 39–43 (on the page image). DOI 10.18800/derechopucp.195201.001. CC BY 4.0 per Crossref. Also in the Lima book of 1951 (about pp. 112–113 for the headman, by the journal's 84-page gap); earlier printed, with many errors, in Lorente, *Relaciones de los Virreyes*, vol. 2; and, per Zagalsky, in Torres de Mendoza, ed., 1866, vol. 6, pp. 118–165.",
+            "form": "Primary document (a memorial)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C18",
+      "claimClass": "Supported fact",
+      "sensitive": true,
+      "wording": "In his memorial Mesía Venegas wrote that it was certain a headman had come in 1601 to the cell of a Jesuit father and, weeping, said: 'Father, I am obliged to deliver 31 Indians, and for six months I have been short 16 of them, and each week I have paid 126 pesos to hire them, and for this I have sold a mule I had, my llamas and my clothes, and I have looked for silver on loan, raising a levy among my Indians; and having no remedy to deliver the Indians, last week I pawned a daughter I have to a Spaniard, so that he would lend me the 64 pesos I was short, and next week I do not know what to do, except to hang myself.' The mine lords made headmen hire the missing men at their own cost, 9 pesos a week each, the memorial says. Lane gives the same words in his English and writes 'to a Jesuit (perhaps himself)'; the memorial does not say the father was the writer. Zagalsky also retells it, from the same edition, and does not make it a second witness. (Our translation from the Spanish.)",
+      "temporal": {
+        "precision": "year",
+        "label": "1601 · year"
+      },
+      "notes": "Quote: MM p. 28, \"Pues es certísimo que vino un cacique el año 601 á la celda de un Padre de la Compañía, y llorando con grande sentimiento, le dijo: Padre, yo estoy obligado á entregar 31 indios, y destos há seis meses que me faltan 16, y cada semana los he enterado y pagado 126 pesos en alquilarlos, y para esto he vendido una mula que tenía, mis carneros y mis vestidos que tenía, y he buscado plata prestada, echando derrama entre mis indios; y no teniendo remedio para entregar los indios, la semana pasada empeñé una hija que tengo, á un español, porque me prestase 64 pesos que me faltaban, y la semana que viene, no sé que hacerme, sino ahorcarme\"; \"á cada indio que alquilan cada semana\" with the editor's note \"En blanco en el original. Debe decir nueve pesos.\"; LN p. 76, \"Father, I am obliged to bring in thirty-one Indians ... I do not know what to do except to hang myself.\"; ZG p. 388, \"el relato extremo del jesuita Mesía Venegas sobre un cacique\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: the words are the memorialist's report of a headman's, which he says are certain. Lane gives the same passage. The nine pesos are the editor's reading of a gap in the manuscript."
+      },
+      "independenceNote": "3 Sources cited; lineage as recorded: Mesía Venegas; Lane; Zagalsky (2014).",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "a Jesuit father's cell · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 28"
+            },
+            "citation": "Alonso Mesía Venegas, \"Memorial del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios\", 1603 (the editor's date; the copy printed is addressed to Rodrigo de Aguiar y Acuña and dated 1607 by the editor), in Rubén Vargas Ugarte, \"Pareceres jurídicos en asuntos de Indias (Conclusión)\", *Derecho* (PUCP) 12 (1952), pp. 10–31, and the Jesuit paper of 1610 printed in the same volume, pp. 39–43 (on the page image). DOI 10.18800/derechopucp.195201.001. CC BY 4.0 per Crossref. Also in the Lima book of 1951 (about pp. 112–113 for the headman, by the journal's 84-page gap); earlier printed, with many errors, in Lorente, *Relaciones de los Virreyes*, vol. 2; and, per Zagalsky, in Torres de Mendoza, ed., 1866, vol. 6, pp. 118–165.",
+            "form": "Primary document (a memorial)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 76"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S10",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 388"
+            },
+            "citation": "Paula C. Zagalsky, \"La mita de Potosí: una imposición colonial invariable en un contexto de múltiples transformaciones (siglos XVI-XVII; Charcas, virreinato del Perú)\", *Chungará* 46, no. 3 (2014), 375–395 (pp. 375, 378, 388, 389 on the page image). DOI 10.4067/s0717-73562014000300005.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C19",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Mesía Venegas, whom Lane calls 'an eyewitness who had spent considerable time in Potosí', wrote that the work in the mines is 'tremendous', that when the mines hit water the Indians are made to work in it, and that a man might climb 'twenty statures [33.5 m or 110 ft.], clinging to a rope with no place to stop and catch his breath'. He wanted inspectors who were 'unattached men, workers who understand the mountain and go about like snakes all day'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "about 1603 · approximate"
+      },
+      "notes": "Quote: LN p. 76, \"he was an eyewitness who had spent considerable time in Potosí\"; \"unattached men, workers who understand the mountain and go about like snakes all day.\"; \"when the mines hit water they make them work in the midst of it ... an Indian has climbed twenty statures [33.5 m or 110 ft.], clinging to a rope with no place to stop and catch his breath\". MM p. 30, \"que suba un indio veinte estados, trabado á una guasca y asido de ella\"; \"hombres sueltos, trabajadores y que entiendan el cerro y anden como culebras todo el día\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Lane's English matches the Spanish."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Lane; Mesía Venegas.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 76"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 30"
+            },
+            "citation": "Alonso Mesía Venegas, \"Memorial del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios\", 1603 (the editor's date; the copy printed is addressed to Rodrigo de Aguiar y Acuña and dated 1607 by the editor), in Rubén Vargas Ugarte, \"Pareceres jurídicos en asuntos de Indias (Conclusión)\", *Derecho* (PUCP) 12 (1952), pp. 10–31, and the Jesuit paper of 1610 printed in the same volume, pp. 39–43 (on the page image). DOI 10.18800/derechopucp.195201.001. CC BY 4.0 per Crossref. Also in the Lima book of 1951 (about pp. 112–113 for the headman, by the journal's 84-page gap); earlier printed, with many errors, in Lorente, *Relaciones de los Virreyes*, vol. 2; and, per Zagalsky, in Torres de Mendoza, ed., 1866, vol. 6, pp. 118–165.",
+            "form": "Primary document (a memorial)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C20",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Mesía Venegas 'remained a priest'. He wrote that on a feast day he saw three public drinking parties in Potosí, and that 'in their former idolatry they could not have occupied themselves in this exercise with greater security and devotion'. He asked that constables pour out all the chicha and that caciques who allowed it get six days in jail the first time and twelve the second. (Our translation from the Spanish where the words are the memorial's.)",
+      "temporal": {
+        "precision": "approximate",
+        "label": "about 1603 · approximate"
+      },
+      "notes": "Quote: LN p. 76, \"As sympathetic as he was to the plight of native Andean mitayos, Mesía Venegas remained a priest.\"; \"such that in their former idolatry they could not have occupied themselves in this exercise with greater security and devotion.\" MM p. 30, \"En Potosí, estando yo un día de fiesta, por las calles forzosas que pasan para ir al colegio, antes de anochecer, ví tres borracheras públicas ... que cuando estaban los indios en sus idolatrías no podían ocuparse en este ejercicio con más seguridad y devoción\"; \"á los caciques que lo permitieren, den seis días de cárcel por la primera vez, y por la segunda doce\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Lane's English matches the Spanish. It is here because it shows the limits of this critic."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Lane; Mesía Venegas.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 76"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 30"
+            },
+            "citation": "Alonso Mesía Venegas, \"Memorial del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios\", 1603 (the editor's date; the copy printed is addressed to Rodrigo de Aguiar y Acuña and dated 1607 by the editor), in Rubén Vargas Ugarte, \"Pareceres jurídicos en asuntos de Indias (Conclusión)\", *Derecho* (PUCP) 12 (1952), pp. 10–31, and the Jesuit paper of 1610 printed in the same volume, pp. 39–43 (on the page image). DOI 10.18800/derechopucp.195201.001. CC BY 4.0 per Crossref. Also in the Lima book of 1951 (about pp. 112–113 for the headman, by the journal's 84-page gap); earlier printed, with many errors, in Lorente, *Relaciones de los Virreyes*, vol. 2; and, per Zagalsky, in Torres de Mendoza, ed., 1866, vol. 6, pp. 118–165.",
+            "form": "Primary document (a memorial)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C21",
+      "claimClass": "Supported fact",
+      "sensitive": true,
+      "wording": "Caciques and *kurakas* were the middlemen: they rounded up and counted workers and made sure each district's quota was filled. Toledo named five *capitanes de la mita*. Some became 'powerful and rich', and notary records show several bought enslaved Africans as pages and cooks. Juan Colque Guarache's petition of 1576 joined Potosí's *mita* duties to his Inca ties. Diego Chambilla, paramount chief of Pomata, was 'a highly educated native noble' with contracts with dozens of headmen and Spanish merchants.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1572 to 1610 · approximate"
+      },
+      "notes": "Quote: LN p. 71, \"caciques and kurakas served as middlemen, rounding up and counting workers, making certain each district's quotas were filled and turned over to Spanish magistrates. Toledo named five such capitanes de la mita.\"; LN p. 78, \"some indigenous mita captains became powerful and rich. Notary records show that several such native lords purchased enslaved Africans to serve as personal pages and cooks.\"; LN pp. 78 to 79, \"Juan Colque Guarache, whose 1576 petition to the crown blended fulfilling Potosí's mita obligations with ancient links to Inca nobility\"; \"Chambilla, paramount chief of the Pomata district, was a highly educated native noble\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Lane's account; the petition itself is in Abercrombie and in a Bolivian edition (his notes 24 and 25), not held."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Lane.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 71"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 78"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 78 to 79"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C22",
+      "claimClass": "Supported fact",
+      "sensitive": true,
+      "wording": "About 2,200 workers a year went from Chucuito to the Cerro Rico around 1600, on a 500-kilometre walk that took nearly two months, with their wives and children. A report, undated in Lane, said it saw about 7,000 people with over 30,000 animals. It said only 2,000 returned, and of the other 5,000 'some die and others stay in Potosí or the nearby valleys because they have no cattle for the return journey'. The writer does not say how many died.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "about 1600 · approximate"
+      },
+      "notes": "Quote: LN p. 78, \"About 2,200 workers were sent to the Cerro Rico yearly around 1600, and they made the 500-kilometer (300-mile) trek with their wives and children. It took them nearly two months.\"; \"there must be 7,000 souls. Each Indian takes at least eight or ten llamas\"; \"only 2,000 of the total number of migrants returned: 'of the other five thousand some die and others stay in Potosí or the nearby valleys because they have no cattle for the return journey.'\" Notes 21 to 23: N. D. Cook, *Demographic Collapse* (1981), pp. 242–243, 245.\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: the wording stays inside Lane's page and keeps both outcomes in one sentence. Its source, Cook's book, is not among ours. It counts who did not come back, in a group that included families. It is not a count of the dead."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Lane.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Chucuito to Potosí · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 78"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C23",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Mangan writes that the city's economy needed more workers than the *mita* could provide, so Potosí 'welcomed many nonmitayo Indians and mestizos with wage labor opportunities', and that by the early seventeenth century 'thousands of indigenous residents in the *rancherías* were not mitayos'. Neither Mangan nor Lane says whether these were the people a registry would have named.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "about 1600 · approximate"
+      },
+      "notes": "Quote: MG p. 40, \"The city's emerging economy needed more workers than the mita could provide, and Potosí welcomed many nonmitayo Indians and mestizos with wage labor opportunities.\"; MG p. 43, \"so that by the early seventeenth century thousands of indigenous residents in the rancherías were not mitayos.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one historian's reading."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Mangan.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 40"
+            },
+            "citation": "Jane E. Mangan, *Trading Roles: Gender, Ethnicity, and the Urban Economy in Colonial Potosí* (Duke University Press, 2005), ch. 1, \"The Largest Population and the Most Commerce\", pp. 40, 43 (on the page image)",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 43"
+            },
+            "citation": "Jane E. Mangan, *Trading Roles: Gender, Ethnicity, and the Urban Economy in Colonial Potosí* (Duke University Press, 2005), ch. 1, \"The Largest Population and the Most Commerce\", pp. 40, 43 (on the page image)",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C24",
+      "claimClass": "Supported fact",
+      "sensitive": true,
+      "wording": "Lane writes that mill work was 'nearly as hazardous as working in a mine': 'daily exposure to clouds of silica dust and toxic substances like mercury, lead, and zinc, as well as bone-crushing machinery'. Newson, in a survey of all Spanish America, writes that Potosí workers underground faced dangerous gases and poorly built ladders, that 'several hundred died in accidents each year', and that people in the processing of silver ores 'often suffered from mercury poisoning'. She adds that most researchers think the larger demographic harm came from the disruption of Indian communities. We keep the two writers' counts apart (D3).",
+      "temporal": {
+        "precision": "century",
+        "label": "16th c. · century"
+      },
+      "notes": "Quote: LN p. 79, \"Daily exposure to clouds of silica dust and toxic substances like mercury, lead, and zinc, as well as bone-crushing machinery, was known to be nearly as hazardous as working in a mine.\"; NW p. 172, \"Several hundred died in accidents each year and many more became ill with respiratory infections, such as tuberculosis and pneumonia. Those working at Huancavelica and in the processing of silver ores often suffered from mercury poisoning.\"; \"most researchers agree that the demographic impact of mining derived more from the disruption it caused to Indian communities\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Newson gives no source on the page for the Potosí lines."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Lane; Newson.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 79"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 172"
+            },
+            "citation": "Linda Newson, \"The Demographic Impact of Colonization\", in *The Cambridge Economic History of Latin America*, vol. 1 (Cambridge University Press, 2006), ch. 5, p. 172 (on the page image)",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C25",
+      "claimClass": "Disputed",
+      "sensitive": false,
+      "wording": "The figures for the Indians at Potosí near 1603 do not agree, and they count different things. Each is given with its owner and what it counts. None is chosen here. See the rows below.",
+      "temporal": {
+        "precision": "year",
+        "label": "1603 · year"
+      },
+      "notes": "Quote: MM p. 22, \"más de cincuenta mil indios, sin los entrantes y salientes\" (the 'others' who propose the registry, 1603); MM p. 22, \"cincuenta mil indios por todos, que es el mayor número que puede haber\" (the objectors' ceiling); MM p. 23, \"ochenta mil indios arriba\" (some who say more); DS p. 122, \"más de 30 mil\" plus \"más de otros 30 mil\" (the description, 1603, Indians in listed and other trades); DS p. 129, \"pasan de 120 mill almas\" (the description, quoted with no scope: it stands in a passage on maize, and the second copy reads 130); LN p. 78, about 50,000 at Toledo's arrival in 1572 and some 76,000 by 1611 (Lane, Indian parishes); MG p. 40, \"perhaps as many as 120,000 during the 1570s ... an estimated 160,000 by the turn of the century\" (Mangan, all residents); MG p. 43, a 1611 census of 160,000 including 76,000 Indians; ZG p. 389, \"hacia 1610 tenía 160 mil habitantes de los cuales el 80% era indígena\"; NW p. 172, about 60,000 Indians resident in 1603, about 19,000 \"employed directly in mining\" (Newson's words, with no gloss and no source on her page).\nCheck: Image",
+      "confidence": {
+        "level": "low",
+        "rationale": "low: the figures count different things, and some may not be independent: Lane's and Newson's 60,000 may come from the description. Zagalsky's 80 per cent does not match Mangan's and Lane's 76,000 of 160,000, which is under half. The 19,000 is Newson's, and we do not say what it counts."
+      },
+      "independenceNote": "6 Sources cited; lineage as recorded: Mesía Venegas; the 1603 description; Lane; Mangan; Zagalsky (2014); Newson.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 22"
+            },
+            "citation": "Alonso Mesía Venegas, \"Memorial del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios\", 1603 (the editor's date; the copy printed is addressed to Rodrigo de Aguiar y Acuña and dated 1607 by the editor), in Rubén Vargas Ugarte, \"Pareceres jurídicos en asuntos de Indias (Conclusión)\", *Derecho* (PUCP) 12 (1952), pp. 10–31, and the Jesuit paper of 1610 printed in the same volume, pp. 39–43 (on the page image). DOI 10.18800/derechopucp.195201.001. CC BY 4.0 per Crossref. Also in the Lima book of 1951 (about pp. 112–113 for the headman, by the journal's 84-page gap); earlier printed, with many errors, in Lorente, *Relaciones de los Virreyes*, vol. 2; and, per Zagalsky, in Torres de Mendoza, ed., 1866, vol. 6, pp. 118–165.",
+            "form": "Primary document (a memorial)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 22"
+            },
+            "citation": "Alonso Mesía Venegas, \"Memorial del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios\", 1603 (the editor's date; the copy printed is addressed to Rodrigo de Aguiar y Acuña and dated 1607 by the editor), in Rubén Vargas Ugarte, \"Pareceres jurídicos en asuntos de Indias (Conclusión)\", *Derecho* (PUCP) 12 (1952), pp. 10–31, and the Jesuit paper of 1610 printed in the same volume, pp. 39–43 (on the page image). DOI 10.18800/derechopucp.195201.001. CC BY 4.0 per Crossref. Also in the Lima book of 1951 (about pp. 112–113 for the headman, by the journal's 84-page gap); earlier printed, with many errors, in Lorente, *Relaciones de los Virreyes*, vol. 2; and, per Zagalsky, in Torres de Mendoza, ed., 1866, vol. 6, pp. 118–165.",
+            "form": "Primary document (a memorial)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 23"
+            },
+            "citation": "Alonso Mesía Venegas, \"Memorial del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios\", 1603 (the editor's date; the copy printed is addressed to Rodrigo de Aguiar y Acuña and dated 1607 by the editor), in Rubén Vargas Ugarte, \"Pareceres jurídicos en asuntos de Indias (Conclusión)\", *Derecho* (PUCP) 12 (1952), pp. 10–31, and the Jesuit paper of 1610 printed in the same volume, pp. 39–43 (on the page image). DOI 10.18800/derechopucp.195201.001. CC BY 4.0 per Crossref. Also in the Lima book of 1951 (about pp. 112–113 for the headman, by the journal's 84-page gap); earlier printed, with many errors, in Lorente, *Relaciones de los Virreyes*, vol. 2; and, per Zagalsky, in Torres de Mendoza, ed., 1866, vol. 6, pp. 118–165.",
+            "form": "Primary document (a memorial)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S08",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 122"
+            },
+            "citation": "Descripción de la villa y minas de Potosí, año de 1603 (anonymous), in M. Jiménez de la Espada, ed., *Relaciones geográficas de Indias: Perú*, vol. 2 (Madrid, 1885), pp. 113–136 (pp. 121–124, 129–131, 134, 136 on the page image). A copy by Muñoz, made at Seville on 8 April 1784, which the editor calls \"bastante incorrecta\"; a second copy is collated in the notes.",
+            "form": "Primary document (a report)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S08",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 129"
+            },
+            "citation": "Descripción de la villa y minas de Potosí, año de 1603 (anonymous), in M. Jiménez de la Espada, ed., *Relaciones geográficas de Indias: Perú*, vol. 2 (Madrid, 1885), pp. 113–136 (pp. 121–124, 129–131, 134, 136 on the page image). A copy by Muñoz, made at Seville on 8 April 1784, which the editor calls \"bastante incorrecta\"; a second copy is collated in the notes.",
+            "form": "Primary document (a report)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 78"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 40"
+            },
+            "citation": "Jane E. Mangan, *Trading Roles: Gender, Ethnicity, and the Urban Economy in Colonial Potosí* (Duke University Press, 2005), ch. 1, \"The Largest Population and the Most Commerce\", pp. 40, 43 (on the page image)",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 43"
+            },
+            "citation": "Jane E. Mangan, *Trading Roles: Gender, Ethnicity, and the Urban Economy in Colonial Potosí* (Duke University Press, 2005), ch. 1, \"The Largest Population and the Most Commerce\", pp. 40, 43 (on the page image)",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S10",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 389"
+            },
+            "citation": "Paula C. Zagalsky, \"La mita de Potosí: una imposición colonial invariable en un contexto de múltiples transformaciones (siglos XVI-XVII; Charcas, virreinato del Perú)\", *Chungará* 46, no. 3 (2014), 375–395 (pp. 375, 378, 388, 389 on the page image). DOI 10.4067/s0717-73562014000300005.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 172"
+            },
+            "citation": "Linda Newson, \"The Demographic Impact of Colonization\", in *The Cambridge Economic History of Latin America*, vol. 1 (Cambridge University Press, 2006), ch. 5, p. 172 (on the page image)",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C26",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "**From at least 1610.** The *mita*'s third period began: the draft turned into a payment in cash. Barragán puts the root in the falling population of the communities that served, 'fundamentally' from disease, but also from Indians leaving to avoid the *mita*. For 1608 Cole estimated 20 per cent of the annual draft was delivered in money; for 1615 other estimates say 50 to 56 per cent of those drafted went and 25 per cent paid to defer.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "from 1610 · approximate"
+      },
+      "notes": "Quote: BR p. 200, \"The third period was defined by the commutation of the corvée into a payment in cash from at least 1610\"; BR p. 203, \"This decrease was due fundamentally to indigenous mortality from disease but also to the widespread phenomenon of Indians deserting their communities to avoid mita service.\"; BR p. 204, \"For 1608, Cole estimated that 20 percent of the annual draft was delivered in money ... for 1615, 50 to 56 percent of the workers drafted would go to Potosí while 25 percent had their service deferred through payment.\"\nCheck: Image pp. 200, 203; Read p. 204",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Barragán's account, with the 1608 and 1615 figures from Cole and others."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Barragán.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 200"
+            },
+            "citation": "Rossana Barragán, \"Working Silver for the World: Mining Labor and Popular Economy in Colonial Potosí\", *Hispanic American Historical Review*, May 2017, 193–222 (pp. 200, 202, 203 on the page image; pp. 201, 204, 205 text layer)",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 203"
+            },
+            "citation": "Rossana Barragán, \"Working Silver for the World: Mining Labor and Popular Economy in Colonial Potosí\", *Hispanic American Historical Review*, May 2017, 193–222 (pp. 200, 202, 203 on the page image; pp. 201, 204, 205 text layer)",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S02",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 204"
+            },
+            "citation": "Rossana Barragán, \"Working Silver for the World: Mining Labor and Popular Economy in Colonial Potosí\", *Hispanic American Historical Review*, May 2017, 193–222 (pp. 200, 202, 203 on the page image; pp. 201, 204, 205 text layer)",
+            "form": "Scholarship (journal article)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C27",
+      "claimClass": "Disputed",
+      "sensitive": false,
+      "wording": "**1610.** Several Jesuits at the Potosí college, with several mine and mill owners, gave an opinion on *mita* reform, at a meeting the viceroy had asked the president of the Audiencia of Charcas to call. Their paper says that settling 25,000 or 37,000 Indians near Potosí by order, 'quieran ó no quieran' (willing or not), is to be refused, and that tying free men to the mines for life would be like making them 'esclavos perpetuos' (perpetual slaves). It proposes instead that the Indians be asked, and that those who 'with their own will and free consent' stay settle at Potosí, in three groups of 12,500, each man working four months in three years, with no tribute for the four months and half of it for the rest. Lane writes that this was 'the same plan put forth by Mesía Venegas' and that 'forced labor for the mine and mill owners would not disappear, it would simply be more concentrated.' That last judgement is his. The Fathers' paper and its editor describe a plan of free choice. (Our translation from the Spanish.)",
+      "temporal": {
+        "precision": "year",
+        "label": "1610 · year"
+      },
+      "notes": "Quote: Pareceres 1610 (journal p. 41), \"El poblar en Potosí ó cerca lo primero lo puede hacer el Virrey, diciendo que conviene esto y que para ello se tomen 25 ó 37 mil indios ... y quieran ó no quieran, se haga esta población ... de ninguna manera se haga ni se trate della\"; p. 41, \"se les tome su parecer y con su voluntad y libre consentimiento queriéndose quedar aquí y poblarse aquí en Potosí\"; pp. 39 to 40, \"parece que es hacellos esclavos perpetuos\"; p. 42, \"agora bienen aquí cada año, de la mita grande que llamamos, 12,500 indios, había de poblar aquí tres mitas grandes que son 37,500 indios y assi les cabría á cada indio el travajar 4 meses en el cerro en 3 años\"; \"por el tiempo de los cuatro meses que trabajare en el cerro no pagará ninguna tasa\"; \"no pagará más de la mitad de la tasa\"; ED p. 24, \"pero en cambio juzgan hacedero que se favorezca el avecindamiento de indios voluntarios\"; LN p. 77, \"the same plan put forth by Mesía Venegas ... Forced labor for the mine and mill owners would not disappear, it would simply be more concentrated.\"; BZ Aguilar p. 190, note 60 (the meeting, the rector).\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: Lane's reading set against the Fathers' own paper, which says they refused settling by order and asked for free consent. The Claim gives both. The meeting itself is told by two historians."
+      },
+      "independenceNote": "4 Sources cited; lineage as recorded: Mesía Venegas; Vargas Ugarte; Lane; Aguilar.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 41"
+            },
+            "citation": "Alonso Mesía Venegas, \"Memorial del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios\", 1603 (the editor's date; the copy printed is addressed to Rodrigo de Aguiar y Acuña and dated 1607 by the editor), in Rubén Vargas Ugarte, \"Pareceres jurídicos en asuntos de Indias (Conclusión)\", *Derecho* (PUCP) 12 (1952), pp. 10–31, and the Jesuit paper of 1610 printed in the same volume, pp. 39–43 (on the page image). DOI 10.18800/derechopucp.195201.001. CC BY 4.0 per Crossref. Also in the Lima book of 1951 (about pp. 112–113 for the headman, by the journal's 84-page gap); earlier printed, with many errors, in Lorente, *Relaciones de los Virreyes*, vol. 2; and, per Zagalsky, in Torres de Mendoza, ed., 1866, vol. 6, pp. 118–165.",
+            "form": "Primary document (a memorial)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 41"
+            },
+            "citation": "Alonso Mesía Venegas, \"Memorial del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios\", 1603 (the editor's date; the copy printed is addressed to Rodrigo de Aguiar y Acuña and dated 1607 by the editor), in Rubén Vargas Ugarte, \"Pareceres jurídicos en asuntos de Indias (Conclusión)\", *Derecho* (PUCP) 12 (1952), pp. 10–31, and the Jesuit paper of 1610 printed in the same volume, pp. 39–43 (on the page image). DOI 10.18800/derechopucp.195201.001. CC BY 4.0 per Crossref. Also in the Lima book of 1951 (about pp. 112–113 for the headman, by the journal's 84-page gap); earlier printed, with many errors, in Lorente, *Relaciones de los Virreyes*, vol. 2; and, per Zagalsky, in Torres de Mendoza, ed., 1866, vol. 6, pp. 118–165.",
+            "form": "Primary document (a memorial)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 39 to 40"
+            },
+            "citation": "Alonso Mesía Venegas, \"Memorial del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios\", 1603 (the editor's date; the copy printed is addressed to Rodrigo de Aguiar y Acuña and dated 1607 by the editor), in Rubén Vargas Ugarte, \"Pareceres jurídicos en asuntos de Indias (Conclusión)\", *Derecho* (PUCP) 12 (1952), pp. 10–31, and the Jesuit paper of 1610 printed in the same volume, pp. 39–43 (on the page image). DOI 10.18800/derechopucp.195201.001. CC BY 4.0 per Crossref. Also in the Lima book of 1951 (about pp. 112–113 for the headman, by the journal's 84-page gap); earlier printed, with many errors, in Lorente, *Relaciones de los Virreyes*, vol. 2; and, per Zagalsky, in Torres de Mendoza, ed., 1866, vol. 6, pp. 118–165.",
+            "form": "Primary document (a memorial)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 42"
+            },
+            "citation": "Alonso Mesía Venegas, \"Memorial del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios\", 1603 (the editor's date; the copy printed is addressed to Rodrigo de Aguiar y Acuña and dated 1607 by the editor), in Rubén Vargas Ugarte, \"Pareceres jurídicos en asuntos de Indias (Conclusión)\", *Derecho* (PUCP) 12 (1952), pp. 10–31, and the Jesuit paper of 1610 printed in the same volume, pp. 39–43 (on the page image). DOI 10.18800/derechopucp.195201.001. CC BY 4.0 per Crossref. Also in the Lima book of 1951 (about pp. 112–113 for the headman, by the journal's 84-page gap); earlier printed, with many errors, in Lorente, *Relaciones de los Virreyes*, vol. 2; and, per Zagalsky, in Torres de Mendoza, ed., 1866, vol. 6, pp. 118–165.",
+            "form": "Primary document (a memorial)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S09",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 24"
+            },
+            "citation": "Rubén Vargas Ugarte, introduction to \"Pareceres jurídicos en asuntos de Indias\", *Derecho* (PUCP) 11 (1951), pp. 7, 23–24 (on the page image). DOI 10.18800/derechopucp.195101.001. CC BY 4.0 per Crossref.",
+            "form": "Scholarship (an editor's introduction)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 77"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S14",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 190"
+            },
+            "citation": "Julio Aguilar, \"Water for the Monarchy of the World\", same volume, pp. 190–191 and note 60 (p. 190 on the page image; p. 191 text layer)",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C28",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "**1611.** A census registered 160,000 people at Potosí: 76,000 Indians, 43,000 Europeans, 35,000 creoles and mestizos, 6,000 Black people and mulattos (Mangan). Lane has the Indian parishes going from about 50,000 at Toledo's arrival in 1572 to some 76,000 by 1611. Mangan notes that under Crown policy the Indian population 'would never have reached 76,000' but only *mitayos* and a few *yanaconas*. Zagalsky puts the share of Indigenous people in 1610 at 80 per cent (D2).",
+      "temporal": {
+        "precision": "year",
+        "label": "1611 · year"
+      },
+      "notes": "Quote: MG p. 43, \"A 1611 census registered 160,000 inhabitants, including 76,000 Indians, 43,000 Europeans, 35,000 creoles, including mestizos, and 6,000 negros and mulatos.\"; \"the indigenous population of Potosí would never have reached 76,000 but would have comprised only mitayos and a small sector of yanaconas\"; LN p. 78, \"going from about 50,000 at the time of Toledo's arrival in 1572 to some 76,000 by 1611\"; ZG p. 389, \"hacia 1610 tenía 160 mil habitantes de los cuales el 80% era indígena\".\nCheck: Image",
+      "confidence": {
+        "level": "low",
+        "rationale": "low: the census returns are not among our Sources. The numbers come through the historians."
+      },
+      "independenceNote": "3 Sources cited; lineage as recorded: Mangan; Lane; Zagalsky (2014).",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S03",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 43"
+            },
+            "citation": "Jane E. Mangan, *Trading Roles: Gender, Ethnicity, and the Urban Economy in Colonial Potosí* (Duke University Press, 2005), ch. 1, \"The Largest Population and the Most Commerce\", pp. 40, 43 (on the page image)",
+            "form": "Scholarship (book)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 78"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S10",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 389"
+            },
+            "citation": "Paula C. Zagalsky, \"La mita de Potosí: una imposición colonial invariable en un contexto de múltiples transformaciones (siglos XVI-XVII; Charcas, virreinato del Perú)\", *Chungará* 46, no. 3 (2014), 375–395 (pp. 375, 378, 388, 389 on the page image). DOI 10.4067/s0717-73562014000300005.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C29",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "**1613 and 1617.** A Chucuito headman charged with rounding up *mitayos* complained in 1617 that he could muster only 1,194 of the 1,854 workers demanded of him in 1613. Lane: 'The Potosí mita was slowly killing off one of the highlands' most fecund provinces.'",
+      "temporal": {
+        "precision": "year",
+        "label": "1617 · year"
+      },
+      "notes": "Quote: LN p. 78, \"In 1617 a Chucuito headman charged with rounding up mitayos complained that he could only muster 1,194 of the 1,854 workers demanded of him in 1613. The Potosí mita was slowly killing off one of the highlands' most fecund provinces.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: the complaint through Lane; 'slowly killing off' is Lane's."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Lane.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Chucuito · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 78"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C30",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "**1609.** Del Valle Pavón writes that the king, persuaded in 1607 by the viceroys of Mexico and Peru that the only way to curb illegal shipments of Andean silver was to allow it, authorised 200,000 ducados a year to New Spain (about 280,000 pesos) and cut the ships between the two viceroyalties from three to two of 200 tons. She adds that Viceroy Luis de Velasco II asked the king, 'without success', to raise the limit on Peruvian silver sent to Acapulco. (Our translation from the Spanish.)",
+      "temporal": {
+        "precision": "year",
+        "label": "1609 · year"
+      },
+      "notes": "Quote: VP p. 234, \"los virreyes de México y Perú lograron convencer al rey de que la única forma de contrarrestar el embarque ilegal de plata andina era permitiendo su contratación, de modo que en 1609 autorizó la remisión de 200.000 ducados anuales de oro y plata a Nueva España (280.000 pesos, aproximadamente), pero redujo de tres a dos el número de navíos de 200 toneladas\"; \"el virrey Luis de Velasco II solicitó al rey, sin éxito, que se aumentara el límite impuesto a las remisiones de plata peruana a Acapulco.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one historian's account. 'Velasco II' is her name for him; whether he is the Velasco of Lane's page 94 is a reading (section 5)."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: del Valle Pavón.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Peru, Mexico · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 234"
+            },
+            "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 218, 219, 225, 227, 231–232, 234 on the page image). In Spanish.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C31",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "**1812 and 1825.** The draft was outlawed in 1812 by the parliament at Cádiz. 'It sputtered on' until Simón Bolívar declared it over in 1825.",
+      "temporal": {
+        "precision": "year",
+        "label": "1812 · year"
+      },
+      "notes": "Quote: LN pp. 71 to 72, \"The draft was only outlawed in 1812 when a liberal parliament ruled Spain and its colonies from Cádiz during the Napoleonic occupation. Even so, it sputtered on until Simón Bolívar declared it over in 1825.\"\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high: two dates, in a historian's plain statement."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Lane.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Spain's empire · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 71 to 72"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C32",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "**About 1604.** Bonialian says it was written at the end of Velasco's term; the page gives no year. In his report to his successor, the Count of Monterrey, Viceroy Velasco wrote of Potosí: 'among the great things that this province contains, the greatest and main one is Potosí because from it flows the substance that supports the whole of Peru.' Bonialian cites it from a volume of viceroys' reports printed at Madrid in 1921.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "about 1604 · approximate"
+      },
+      "notes": "Quote: BZ Bonialian p. 250, \"This phrase was written by Luis de Velasco y Castilla, viceroy of Peru, between 1596 and 1604, in the first lines of his relación (report) to his successor, Gaspar de Zúñiga y Acevedo: that 'among the great things that this province contains, the greatest and main one is Potosí because from it flows the substance that supports the whole of Peru.'\"; note 15, \"Relación del virrey Luis de Velazco al conde de Monterrey sobre el estado del Perú, in Beltrán y Róspide, *Colección de las Memorias o Relaciones*, ... (Madrid, 1921), 108–9\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: the viceroy's words in a historian's English. The year of the report is not on the page."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Bonialian.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Lima · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S13",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 250"
+            },
+            "citation": "Mariano Bonialian, \"The Silver of Potosí, 1580–1630\", same volume, pp. 250, 259–260 (on the page image)",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C33",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "**After Velasco's rule (1604).** Royal officers in Lima reported that over a million Potosí pesos a year left without paying the *avería* tax, 'and most of it is sent from Acapulco to China'.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "about 1604 · approximate"
+      },
+      "notes": "Quote: BZ Bonialian p. 259, \"Royal officers from Lima reported that, after Viceroy Luis de Velasco's (1596–1604) rule, over a million Potosinean pesos were leaked per year without paying the avería tax 'and most of it is sent from Acapulco to China.'\"; note 38, \"Ramos, Minería y comercio, 233.\"\nCheck: Image",
+      "confidence": {
+        "level": "low",
+        "rationale": "low: the officers' report through Bonialian, from a book we do not hold."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Bonialian.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Potosí to Acapulco and China · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S13",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 259"
+            },
+            "citation": "Mariano Bonialian, \"The Silver of Potosí, 1580–1630\", same volume, pp. 250, 259–260 (on the page image)",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C34",
+      "claimClass": "Disputed",
+      "sensitive": false,
+      "wording": "Bonialian writes that it is 'difficult to discern' what part of the 2 or 3 million pesos a year on the Manila ships was silver from Potosí. He estimates that 1 to 1.5 million Potosí pesos a year 'might have reached' the Philippines and, 'if that is the case', that 30 to 50 per cent of the silver that flowed to China from 1580 to 1620 was from Cerro Rico. Lane writes that 'we remain uncertain how much Potosí silver reached Asia' by this route. Bonialian also gives 8 to 10 million of 12 million pesos for 1597 to 1601. He takes it from Borah, and Borah's 'twelve millions' for 1597 differs from the Mexico City council's letter as del Valle Pavón reports it (p. 231). The figure is not used here.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1580 to 1620 · approximate"
+      },
+      "notes": "Quote: BZ Bonialian p. 260, \"It is difficult to discern what percentage of the 2 or 3 million pesos transported every year by the nao de China was in fact silver produced and registered in Potosí.\"; \"an average of 1 to 1.5 million Potosinean pesos per year might have reached the Philippine pancada in exchange for Chinese products. If that is the case, between 1580 and 1620, 30% to 50% of the silver that flowed to China was from Cerro Rico.\"; Bonialian p. 259, note 37, \"Borah, Early Colonial Trade, 227–36.\"; Lane p. 89 (card 43, Image): \"we remain uncertain as to how much Potosí silver reached Asia via this route\".; VP p. 231, \"pidió a Felipe III cerrar totalmente el comercio con Filipinas\"\nCheck: Image",
+      "confidence": {
+        "level": "low",
+        "rationale": "low: one hedged estimate against one 'uncertain'."
+      },
+      "independenceNote": "3 Sources cited; lineage as recorded: Bonialian; Lane; del Valle Pavón.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Potosí to the Philippines · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S13",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 260"
+            },
+            "citation": "Mariano Bonialian, \"The Silver of Potosí, 1580–1630\", same volume, pp. 250, 259–260 (on the page image)",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S13",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 259"
+            },
+            "citation": "Mariano Bonialian, \"The Silver of Potosí, 1580–1630\", same volume, pp. 250, 259–260 (on the page image)",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 89"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 231"
+            },
+            "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 218, 219, 225, 227, 231–232, 234 on the page image). In Spanish.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C35",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Scott writes that 'the vast majority of colonial critics were reluctant to call for the mita's wholesale abolition, on the grounds that Peru and Spain's empire alike depended so heavily on Potosí's silver that they would crumble without it.'",
+      "temporal": {
+        "precision": "century",
+        "label": "16th and 17th c. · century"
+      },
+      "notes": "Quote: BZ Scott p. 125, \"even though the vast majority of colonial critics were reluctant to call for the mita's wholesale abolition, on the grounds that Peru and Spain's empire alike depended so heavily on Potosí's silver that they would crumble without it.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: a general line from a chapter that is mostly about the eighteenth century. It is not about Mesía Venegas."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Scott.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "colonial critics · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S11",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 125"
+            },
+            "citation": "Heidi V. Scott, \"The Potosí Mita and the Geological Foundations of a Colonial Debate\", in Rossana Barragán and Paula C. Zagalsky, eds., *Potosí in the Global Silver Age (16th–19th Centuries)* (Leiden: Brill, 2023), p. 125 (on the page image). CC BY-NC-ND 4.0.",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C36",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "**1578 and 1610.** Zagalsky counts 4,389 *mitayos* in Toledo's allotment of 1578 and 4,413 in the allotment of 1610, but the number of beneficiaries nearly halved, from 288 to 140. In 1610, 45 of the 140 were 'soldiers', a group not on the 1578 list, and 98 per cent of the assignments mixed workers from different peoples, against 20 per cent in 1578.",
+      "temporal": {
+        "precision": "year",
+        "label": "1610 · year"
+      },
+      "notes": "Quote: BZ Zagalsky p. 299, \"the amount of mitayos distributed hardly changed (from 4,389 to 4,413, according to personal calculations)\"; \"they were reduced almost by half: from 288 to 140 beneficiaries.\" BZ Zagalsky p. 300: \"Soldiers ... 45 ... 32.1%\"; \"Distribution of mitayos of multiple origins 890 20% ... 4,310 98%\".\nCheck: Image p. 299; Read p. 300",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: her counts of two allotment lists. They count men allotted to owners, not the draft as a whole (D1)."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Zagalsky (2023).",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S12",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 299"
+            },
+            "citation": "Paula C. Zagalsky, \"Lords of Mines and Mills during the First Great Silver Boom of Potosí (1569–1610)\", same volume, pp. 299–300 (p. 299 on the page image; the table on p. 300 text layer)",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S12",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 300"
+            },
+            "citation": "Paula C. Zagalsky, \"Lords of Mines and Mills during the First Great Silver Boom of Potosí (1569–1610)\", same volume, pp. 299–300 (p. 299 on the page image; the table on p. 300 text layer)",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C37",
+      "claimClass": "Supported fact",
+      "sensitive": true,
+      "wording": "The 1603 description reports, in the mountain, 4,000 drafted Indians and 600 paid volunteers; in the mills, 600 drafted and 4,000 paid, at about 7 reales a day. It reports over 1,000 Indians, boys and women gleaning ore, and over 400 boys clearing metal at a peso a day. On p. 134 it gives 5,000 drafted and 1,000 paid in the mountain. These are figures the description reports; the two passages do not agree, and they are not added into one count. (Our translation from the Spanish.)",
+      "temporal": {
+        "precision": "year",
+        "label": "1603 · year"
+      },
+      "notes": "Quote: DS p. 121, \"Los indios que de ordinario se ocupan en el cerro en la labor de las minas, de repartimiento son 4 mil. Los que se alquilan de su voluntad, que es mingas, son 600.\"; \"Los indios que de repartimiento se ocupan en los ingenios son 600. Los que se ocupan mingados en los ingenios son 4 mil, y unos con otros ganan á 7 rs. cada dia.\"; \"serán más de 400, y son muchachos y ganan un peso cada dia\"; \"Ocúpanse en pallar ... de indios, muchachos y mujeres ... más de mil\"; DS p. 134, \"De los 6 mili indios que atrás quedan dichos que trabajan en el cerro, son 5 mili de cédula y los mili aventureros\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one anonymous count that does not agree with itself. These are figures the description reports, not a census. Other historians have used the same passages for different sums."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: the 1603 description.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S08",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 121"
+            },
+            "citation": "Descripción de la villa y minas de Potosí, año de 1603 (anonymous), in M. Jiménez de la Espada, ed., *Relaciones geográficas de Indias: Perú*, vol. 2 (Madrid, 1885), pp. 113–136 (pp. 121–124, 129–131, 134, 136 on the page image). A copy by Muñoz, made at Seville on 8 April 1784, which the editor calls \"bastante incorrecta\"; a second copy is collated in the notes.",
+            "form": "Primary document (a report)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S08",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 134"
+            },
+            "citation": "Descripción de la villa y minas de Potosí, año de 1603 (anonymous), in M. Jiménez de la Espada, ed., *Relaciones geográficas de Indias: Perú*, vol. 2 (Madrid, 1885), pp. 113–136 (pp. 121–124, 129–131, 134, 136 on the page image). A copy by Muñoz, made at Seville on 8 April 1784, which the editor calls \"bastante incorrecta\"; a second copy is collated in the notes.",
+            "form": "Primary document (a report)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C39",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "In 1601 the king's *cédula* on the personal service of the Indians forbade, among twelve things, any allotment of Indians to mines of any metal; the draining of mines with Indians as far as possible; and charges on the Indians going to Potosí's mines that seemed too high. A priest's memorial of 1603 lists the twelve. The editor of the memorial calls it 'the famous cédula' of 1601. (Our translation from the Spanish.)",
+      "temporal": {
+        "precision": "year",
+        "label": "1601 · year"
+      },
+      "notes": "Quote: MM p. 10, \"Doce son las cosas que S. M. prohibe en dicha cédula\"; \"9º—Que en ninguna manera se den ó repartan indios á minas, de cualquier metal que sean.\"; \"11º—Que las tasas, que parece están cargadas para los indios que van á las minas de Potosí, si fueren excesivas y no hubiere otro inconveniente, se moderen, y se informe á S. M. de lo que en esto se hiciere.\"; \"12º—Que las minas no se desagüen con indios, en cuanto fuere posible.\" ED p. 23, \"en el año de 1601 se dió la famosa cédula, aboliéndolo\".\nCheck: Image",
+      "confidence": {
+        "level": "high",
+        "rationale": "high that the memorial lists these twelve; the editor gives only the year of the cédula, not its day."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Mesía Venegas; Vargas Ugarte.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Peru · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 10"
+            },
+            "citation": "Alonso Mesía Venegas, \"Memorial del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios\", 1603 (the editor's date; the copy printed is addressed to Rodrigo de Aguiar y Acuña and dated 1607 by the editor), in Rubén Vargas Ugarte, \"Pareceres jurídicos en asuntos de Indias (Conclusión)\", *Derecho* (PUCP) 12 (1952), pp. 10–31, and the Jesuit paper of 1610 printed in the same volume, pp. 39–43 (on the page image). DOI 10.18800/derechopucp.195201.001. CC BY 4.0 per Crossref. Also in the Lima book of 1951 (about pp. 112–113 for the headman, by the journal's 84-page gap); earlier printed, with many errors, in Lorente, *Relaciones de los Virreyes*, vol. 2; and, per Zagalsky, in Torres de Mendoza, ed., 1866, vol. 6, pp. 118–165.",
+            "form": "Primary document (a memorial)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S09",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 23"
+            },
+            "citation": "Rubén Vargas Ugarte, introduction to \"Pareceres jurídicos en asuntos de Indias\", *Derecho* (PUCP) 11 (1951), pp. 7, 23–24 (on the page image). DOI 10.18800/derechopucp.195101.001. CC BY 4.0 per Crossref.",
+            "form": "Scholarship (an editor's introduction)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C40",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "The editor of the memorial writes that on 1 May 1603 Viceroy Luis de Velasco wrote the king that he could not carry the cédula out, and gave his reasons. Velasco asked the Audiencia and the theologians and jurists in Lima, and their opinions differed. (Our translation from the Spanish.)",
+      "temporal": {
+        "precision": "exact",
+        "label": "1 May 1603 · exact"
+      },
+      "notes": "Quote: ED p. 23, \"el 1º de Mayo de 1603 escribía al Rey, exponiéndole con prolijidad las causas que le impedían ponerlo en ejecución. Consultó á la Audiencia, reunió á los teólogos y juristas que en Lima residían y los pareceres fueron encontrados.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: the editor's statement of 1951 with no source named on the page; Velasco's own letter is not held. The place is Lima by the editor's 'en Lima' for the theologians, and by Velasco's seat; no page says where the letter was written."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Vargas Ugarte.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Lima, to the king · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S09",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 23"
+            },
+            "citation": "Rubén Vargas Ugarte, introduction to \"Pareceres jurídicos en asuntos de Indias\", *Derecho* (PUCP) 11 (1951), pp. 7, 23–24 (on the page image). DOI 10.18800/derechopucp.195101.001. CC BY 4.0 per Crossref.",
+            "form": "Scholarship (an editor's introduction)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C41",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "The memorial ends: if the king's cédula could be carried out it would be 'the greatest remedy' and the fittest arrangement for the kingdom; since it cannot, for the drawbacks stated, the viceroy should inform himself again about the state of the land, taking the opinions of experienced people in every district, and act on what he learns. The editor writes that the priest was not for ending personal service, that the viceroy, by a power in another cédula, could suspend the order, and that settling Potosí seemed to him best. (Our translation from the Spanish.)",
+      "temporal": {
+        "precision": "year",
+        "label": "1603 · year"
+      },
+      "notes": "Quote: MM p. 30, \"Concluyo con decir que si la Real cédula de S.M. se pudiera ejecutar, sería el mayor remedio y más propia encuadernación que se podrá dar á este reino. Y supuesto que no se puede por los inconvenientes dichos, es justo y debido retornar á informar á las cosas de esta tierra con una nueva vida\"; ED p. 23, \"El P. Messia no es de opinión que se suprima el servicio personal por los inconvenientes que la misma cédula tiene previstos\"; \"puede suspender su ejecución\"; \"es el que le parece mejor\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: the editor's reading and the memorial's closing agree. The plan was not an attempt to end or shrink forced labour."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Mesía Venegas; Vargas Ugarte.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 30"
+            },
+            "citation": "Alonso Mesía Venegas, \"Memorial del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios\", 1603 (the editor's date; the copy printed is addressed to Rodrigo de Aguiar y Acuña and dated 1607 by the editor), in Rubén Vargas Ugarte, \"Pareceres jurídicos en asuntos de Indias (Conclusión)\", *Derecho* (PUCP) 12 (1952), pp. 10–31, and the Jesuit paper of 1610 printed in the same volume, pp. 39–43 (on the page image). DOI 10.18800/derechopucp.195201.001. CC BY 4.0 per Crossref. Also in the Lima book of 1951 (about pp. 112–113 for the headman, by the journal's 84-page gap); earlier printed, with many errors, in Lorente, *Relaciones de los Virreyes*, vol. 2; and, per Zagalsky, in Torres de Mendoza, ed., 1866, vol. 6, pp. 118–165.",
+            "form": "Primary document (a memorial)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S09",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 23"
+            },
+            "citation": "Rubén Vargas Ugarte, introduction to \"Pareceres jurídicos en asuntos de Indias\", *Derecho* (PUCP) 11 (1951), pp. 7, 23–24 (on the page image). DOI 10.18800/derechopucp.195101.001. CC BY 4.0 per Crossref.",
+            "form": "Scholarship (an editor's introduction)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C42",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "**1951.** The memorial's editor, Rubén Vargas Ugarte, judged that on the point of settling Potosí 'his argument falters' ('flaquea su discurso'). He wrote that men of the time admitted force was done to the Indian and his right as a free man was violated, but appealed to the State's need, a sacrifice that 'today no one would admit'. (Our translation from the Spanish.)",
+      "temporal": {
+        "precision": "year",
+        "label": "1951 · year"
+      },
+      "notes": "Quote: ED p. 23, \"Creemos que en esta parte flaquea su discurso.\"; ED p. 24, \"Este sacrificio del individuo que hoy nadie admitiría\".\nCheck: Image pp. 23 and 24 (p. 24 imaged today: \"Este sacrificio del individuo que hoy nadie admitiría\")",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: one historian's view in 1951, shown as a later reading."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Vargas Ugarte.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "a later reading · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S09",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 23"
+            },
+            "citation": "Rubén Vargas Ugarte, introduction to \"Pareceres jurídicos en asuntos de Indias\", *Derecho* (PUCP) 11 (1951), pp. 7, 23–24 (on the page image). DOI 10.18800/derechopucp.195101.001. CC BY 4.0 per Crossref.",
+            "form": "Scholarship (an editor's introduction)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S09",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 24"
+            },
+            "citation": "Rubén Vargas Ugarte, introduction to \"Pareceres jurídicos en asuntos de Indias\", *Derecho* (PUCP) 11 (1951), pp. 7, 23–24 (on the page image). DOI 10.18800/derechopucp.195101.001. CC BY 4.0 per Crossref.",
+            "form": "Scholarship (an editor's introduction)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C43",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "**1607 (the editor's date).** The memorial's closing note says: 'I gave this memorial to Señor D. Luis de Velasco, Viceroy of these kingdoms, and His Excellency took up with great zeal and Christian care the remedy of many of the things noted in it.' The copy is addressed to Rodrigo de Aguiar y Acuña, of the Council of the Indies. The note does not say which things. (Our translation from the Spanish.)",
+      "temporal": {
+        "precision": "year",
+        "label": "1607 · year"
+      },
+      "notes": "Quote: MM p. 31, \"Este memorial dí al Señor D. Luis de Velasco, Virrey de estos reinos, y S.E. acudió con gran celo y cristiandad al remedio de muchas de las cosas que se notan en él, que lo pedían.—ALONSO MESSIA.\"; ED p. 23, \"á D. Rodrigo de Aguiar y Acuña, del Consejo de S.M. en Madrid, en 1607\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: the priest's own note. The 1607 date is the editor's."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Mesía Venegas; Vargas Ugarte.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Madrid · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 31"
+            },
+            "citation": "Alonso Mesía Venegas, \"Memorial del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios\", 1603 (the editor's date; the copy printed is addressed to Rodrigo de Aguiar y Acuña and dated 1607 by the editor), in Rubén Vargas Ugarte, \"Pareceres jurídicos en asuntos de Indias (Conclusión)\", *Derecho* (PUCP) 12 (1952), pp. 10–31, and the Jesuit paper of 1610 printed in the same volume, pp. 39–43 (on the page image). DOI 10.18800/derechopucp.195201.001. CC BY 4.0 per Crossref. Also in the Lima book of 1951 (about pp. 112–113 for the headman, by the journal's 84-page gap); earlier printed, with many errors, in Lorente, *Relaciones de los Virreyes*, vol. 2; and, per Zagalsky, in Torres de Mendoza, ed., 1866, vol. 6, pp. 118–165.",
+            "form": "Primary document (a memorial)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S09",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 23"
+            },
+            "citation": "Rubén Vargas Ugarte, introduction to \"Pareceres jurídicos en asuntos de Indias\", *Derecho* (PUCP) 11 (1951), pp. 7, 23–24 (on the page image). DOI 10.18800/derechopucp.195101.001. CC BY 4.0 per Crossref.",
+            "form": "Scholarship (an editor's introduction)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C44",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "In the memorial, 'others' propose that instead of taking Indians anew from the towns, all the Indians in Potosí be registered, 'of whom there are without doubt more than fifty thousand, not counting those coming and going'. From them the number of the three *mitas* would be filled, 37,800 Indians. The present *mita*, which leaves at the year's end, is 12,600. They would be spared other service and settled by their communities in old towns near Potosí that are empty. Mesía Venegas writes that nobody can vouch for any count: some say 'eighty thousand Indians and more', others more or less. He asks the viceroy to find out, with two good instructions and two diligent Christian men, and writes that if settling Potosí could be done, 'no one doubts' it is the most fitting. Lane reports the registry as 'some 50,000 Andeans said to be living in and around Potosí'. (Our translation from the Spanish.)",
+      "temporal": {
+        "precision": "year",
+        "label": "1603 · year"
+      },
+      "notes": "Quote: MM p. 22, \"Otros dan por medios para la ejecución de este intento que no se trate de sacar indios de nuevo en la forma dicha, de los pueblos, sino que se empadronen todos los indios que hay en Potosí, que sin duda, hay más de cincuenta mil indios, sin los entrantes y salientes, y de éstos se cumpla el número de las tres mitas, que son treinta y siete mil ochocientos indios, y se les reserve de otro cualquier servicio, poblando por sus parcialidades y comunidades en pueblos antiguos, que el día de hoy están despoblados y sin casi gente, cerca de Potosí\"; MM p. 23, \"nadie asegurará su verdad, afirmando que él ha empadronado la gente que hay en Potosí, ni que sabe de cierto el número della, que unos afirman que hay ochenta mil indios arriba en aquella villa, y otros más o menos\"; \"sálgase de una vez de esta duda, averiguándolo V.E.\"; \"no ha de costar mucho, pues todo se reduciría á dar dos instrucciones buenas á quien lo haga, y hacer elección de dos personas cristianas y solícitas\"; \"no hay quien dude ser lo más acertado\"; LN p. 75, \"arguing for the empadronamiento or census-like registry of some 50,000 Andeans said to be living in and around Potosí.\"; MM p. 22, \"los doce mil seiscientos de la mita presente que han de salir al fin del año\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: the memorial gives 50,000 as the figure of others and as the objectors' ceiling, and asks that it be checked. The registry is the priest's preferred way by the editor's reading (p. 23), but it is put as a count first."
+      },
+      "independenceNote": "2 Sources cited; lineage as recorded: Mesía Venegas; Lane.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 22"
+            },
+            "citation": "Alonso Mesía Venegas, \"Memorial del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios\", 1603 (the editor's date; the copy printed is addressed to Rodrigo de Aguiar y Acuña and dated 1607 by the editor), in Rubén Vargas Ugarte, \"Pareceres jurídicos en asuntos de Indias (Conclusión)\", *Derecho* (PUCP) 12 (1952), pp. 10–31, and the Jesuit paper of 1610 printed in the same volume, pp. 39–43 (on the page image). DOI 10.18800/derechopucp.195201.001. CC BY 4.0 per Crossref. Also in the Lima book of 1951 (about pp. 112–113 for the headman, by the journal's 84-page gap); earlier printed, with many errors, in Lorente, *Relaciones de los Virreyes*, vol. 2; and, per Zagalsky, in Torres de Mendoza, ed., 1866, vol. 6, pp. 118–165.",
+            "form": "Primary document (a memorial)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 23"
+            },
+            "citation": "Alonso Mesía Venegas, \"Memorial del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios\", 1603 (the editor's date; the copy printed is addressed to Rodrigo de Aguiar y Acuña and dated 1607 by the editor), in Rubén Vargas Ugarte, \"Pareceres jurídicos en asuntos de Indias (Conclusión)\", *Derecho* (PUCP) 12 (1952), pp. 10–31, and the Jesuit paper of 1610 printed in the same volume, pp. 39–43 (on the page image). DOI 10.18800/derechopucp.195201.001. CC BY 4.0 per Crossref. Also in the Lima book of 1951 (about pp. 112–113 for the headman, by the journal's 84-page gap); earlier printed, with many errors, in Lorente, *Relaciones de los Virreyes*, vol. 2; and, per Zagalsky, in Torres de Mendoza, ed., 1866, vol. 6, pp. 118–165.",
+            "form": "Primary document (a memorial)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 75"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S07",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 22"
+            },
+            "citation": "Alonso Mesía Venegas, \"Memorial del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios\", 1603 (the editor's date; the copy printed is addressed to Rodrigo de Aguiar y Acuña and dated 1607 by the editor), in Rubén Vargas Ugarte, \"Pareceres jurídicos en asuntos de Indias (Conclusión)\", *Derecho* (PUCP) 12 (1952), pp. 10–31, and the Jesuit paper of 1610 printed in the same volume, pp. 39–43 (on the page image). DOI 10.18800/derechopucp.195201.001. CC BY 4.0 per Crossref. Also in the Lima book of 1951 (about pp. 112–113 for the headman, by the journal's 84-page gap); earlier printed, with many errors, in Lorente, *Relaciones de los Virreyes*, vol. 2; and, per Zagalsky, in Torres de Mendoza, ed., 1866, vol. 6, pp. 118–165.",
+            "form": "Primary document (a memorial)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C45",
+      "claimClass": "Supported fact",
+      "sensitive": true,
+      "wording": "In 1582 the leading headmen of the Charcas region presented a *Memorial* that, in Zagalsky's words, complained more of the tribute than of mine work, and centred on Indian deaths at Potosí. It says that in the town many natives had died, some in the mines of the Cerro, some of quicksilver, some of 'a thousand sicknesses', 'a very pitiful thing, in which we suffer notorious harm and wrong'. We see it only as Zagalsky quotes Platt and others (2006). It is a headmen's petition. It is not a worker's own words. (Our translation from the Spanish.)",
+      "temporal": {
+        "precision": "year",
+        "label": "1582 · year"
+      },
+      "notes": "Quote: ZG p. 389, \"el Memorial de Charcas presentado en 1582 por los máximos mallku de la región contiene más quejas contra la tasa tributaria que contra el trabajo minero. Estas se habrían centrado en las muertes indígenas en Potosí\"; \"y además de esto en la villa de potosí se han muerto muy gran número de los naturales, y otros en las minas del cerro de Potosí, y otros de azogados, y otros de mil enfermedades, cosa muy lastimosa, en la cual recibimos notorio daño y agravio\" (Platt et al. 2006:829).\nCheck: Image",
+      "confidence": {
+        "level": "low",
+        "rationale": "low: a quotation of a quotation. The book it comes from is not among our Sources. The Claim says 'of quicksilver' and does not name the sickness."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Zagalsky (2014).",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "Charcas, about Potosí · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S10",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 389"
+            },
+            "citation": "Paula C. Zagalsky, \"La mita de Potosí: una imposición colonial invariable en un contexto de múltiples transformaciones (siglos XVI-XVII; Charcas, virreinato del Perú)\", *Chungará* 46, no. 3 (2014), 375–395 (pp. 375, 378, 388, 389 on the page image). DOI 10.4067/s0717-73562014000300005.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C46",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Zagalsky finds that the total of *mitayos* hardly changed between 1578 and 1610, about 13,400 a year, in the viceroys' general allotment lists, while the Indian tributes were eased to follow the fall in population. She writes that the draft stayed nearly the same 'at least on paper'. (Our translation from the Spanish.)",
+      "temporal": {
+        "precision": "approximate",
+        "label": "1578 to 1610 · approximate"
+      },
+      "notes": "Quote: ZG p. 375 (abstract), \"Este trabajo ... propone que las cuotas mitayas se mantuvieron inalteradas durante el período 1578-1610\"; ZG p. 389, \"el número total de mitayos entre 1578 y 1610 casi no se modificó, rondando los 13.400 mitayos anuales. Ello nos lleva a postular que la mita fue –al menos en los papeles, en su ordenamiento\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: her thesis from the allotment lists. It says what was ordered, not who came."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Zagalsky (2014).",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S10",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 375"
+            },
+            "citation": "Paula C. Zagalsky, \"La mita de Potosí: una imposición colonial invariable en un contexto de múltiples transformaciones (siglos XVI-XVII; Charcas, virreinato del Perú)\", *Chungará* 46, no. 3 (2014), 375–395 (pp. 375, 378, 388, 389 on the page image). DOI 10.4067/s0717-73562014000300005.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S10",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 389"
+            },
+            "citation": "Paula C. Zagalsky, \"La mita de Potosí: una imposición colonial invariable en un contexto de múltiples transformaciones (siglos XVI-XVII; Charcas, virreinato del Perú)\", *Chungará* 46, no. 3 (2014), 375–395 (pp. 375, 378, 388, 389 on the page image). DOI 10.4067/s0717-73562014000300005.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C47",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "**About 1610.** Rafael Ortiz de Sotomayor, corregidor of Potosí from 1608 to 1614, reported that very few Indians had gone back to their settlements, that the number who had fled was so great that the work of those who stayed was too, that many hid in remote places, and that some left for the farms of rich Spaniards and Indians in other provinces. (Our translation from the Spanish.)",
+      "temporal": {
+        "precision": "approximate",
+        "label": "about 1610 · approximate"
+      },
+      "notes": "Quote: ZG p. 388 to 389, \"Han sido muy pocos los indios que han vuelto a sus reducciones y, siendo el número de los huidos tan excesivo, viene a serlo el trabajo de los que asisten. Muchos se esconden en remotas soledades. Otros se retiran a estancias y chácaras de españoles e indios ricos de otras provincias\".\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: an official's report through Zagalsky, dated 'in a document of the 1610s'."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Zagalsky (2014).",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement precision",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S10",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 388 to 389"
+            },
+            "citation": "Paula C. Zagalsky, \"La mita de Potosí: una imposición colonial invariable en un contexto de múltiples transformaciones (siglos XVI-XVII; Charcas, virreinato del Perú)\", *Chungará* 46, no. 3 (2014), 375–395 (pp. 375, 378, 388, 389 on the page image). DOI 10.4067/s0717-73562014000300005.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-C48",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "Lane writes that Catholic priests and royal magistrates 'frequently denounced the Potosí mita in writing, whereas only a few native Andean opinions have survived'.",
+      "temporal": {
+        "precision": "century",
+        "label": "16th and 17th c. · century"
+      },
+      "notes": "Quote: LN p. 77, \"Catholic priests and royal magistrates frequently denounced the Potosí mita in writing, whereas only a few native Andean opinions have survived.\"\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: a historian's judgement of the record, not a count."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Lane.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "not-place-bound",
+        "whereLabel": "the record of the draft · not place-bound",
+        "precisionLabel": "not place-bound",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 77"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-R4",
+      "claimClass": "Mainstream interpretation",
+      "sensitive": false,
+      "wording": "The letters of the time say Peru. Two historians name Potosí as the mine behind Peru's silver and as a market for the goods. Woodrow Borah (1954) writes that Peru was short of goods \"in the very years that the silver output at Potosí was reaching previously unheard-of sums\", and that the Philippine trade met a demand in Lima and Potosí that neither Spain nor Mexico could. Guillermina del Valle Pavón (2005) writes that Lima and Potosí produced three or four times as much silver as New Spain, and that this made Acapulco the place where goods from Asia passed on to Peru. Two others go further. Kris Lane (2019) writes that Lima's merchants sent \"feeder ships\" with Potosí silver to supply the ships for Manila. That is his reading; he adds that how much Potosí silver reached Asia this way remains uncertain. Mariano Bonialian (2023) writes that Peruvian merchants took Potosí silver to the Philippines. He estimates that 1 to 1.5 million Potosí pesos a year might have reached them and, \"if that is the case\", that 30 to 50 per cent of the silver that flowed to China from 1580 to 1620 was from Cerro Rico.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "late 16th century · approximate"
+      },
+      "notes": "Quote: \"Peru was short of manufactures and luxury goods in the very years that the silver output at Potosí was reaching previously unheard-of sums.\" (Borah, p. 117); \"Neither the galleons from Spain nor shipments of Mexican manufactures were able to meet the demands of the markets in Lima and Potosí.\" (Borah, p. 117); \"Lima y Potosí, donde la producción de plata era tres o cuatro veces superior a la novohispana\" (del Valle Pavón, p. 218); \"Esta circunstancia transformó el puerto de Acapulco en el sitio de tránsito de bienes orientales a Perú.\" (del Valle Pavón, p. 218); \"Lima's merchants began sending feeder ships to supply the transpacific galleons with Potosí silver in exchange for silk and other fine Asian goods.\" (Lane, p. 90); \"we remain uncertain as to how much Potosí silver reached Asia via this route\" (Lane, p. 89); \"It is difficult to discern what percentage\" (Bonialian, p. 260); \"an average of 1 to 1.5 million Potosinean pesos per year might have reached the Philippine pancada\" (Bonialian, p. 260); \"30% to 50% of the silver that flowed to China was from Cerro Rico\" (Bonialian, p. 260)\nCheck: Image",
+      "confidence": {
+        "level": "medium",
+        "rationale": "medium: an explanation, not a record. That Potosí silver was on the ships rests on Lane and Bonialian, and Lane's notes 40 and 41 have not been read. Borah and del Valle Pavón name Potosí as the mine and the market only."
+      },
+      "independenceNote": "3 Sources cited; lineage as recorded: del Valle Pavón; Lane; Bonialian.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Potosí · settlement",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S05",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 218"
+            },
+            "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 218, 219, 225, 227, 231–232, 234 on the page image). In Spanish.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "full text reviewed"
+          },
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 90"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S01",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 89"
+            },
+            "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+            "form": "Scholarly book",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "PT-S13",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 259 to 260"
+            },
+            "citation": "Mariano Bonialian, \"The Silver of Potosí, 1580–1630\", same volume, pp. 250, 259–260 (on the page image)",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    },
+    {
+      "id": "PT-R5",
+      "claimClass": "Supported fact",
+      "sensitive": true,
+      "wording": "Accounts from the colonial period describe workers at Huancavelica and in the Potosí refineries suffering mercury poisoning.",
+      "temporal": {
+        "precision": "century",
+        "label": "16th–18th c. · century"
+      },
+      "notes": "Quote: NW p. 172, \"Those working at Huancavelica and in the processing of silver ores often suffered from mercury poisoning.\"; ZG p. 389, \"azogados\"\nCheck: Image",
+      "independenceNote": "2 Sources cited; lineage as recorded: Newson; Zagalsky (2014).",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Huancavelica and Villa Imperial de Potosí · two points",
+        "precisionLabel": "settlement precision",
+        "placeIds": [
+          "e-potosi-1603"
+        ]
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S04",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "p. 172"
+            },
+            "citation": "Linda Newson, \"The Demographic Impact of Colonization\", in *The Cambridge Economic History of Latin America*, vol. 1 (Cambridge University Press, 2006), ch. 5, p. 172 (on the page image)",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": [
+          {
+            "sourceId": "PT-S10",
+            "stance": "contextualizes",
+            "locator": {
+              "status": "verified",
+              "text": "p. 389"
+            },
+            "citation": "Paula C. Zagalsky, \"La mita de Potosí: una imposición colonial invariable en un contexto de múltiples transformaciones (siglos XVI-XVII; Charcas, virreinato del Perú)\", *Chungará* 46, no. 3 (2014), 375–395 (pp. 375, 378, 388, 389 on the page image). DOI 10.4067/s0717-73562014000300005.",
+            "form": "Scholarship (journal article)",
+            "language": "Spanish",
+            "accessLevel": "excerpt reviewed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PT-R6",
+      "claimClass": "Supported fact",
+      "sensitive": false,
+      "wording": "Acosta, writing around 1590, held that a third, even a half, of Potosí's silver never entered the registers and so was never taxed.",
+      "temporal": {
+        "precision": "approximate",
+        "label": "before c. 1590 · approximate"
+      },
+      "notes": "Quote: \"the third part of the riches of Potosi, yea the one halfe, came not to light, neither was it customed\"\nPage image: https://archive.org/details/naturalmoralhist01acos/page/n266/mode/1up; https://archive.org/details/naturalmoralhist01acos/page/n265/mode/1up",
+      "confidence": {
+        "level": "medium",
+        "rationale": "A well-placed Jesuit's estimate, not a count. Shows Potosí's scale and its uncounted share. Does not show silver leaving the Andes."
+      },
+      "independenceNote": "1 Source cited; lineage as recorded: Acosta.",
+      "editorialState": "draft",
+      "spatial": {
+        "precision": "settlement",
+        "whereLabel": "Villa Imperial de Potosí · settlement",
+        "precisionLabel": "settlement precision",
+        "placeIds": []
+      },
+      "evidence": {
+        "supports": [
+          {
+            "sourceId": "PT-S15",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "Book 4, ch. 7, p. 203 (the third / one half); p. 202 (context)"
+            },
+            "citation": "José de Acosta, *Historia natural y moral de las Indias* (Seville, 1590). English: *The Natural and Moral History of the Indies*, from Edward Grimston's 1604 translation, ed. Clements R. Markham (Hakluyt Society, London, 1880), vol. 1, Book 4, ch. 7, pp. 201–203.",
+            "form": "Primary treatise, in an early English translation (1604 spelling)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          }
+        ],
+        "challenges": [],
+        "contextualizes": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "sources": [
+    {
+      "id": "PT-S01",
+      "record": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+      "form": "Scholarly book",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "perspective": "A historian of colonial Latin America. He reports every voice in this Story second-hand and in his own English, and marks his own judgements.",
+      "position": {
+        "proximity": "Appeared in 2019",
+        "category": "later scholarship",
+        "focus": "Recent synthesis drawing on later scholarship."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "PT-S02",
+      "record": "Rossana Barragán, \"Working Silver for the World: Mining Labor and Popular Economy in Colonial Potosí\", *Hispanic American Historical Review*, May 2017, 193–222 (pp. 200, 202, 203 on the page image; pp. 201, 204, 205 text layer)",
+      "form": "Scholarship (journal article)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "Argues that workers shaped the labour system. Her figures come from Bakewell and Cole (her Figure 1 source line, p. 201).",
+      "position": {
+        "proximity": "Appeared in 2017",
+        "category": "later scholarship"
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "PT-S03",
+      "record": "Jane E. Mangan, *Trading Roles: Gender, Ethnicity, and the Urban Economy in Colonial Potosí* (Duke University Press, 2005), ch. 1, \"The Largest Population and the Most Commerce\", pp. 40, 43 (on the page image)",
+      "form": "Scholarship (book)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "Urban and market history; her 1611 census is her note 117.",
+      "position": {
+        "proximity": "Appeared in 2005",
+        "category": "later scholarship"
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "PT-S04",
+      "record": "Linda Newson, \"The Demographic Impact of Colonization\", in *The Cambridge Economic History of Latin America*, vol. 1 (Cambridge University Press, 2006), ch. 5, p. 172 (on the page image)",
+      "form": "Scholarship (book chapter)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "A survey for all of Spanish America. Its Potosí lines give no source on the page.",
+      "position": {
+        "proximity": "Appeared in 2006",
+        "category": "later scholarship"
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "PT-S05",
+      "record": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 218, 219, 225, 227, 231–232, 234 on the page image). In Spanish.",
+      "form": "Scholarship (journal article)",
+      "language": "Spanish",
+      "accessLevel": "full text reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.1017/S0212610900012295",
+      "perspective": "A Mexican economic historian of the merchant guild of Mexico City. She reads the council's and the guild's own papers and argues that local interests beat the crown's limits.",
+      "position": {
+        "proximity": "Appeared in 2005",
+        "category": "later scholarship",
+        "focus": "How Mexico City's merchants got round the limits on the Pacific trade."
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "PT-S06",
+      "record": "Luis Capoche, *Relación general de la Villa Imperial de Potosí* (1585). Modern edition: Biblioteca de Autores Españoles vol. 122, ed. Lewis Hanke, Madrid, 1959. Reached through Lane only (his nn. 9, 11, 12: pp. 158–159).",
+      "form": "Primary document — manuscript report",
+      "language": "Spanish",
+      "accessLevel": "unverified",
+      "locator": "EDITORIAL-TODO",
+      "perspective": "Spanish mine and refinery owner resident at Potosí, reporting to the viceroy. Close to the process; describing a labour system he benefited from, to the authority governing it.",
+      "position": {
+        "proximity": "Resident at Potosí; contemporary; close to the process",
+        "role": "Spanish mine and refinery owner",
+        "audience": "The viceroy",
+        "interests": "Describing a labour system he benefited from, to the authority governing it",
+        "category": "colonial elite"
+      },
+      "lineage": {
+        "isRoot": true,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "PT-S07",
+      "record": "Alonso Mesía Venegas, \"Memorial del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios\", 1603 (the editor's date; the copy printed is addressed to Rodrigo de Aguiar y Acuña and dated 1607 by the editor), in Rubén Vargas Ugarte, \"Pareceres jurídicos en asuntos de Indias (Conclusión)\", *Derecho* (PUCP) 12 (1952), pp. 10–31, and the Jesuit paper of 1610 printed in the same volume, pp. 39–43 (on the page image). DOI 10.18800/derechopucp.195201.001. CC BY 4.0 per Crossref. Also in the Lima book of 1951 (about pp. 112–113 for the headman, by the journal's 84-page gap); earlier printed, with many errors, in Lorente, *Relaciones de los Virreyes*, vol. 2; and, per Zagalsky, in Torres de Mendoza, ed., 1866, vol. 6, pp. 118–165.",
+      "form": "Primary document (a memorial)",
+      "language": "Spanish",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.18800/derechopucp.195201.001",
+      "perspective": "A Jesuit priest writing for the viceroy, then for a member of the Council of the Indies. An eyewitness at Potosí (p. 30). He reports a headman's words in 1601 and says the viceroy acted on many of his points. Signed \"ALONSO MESSIA\".",
+      "position": {
+        "proximity": "Contemporary, about 1603 or the copy of 1607",
+        "role": "priest",
+        "audience": "the viceroy",
+        "interests": "how to carry out, or not carry out, an order that would end personal service",
+        "category": "church"
+      },
+      "lineage": {
+        "isRoot": true,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "PT-S08",
+      "record": "Descripción de la villa y minas de Potosí, año de 1603 (anonymous), in M. Jiménez de la Espada, ed., *Relaciones geográficas de Indias: Perú*, vol. 2 (Madrid, 1885), pp. 113–136 (pp. 121–124, 129–131, 134, 136 on the page image). A copy by Muñoz, made at Seville on 8 April 1784, which the editor calls \"bastante incorrecta\"; a second copy is collated in the notes.",
+      "form": "Primary document (a report)",
+      "language": "Spanish",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "Anonymous. Dated 1603 by the copyist's heading and by its own \"este año de 603\" (p. 131). It names no commissioner.",
+      "position": {
+        "proximity": "Contemporary; dated 1603"
+      },
+      "lineage": {
+        "isRoot": true,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "PT-S09",
+      "record": "Rubén Vargas Ugarte, introduction to \"Pareceres jurídicos en asuntos de Indias\", *Derecho* (PUCP) 11 (1951), pp. 7, 23–24 (on the page image). DOI 10.18800/derechopucp.195101.001. CC BY 4.0 per Crossref.",
+      "form": "Scholarship (an editor's introduction)",
+      "language": "Spanish",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://doi.org/10.18800/derechopucp.195101.001",
+      "perspective": "Editor of a collection limited to the Jesuit opinions of Peru (p. 7). Frames the 1601 cédula, Velasco's letter of 1 May 1603, and the memorial. He is a Jesuit historian.",
+      "position": {
+        "proximity": "Appeared in 1951",
+        "category": "later scholarship"
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "PT-S10",
+      "record": "Paula C. Zagalsky, \"La mita de Potosí: una imposición colonial invariable en un contexto de múltiples transformaciones (siglos XVI-XVII; Charcas, virreinato del Perú)\", *Chungará* 46, no. 3 (2014), 375–395 (pp. 375, 378, 388, 389 on the page image). DOI 10.4067/s0717-73562014000300005.",
+      "form": "Scholarship (journal article)",
+      "language": "Spanish",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "Licence not stated on the file or in Crossref. Quotes kept short.",
+      "perspective": "Argues the draft's quotas stayed nearly unchanged from 1578 to 1610. She calls Mesía Venegas \"el jesuita\" (pp. 378, 388). She quotes Platt and others (2006) for the 1582 *Memorial de Charcas*.",
+      "position": {
+        "proximity": "Appeared in 2014",
+        "category": "later scholarship"
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "PT-S11",
+      "record": "Heidi V. Scott, \"The Potosí Mita and the Geological Foundations of a Colonial Debate\", in Rossana Barragán and Paula C. Zagalsky, eds., *Potosí in the Global Silver Age (16th–19th Centuries)* (Leiden: Brill, 2023), p. 125 (on the page image). CC BY-NC-ND 4.0.",
+      "form": "Scholarship (book chapter)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "A chapter mostly on the eighteenth century (Cañete, Villava); one general line on colonial critics.",
+      "position": {
+        "proximity": "Appeared in 2023",
+        "category": "later scholarship"
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "PT-S12",
+      "record": "Paula C. Zagalsky, \"Lords of Mines and Mills during the First Great Silver Boom of Potosí (1569–1610)\", same volume, pp. 299–300 (p. 299 on the page image; the table on p. 300 text layer)",
+      "form": "Scholarship (book chapter)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "Counts the 1578 and 1610 allotments to the owners.",
+      "position": {
+        "proximity": "Appeared in 2023",
+        "category": "later scholarship"
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "PT-S13",
+      "record": "Mariano Bonialian, \"The Silver of Potosí, 1580–1630\", same volume, pp. 250, 259–260 (on the page image)",
+      "form": "Scholarship (book chapter)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "Argues for Potosí silver on the Pacific ships; hedges. A figure of his comes from Borah.",
+      "position": {
+        "proximity": "Appeared in 2023",
+        "category": "later scholarship"
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "PT-S14",
+      "record": "Julio Aguilar, \"Water for the Monarchy of the World\", same volume, pp. 190–191 and note 60 (p. 190 on the page image; p. 191 text layer)",
+      "form": "Scholarship (book chapter)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "EDITORIAL-TODO",
+      "perspective": "Reports the 1610 meeting and the Jesuit rector's remarks, from the Vargas Ugarte papers.",
+      "position": {
+        "proximity": "Appeared in 2023",
+        "category": "later scholarship"
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    },
+    {
+      "id": "PT-S15",
+      "record": "José de Acosta, *Historia natural y moral de las Indias* (Seville, 1590). English: *The Natural and Moral History of the Indies*, from Edward Grimston's 1604 translation, ed. Clements R. Markham (Hakluyt Society, London, 1880), vol. 1, Book 4, ch. 7, pp. 201–203.",
+      "form": "Primary treatise, in an early English translation (1604 spelling)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "accessPath": "https://archive.org/details/naturalmoralhist01acos",
+      "perspective": "Jesuit missionary and naturalist writing for a European readership. A different edition and language from Potosí's S02.",
+      "position": {
+        "proximity": "Contemporary; writing around 1590",
+        "role": "Jesuit missionary and naturalist",
+        "audience": "A European readership",
+        "category": "church"
+      },
+      "lineage": {
+        "isRoot": true,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
+    }
+  ]
+}

@@ -971,6 +971,10 @@
       "seville-1603": {
         "name": "Seville, 1603",
         "action": "Go to this moment."
+      },
+      "potosi-1603": {
+        "name": "Potosí, 1603",
+        "action": "Go to this moment."
       }
     },
     "indexNoMarkerMetaById": {

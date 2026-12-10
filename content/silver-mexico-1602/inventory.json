@@ -877,6 +877,10 @@
         "name": "Seville, 1603",
         "action": "Go to this moment."
       },
+      "potosi-1603": {
+        "name": "Potosí, 1603",
+        "action": "Go to this moment."
+      },
       "hirado-1613": {
         "name": "Hirado, 1613",
         "action": "Go to this moment."
@@ -1000,7 +1004,7 @@
       "MS-7": "The selected Event and its connected Place are outside the current view. Reset the view to show all four markers.",
       "MS-8": "Loading Mexico City, 1602.",
       "MS-9": "The basemap could not be loaded. The marker and the list beneath the map are still available.",
-      "MS-10": "The world. Three 1602 moments: Mexico City, Manila and Haicheng. Mexico City has its own ring. Haicheng, in Fujian, where the licences for ships to Manila were issued, lies too close to Manila to be drawn apart, so the two share one ring; choose it to see both. Researched legs are drawn: Manila by sea to Acapulco and by road to Mexico City; Fujian to Manila and back, and Manila to Haicheng (two Connections drawn as one line); Peru by sea to Acapulco and west to Manila; and Seville to Veracruz and home by Havana. Sea legs are approximate. A dotted tie to Potosí is one historian's reading. Select a moment to go to it, or choose Haicheng, 1602 from the index.",
+      "MS-10": "The world. Three 1602 moments: Mexico City, Manila and Haicheng. Mexico City has its own ring. Haicheng, in Fujian, where the licences for ships to Manila were issued, lies too close to Manila to be drawn apart, so the two share one ring; choose it to see both. Researched legs are drawn: Manila by sea to Acapulco and by road to Mexico City; Fujian to Manila and back, and Manila to Haicheng (two Connections drawn as one line); Peru by sea to Acapulco and west to Manila; and Seville to Veracruz and home by Havana. Sea legs are approximate. A dotted tie to Potosí is two historians' reading. Select a moment to go to it, or choose Haicheng, 1602 from the index.",
       "MS-11": "Mexico and the Pacific. The 1602 view is one point at this scale, at Mexico City. The ocean to the west is the one the ships from Manila crossed; Manila lies beyond the edge of this view. Zoom in or reset the view to see the marker.",
       "MS-12": "Mexico and Central America. The 1602 view is one point at Mexico City at this scale. Acapulco, the port, is drawn at the closer view. Zoom in or reset the view to see both."
     },

@@ -819,6 +819,10 @@
         "name": "Seville, 1603",
         "action": "Go to this moment."
       },
+      "potosi-1603": {
+        "name": "Potosí, 1603",
+        "action": "Go to this moment."
+      },
       "hirado-1613": {
         "name": "Hirado, 1613",
         "action": "Go to this moment."

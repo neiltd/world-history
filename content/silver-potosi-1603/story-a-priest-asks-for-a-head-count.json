@@ -1,0 +1,1238 @@
+{
+  "id": "a-priest-asks-for-a-head-count",
+  "title": "A priest asks for a head count",
+  "learnerQuestion": "In 1603 a priest wrote to the viceroy of Peru about a royal order on forced labour. He wanted the Indians living at Potosí counted. What was the count for, and what did the order leave out?",
+  "sensitiveContentNotice": "This Story is about forced labour at Potosí. It also mentions people bought as slaves. One part, \"What the draft cost\", tells of deaths at work, from sickness and on the road, mercury poisoning, children and women at work, drafted families made to serve sexually, and a father who pawned his daughter and spoke of killing himself.",
+  "sensitive": true,
+  "header": {
+    "whenLine": "1603 view · Events 1585–1603 · approximate",
+    "whereLine": "Potosí, in the Viceroyalty of Peru",
+    "whereLineClaimIds": [
+      "PT-R1"
+    ]
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "paragraphs": [
+        [
+          {
+            "text": "In 1601 the king of Spain sent his viceroy in Peru an order, called a *cédula*. It forbade the personal service of the Indians, which is the word the records use for the peoples of the Andes. That included sending them to the mines.",
+            "claimIds": [
+              "PT-C39"
+            ]
+          },
+          {
+            "text": "At Potosí, the silver mountain, that service was the *mita*: a draft that sent men from the highlands, in turns, to the mines and the mills.",
+            "claimIds": [
+              "PT-C01"
+            ]
+          },
+          {
+            "text": "In 1603 the viceroy, Luis de Velasco, wrote to the king that he could not carry the order out.",
+            "claimIds": [
+              "PT-C40"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "A priest wrote the viceroy a memorial, a written statement sent to an official, on the same question. The editor who printed it dates it 1603. The memorial has no date of its own. The copy we have is addressed to a member of the Council of the Indies, and its editor dates that copy 1607.",
+            "claimIds": [
+              "PT-C16",
+              "PT-C43"
+            ]
+          },
+          {
+            "text": "The priest wrote that the order could not be fully carried out. He wanted the Indians at Potosí counted. Some said there were more than 50,000, others 50,000 at most, others 80,000 and more. Nobody, he wrote, had registered them.",
+            "claimIds": [
+              "PT-C44",
+              "PT-C41"
+            ]
+          },
+          {
+            "text": "What would a count have been for? To move the draft from far provinces to people who already lived near the mountain. It would not have ended the draft. That is the Story.",
+            "claimIds": [
+              "PT-C44",
+              "PT-C41"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "id": "orient",
+      "paragraphs": [
+        [
+          {
+            "text": "Potosí in 1603 was a town of 14 parishes. An unsigned description dated that year says 13 of the parishes were Indian and one was for Spaniards.",
+            "claimIds": [
+              "PT-C08"
+            ]
+          },
+          {
+            "text": "It counts more than 30,000 Indians in the trades it lists, living with their wives and children, and more than another 30,000 in other work. Lane gives the total as at least 60,000. Newson gives about 60,000. They may both take it from the description, so we do not count them as separate confirmations.",
+            "claimIds": [
+              "PT-C08"
+            ]
+          },
+          {
+            "text": "It counts 4,000 Spaniards and 2,000 women, from the priests' list, and 24 shops selling clothing from Castile. It says 450 Black men and women arrived each year from Brazil, at 250 pesos each. Lane calls them enslaved Africans. People were bought and sold there.",
+            "claimIds": [
+              "PT-C09"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The draft was the *mita*. Toledo, the viceroy, set it up between 1573 and 1575. Whole families from sixteen provinces came under their caciques, the Indian lords of their villages. More than 40,000 people made the trip each year, and each household went about every seventh year.",
+            "claimIds": [
+              "PT-C01"
+            ]
+          },
+          {
+            "text": "In 1578 he fixed the large *mita* at about 14,200 Indians and the ordinary one, the third that worked each week, at about 4,400.",
+            "claimIds": [
+              "PT-C01"
+            ]
+          },
+          {
+            "text": "*Mita* work was not unpaid, and it was not slavery. Lane writes that it was 'coerced and vastly undercompensated'.",
+            "claimIds": [
+              "PT-C03"
+            ]
+          },
+          {
+            "text": "By 1600, Lane writes, the draft numbered about 10,000 workers, and over half the mineworkers in town were paid wages. The owners' guild fought to keep the draft to the end of the colonial period.",
+            "claimIds": [
+              "PT-C07"
+            ]
+          }
+        ]
+      ],
+      "accounts": {
+        "voices": [
+          {
+            "id": "record",
+            "label": "The memorial, or a record of the time"
+          },
+          {
+            "id": "historian",
+            "label": "A historian"
+          }
+        ],
+        "rows": [
+          {
+            "id": "free",
+            "label": "Were the paid workers free?",
+            "classBadgeClaimId": "PT-C05",
+            "cells": [
+              [
+                {
+                  "text": "The description of 1603 reports, in one place, 4,000 drafted men and 600 paid volunteers in the mines, and in another place 5,000 and 1,000. It puts a drafted man's pay at about 2 pesos and a half a week and a paid worker's at 9 pesos. In the mills it reports 600 drafted men and 4,000 paid ones, at about 7 reales a day.",
+                  "claimIds": [
+                    "PT-C06",
+                    "PT-C37"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "Barragán argues that many of the paid workers, the *mingas*, were drafted *mitayos* working in their two rest weeks. She gives Peter Bakewell's view as 'voluntarily undertaken'. We see Bakewell only through her. Lane writes that the paid workers were 'usually more skilled', which does not say whether they were different men.",
+                  "claimIds": [
+                    "PT-C05"
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": "how-many",
+            "label": "How many provinces, and how many men",
+            "figures": {
+              "columns": [
+                "The figure",
+                "What it counts"
+              ],
+              "rows": [
+                {
+                  "label": "Barragán, 2017, on 1577 to 1578",
+                  "cells": [
+                    "16 provinces, 139 villages; about 3,800 men a week, from a pool of about 14,181",
+                    "men and families drafted; the weekly group"
+                  ]
+                },
+                {
+                  "label": "Zagalsky, 2014, on Toledo's allotment of 1578",
+                  "cells": [
+                    "16 named corregimientos; about 14,200 in the large mita and about 4,400 in the ordinary; about 13,400 a year from 1578 to 1610",
+                    "men allotted in the viceroys' lists, on paper"
+                  ]
+                },
+                {
+                  "label": "Lane, 2019, on Toledo's census of 1572",
+                  "cells": [
+                    "17 districts; 13,500 men at any time, 4,500 underground; about 10,000 mita workers by 1600",
+                    "men allotted, then the draft as a whole"
+                  ]
+                },
+                {
+                  "label": "The memorial, 1603",
+                  "cells": [
+                    "the present mita 12,600; the three mitas 37,800",
+                    "Indians in the draft's groups, by the memorial's count"
+                  ]
+                },
+                {
+                  "label": "The 1603 description",
+                  "cells": [
+                    "4,000 drafted and 600 paid in the mines; or 5,000 and 1,000 on a later page",
+                    "men at work in the mountain"
+                  ]
+                },
+                {
+                  "label": "Zagalsky, 2023, on the lists of 1578 and 1610",
+                  "cells": [
+                    "4,389 and 4,413 mitayos given out; 288 owners, then 140",
+                    "mitayos allotted to mine and mill owners"
+                  ]
+                }
+              ],
+              "emptyCellText": "No figure on the page.",
+              "claimIds": [
+                "PT-C01",
+                "PT-C02",
+                "PT-C07",
+                "PT-C46",
+                "PT-C44",
+                "PT-C37",
+                "PT-C36"
+              ]
+            },
+            "thirdVoice": {
+              "label": "What the figures can show",
+              "segments": [
+                {
+                  "text": "These figures count different things: men allotted, men at work, families, and groups taking turns. Lane counts seventeen districts, and Barragán and Zagalsky sixteen provinces; we do not know that they count the same units. The memorial's three *mitas* are three groups serving in turn, one after another. Toledo's weekly thirds are a different split. The rows cannot be added, and none is the right one.",
+                  "claimIds": [
+                    "PT-C01",
+                    "PT-C02",
+                    "PT-C44"
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "closingParagraphs": [
+        [
+          {
+            "text": "Lane writes that the description of 1603 was 'evidently commissioned' by the viceroy, Luis de Velasco, and that reforming the *mita* was one of his aims. The description names no commissioner, and none of Lane's notes gives one.",
+            "claimIds": [
+              "PT-C10"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The king's order of 1601, which the viceroy had to answer, listed twelve things it forbade. They included any allotment of Indians to mines of any metal, and the draining of mines with Indians as far as possible.",
+            "claimIds": [
+              "PT-C39"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "id": "people",
+      "paragraphs": [
+        [
+          {
+            "text": "Luis Capoche owned a mill at Potosí. In 1585 he wrote to 'Your Excellency' of a mine called La Muñiza. The royal inspector, Francisco de Oruño, had ordered work stopped until repairs were made. The owner appealed.",
+            "claimIds": [
+              "PT-C13"
+            ]
+          },
+          {
+            "text": "Two days later the mine fell in on all 28 Indians working the night shift. The owner was jailed and fined 8,000 pesos, shared between the crown's chamber and the widows by their number of children. Capoche wrote that 'we could say it was rather blood than ore'.",
+            "claimIds": [
+              "PT-C13"
+            ]
+          },
+          {
+            "text": "He also wrote that more than fifty of the wounded Indians in the hospital died each year, and that officials were pursuing more than seventy criminal cases over Indian deaths. He called the mountain a 'fierce beast' that 'swallows them alive'. Lane notes that Capoche was 'a direct beneficiary of the mita'.",
+            "claimIds": [
+              "PT-C14"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 1596 the Jesuit Antonio de Ayáns wrote one of the broadest attacks on the *mita*. He wrote most about the trek to the mines. He said regional governors made drafted families serve in their houses and fields, buy goods they did not want and pay overcharged taxes, 'and even to serve them sexually in way stations'. He did not ask to end the *mita*, only for the law to be enforced.",
+            "claimIds": [
+              "PT-C12"
+            ]
+          },
+          {
+            "text": "Ayáns counted what it cost to live at Potosí: at least 26 pesos a month, against wages of 'scarcely 10 pesos'.",
+            "claimIds": [
+              "PT-C04"
+            ]
+          },
+          {
+            "text": "About 1600 a friar, Diego de Ocaña, spent nearly fifteen months in Potosí, where he had come to beg alms. He called the mountain 'a portrait of hell to enter inside'.",
+            "claimIds": [
+              "PT-C15"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 1582 the leading headmen of the Charcas region presented a petition. A historian says it centred on Indian deaths at Potosí. It said that in the town a very great number of the natives had died, some in the mines, some of quicksilver, and some of 'a thousand sicknesses'. We have it only as Paula Zagalsky quotes it from other historians.",
+            "claimIds": [
+              "PT-C45"
+            ]
+          },
+          {
+            "text": "Those who came to Potosí walked a long way. From Chucuito, on Lake Titicaca, about 2,200 workers went each year around 1600. The walk was 500 kilometres, took nearly two months, and their wives and children went with them.",
+            "claimIds": [
+              "PT-C22"
+            ]
+          },
+          {
+            "text": "A report said it saw about 7,000 people on that road, with over 30,000 animals. It said only 2,000 returned. Of the other 5,000, it said, 'some die and others stay in Potosí or the nearby valleys because they have no cattle for the return journey'. It does not say how many died.",
+            "claimIds": [
+              "PT-C22"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Work in the mills was 'nearly as hazardous as working in a mine', Lane writes: 'daily exposure to clouds of silica dust and toxic substances like mercury, lead, and zinc'.",
+            "claimIds": [
+              "PT-C24"
+            ]
+          },
+          {
+            "text": "Linda Newson writes that underground the workers faced dangerous gases and poor ladders, that 'several hundred died in accidents each year', and that people in the processing of silver ores 'often suffered from mercury poisoning'. Accounts from the colonial period say the same of the refineries at Potosí.",
+            "claimIds": [
+              "PT-C24",
+              "PT-R5"
+            ]
+          },
+          {
+            "text": "The 1603 description counts over 1,000 Indians, boys and women among them, gleaning ore from the waste, and over 400 boys clearing metal for a peso a day.",
+            "claimIds": [
+              "PT-C37"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "A headman owed the draft a fixed number of men. When some had died, fled or could not come, the mine lords made him hire others at his own cost, nine pesos a week for each missing man, the memorial says.",
+            "claimIds": [
+              "PT-C18"
+            ]
+          },
+          {
+            "text": "The priest Mesía Venegas wrote in his memorial that it was certain a headman came in 1601, weeping, to the cell of a Jesuit father. Here are the words as the memorial gives them.",
+            "claimIds": [
+              "PT-C18",
+              "PT-C16"
+            ]
+          }
+        ]
+      ],
+      "sensitiveNotice": "This part tells of deaths in the mines and mills, of deaths from sickness and on the road to Potosí, of mercury poisoning, and of children and women at work. It tells of drafted families made to serve sexually at way stations. It quotes in full a headman who had pawned his daughter and spoke of killing himself.",
+      "accounts": {
+        "voices": [
+          {
+            "id": "english",
+            "label": "In English"
+          },
+          {
+            "id": "spanish",
+            "label": "The memorial's Spanish",
+            "lang": "es"
+          }
+        ],
+        "rows": [
+          {
+            "id": "headman",
+            "label": "What the headman said, 1601",
+            "cells": [
+              [
+                {
+                  "text": "Father, I am obliged to deliver 31 Indians, and for six months I have been short 16 of them, and each week I have paid 126 pesos to hire them, and for this I have sold a mule I had, my llamas and my clothes, and I have looked for silver on loan, raising a levy among my Indians; and having no remedy to deliver the Indians, last week I pawned a daughter I have to a Spaniard, so that he would lend me the 64 pesos I was short, and next week I do not know what to do, except to hang myself.",
+                  "claimIds": [
+                    "PT-C18"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "Padre, yo estoy obligado á entregar 31 indios, y destos há seis meses que me faltan 16, y cada semana los he enterado y pagado 126 pesos en alquilarlos, y para esto he vendido una mula que tenía, mis carneros y mis vestidos que tenía, y he buscado plata prestada, echando derrama entre mis indios; y no teniendo remedio para entregar los indios, la semana pasada empeñé una hija que tengo, á un español, porque me prestase 64 pesos que me faltaban, y la semana que viene, no sé que hacerme, sino ahorcarme",
+                  "claimIds": [
+                    "PT-C18"
+                  ]
+                }
+              ]
+            ],
+            "thirdVoice": {
+              "label": "How these words reach us",
+              "segments": [
+                {
+                  "text": "A headman said these words, weeping, to a Jesuit father in 1601. A priest, Mesía Venegas, wrote them into his memorial and wrote that the report was certain. The memorial does not say the father was the writer; Lane guesses he was. The copy printed is addressed to a member of the Council of the Indies, and its editor dates that copy 1607. Zagalsky retells the same page, so she is not a second witness. Lane gives the same words in his English (2019, p. 76). The English here is ours. The memorial's word for llamas is *carneros*.",
+                  "claimIds": [
+                    "PT-C18"
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "dead",
+            "label": "Three counts of the dead, kept apart",
+            "figures": {
+              "columns": [
+                "The figure",
+                "What it counts"
+              ],
+              "rows": [
+                {
+                  "label": "Capoche, 1585",
+                  "cells": [
+                    "more than fifty a year",
+                    "wounded Indians who died in the hospital"
+                  ]
+                },
+                {
+                  "label": "Newson, 2006",
+                  "cells": [
+                    "several hundred a year",
+                    "deaths in accidents at Potosí; no source on her page"
+                  ]
+                },
+                {
+                  "label": "The Chucuito report, about 1600",
+                  "cells": [
+                    "2,000 of about 7,000 returned; \"some die and others stay\"",
+                    "people who did not come back from the road, families among them"
+                  ]
+                }
+              ],
+              "emptyCellText": "No figure on the page.",
+              "claimIds": [
+                "PT-C14",
+                "PT-C24",
+                "PT-C22"
+              ]
+            },
+            "thirdVoice": {
+              "label": "What the figures can show",
+              "segments": [
+                {
+                  "text": "These three count different things: the wounded who died in one hospital, deaths in accidents, and people who did not come back from a road. None is a count of all the dead, and none is added to another.",
+                  "claimIds": [
+                    "PT-C14",
+                    "PT-C24",
+                    "PT-C22"
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "closingParagraphs": [
+        [
+          {
+            "text": "The priest was an eyewitness who had spent time at Potosí, Lane writes. He wrote that the work in the mines is 'tremendous', that when the mines hit water the men are made to work in it, and that a man might climb twenty statures, about 33 metres, 'clinging to a rope with no place to stop and catch his breath'.",
+            "claimIds": [
+              "PT-C19"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "None of these voices is a *mitayo*. Lane writes that priests and royal magistrates often denounced the *mita* in writing, 'whereas only a few native Andean opinions have survived'.",
+            "claimIds": [
+              "PT-C48"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "id": "complicate",
+      "paragraphs": [
+        [
+          {
+            "text": "The memorial begins with a question: what must the viceroy do about the king's order, and what can he leave undone 'with a good conscience'?",
+            "claimIds": [
+              "PT-C16",
+              "PT-C39"
+            ]
+          },
+          {
+            "text": "The priest wrote that the order could not be fully carried out. If it could be, he wrote, it would be 'the greatest remedy' for the kingdom. Since it could not, he asked the viceroy to find out the state of the land afresh, from people with experience in every district, and to act on what he learned.",
+            "claimIds": [
+              "PT-C41"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Some, he wrote, proposed another way. Instead of bringing Indians in from the villages, all the Indians already at Potosí would be registered, 'of whom there are without doubt more than fifty thousand', not counting those coming and going. The three *mitas*, 37,800 Indians, would be filled from them. The present *mita*, which leaves at the year's end, is 12,600. They would be spared other service and settled by their communities in old towns near Potosí that stood empty.",
+            "claimIds": [
+              "PT-C44"
+            ]
+          },
+          {
+            "text": "This would not end the draft. It would move it: from the far provinces to people who already lived near the mountain.",
+            "claimIds": [
+              "PT-C44",
+              "PT-C41"
+            ]
+          },
+          {
+            "text": "Nobody knew how many there were. Some said 50,000 at most, others 80,000 and more. Mesía Venegas wrote that nobody could vouch for any count, and asked the viceroy to find out. Two good instructions and two diligent Christian men would be enough, he wrote.",
+            "claimIds": [
+              "PT-C44"
+            ]
+          },
+          {
+            "text": "If settling Potosí could be done, he wrote, 'no one doubts' it is the most fitting.",
+            "claimIds": [
+              "PT-C44"
+            ]
+          },
+          {
+            "text": "Mangan writes that the city's economy needed more workers than the draft could give, so Potosí welcomed Indians and mestizos who came for wages, and that by the early seventeenth century thousands of Indians in its parishes were not drafted men.",
+            "claimIds": [
+              "PT-C23"
+            ]
+          }
+        ]
+      ],
+      "accounts": {
+        "voices": [
+          {
+            "id": "record",
+            "label": "The memorial, or a record of the time"
+          },
+          {
+            "id": "historian",
+            "label": "A historian"
+          }
+        ],
+        "rows": [
+          {
+            "id": "reform",
+            "label": "Was the plan a reform?",
+            "classBadgeClaimId": "PT-C27",
+            "cells": [
+              [
+                {
+                  "text": "The memorial says the king's order would be the greatest remedy if it could be carried out, and proposes to fill the three *mitas* from the Indians already registered at Potosí. In 1610 the Jesuits of Potosí wrote that settling Indians near the mines by order, willing or not, must be refused, and that the Indians should be asked and settle only of their own free consent.",
+                  "claimIds": [
+                    "PT-C41",
+                    "PT-C44",
+                    "PT-C27"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "Lane calls the Jesuits' plan of 1610 'the same plan put forth by Mesía Venegas', and writes that forced labour 'would simply be more concentrated'. The memorial's editor wrote in 1951 that the priest was not for ending personal service, and that the Jesuits of 1610 favoured settling voluntary Indians. Scott writes that most colonial critics did not ask for the *mita*'s abolition.",
+                  "claimIds": [
+                    "PT-C27",
+                    "PT-C42",
+                    "PT-C35"
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": "lived",
+            "label": "How many Indians lived at Potosí",
+            "classBadgeClaimId": "PT-C25",
+            "figures": {
+              "columns": [
+                "The figure",
+                "What it counts"
+              ],
+              "rows": [
+                {
+                  "label": "Some who wanted the registry, in the memorial, 1603",
+                  "cells": [
+                    "more than 50,000, not counting those coming and going",
+                    "Indians at Potosí"
+                  ]
+                },
+                {
+                  "label": "Those who thought it could not be done, in the memorial, 1603",
+                  "cells": [
+                    "50,000 at most",
+                    "Indians at Potosí, all told"
+                  ]
+                },
+                {
+                  "label": "Others, in the memorial, 1603",
+                  "cells": [
+                    "80,000 and more",
+                    "Indians at Potosí"
+                  ]
+                },
+                {
+                  "label": "The 1603 description",
+                  "cells": [
+                    "more than 30,000, and more than another 30,000",
+                    "Indians in the trades it lists, and in other work, in 14 parishes"
+                  ]
+                },
+                {
+                  "label": "The 1603 description, in a passage on maize",
+                  "cells": [
+                    "more than 120,000 \"almas\"; its second copy reads 130,000",
+                    "quoted as printed; the passage does not say who is counted"
+                  ]
+                },
+                {
+                  "label": "Lane, 2019",
+                  "cells": [
+                    "about 50,000 in 1572; some 76,000 by 1611",
+                    "Indians in the Indian parishes"
+                  ]
+                },
+                {
+                  "label": "Mangan, 2005",
+                  "cells": [
+                    "perhaps 120,000 in the 1570s; an estimated 160,000 by 1600",
+                    "all residents"
+                  ]
+                },
+                {
+                  "label": "Mangan, 2005, from a census of 1611",
+                  "cells": [
+                    "160,000, of them 76,000 Indians",
+                    "all residents; Indians"
+                  ]
+                },
+                {
+                  "label": "Zagalsky, 2014, on 1610",
+                  "cells": [
+                    "160,000 inhabitants, 80 per cent Indigenous",
+                    "all residents"
+                  ]
+                },
+                {
+                  "label": "Newson, 2006",
+                  "cells": [
+                    "about 60,000 resident in 1603; about 19,000 \"employed directly in mining\"",
+                    "Indians; her figures, with no source on her page"
+                  ]
+                }
+              ],
+              "emptyCellText": "No figure on the page.",
+              "claimIds": [
+                "PT-C25"
+              ]
+            },
+            "thirdVoice": {
+              "label": "What the figures can show",
+              "segments": [
+                {
+                  "text": "The rows count different things: all residents, Indians only, Indians in the trades the describer listed. Lane's and Newson's 60,000 may come from the description, so they are not separate confirmations. Zagalsky's 80 per cent does not match 76,000 of 160,000, which is under half. We choose none.",
+                  "claimIds": [
+                    "PT-C25"
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "closingParagraphs": [
+        [
+          {
+            "text": "The priest had a second idea: a grain market at Potosí, 'like those in Seville and populous cities of Spain', stocked from the tribute in kind of four provinces, Omasuyo, Pacajes, Chucuito and Paria, and sold cheaply to the Indians.",
+            "claimIds": [
+              "PT-C17"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Lane writes that the priest's suggestions 'were ignored', in the paragraph about the granary. The memorial's own closing note says the viceroy took up many of its points, and does not name them.",
+            "claimIds": [
+              "PT-C17"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The draft ran through the Indians' own lords. Caciques counted the workers and filled the quotas, and Toledo named five captains of the *mita*. Some grew rich, and notary records show several bought enslaved Africans.",
+            "claimIds": [
+              "PT-C21"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The priest was a man of his time. In the same memorial he wrote that on a feast day he saw three public drinking parties in Potosí, and that in their old idolatry the Indians 'could not have occupied themselves in this exercise with greater security and devotion'. He asked that the chicha be poured out, and that caciques who allowed it be jailed six days, then twelve.",
+            "claimIds": [
+              "PT-C20"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Whether the viceroy ordered the count, no page we have says.",
+            "claimIds": []
+          }
+        ]
+      ]
+    },
+    {
+      "id": "resolve",
+      "paragraphs": [
+        [
+          {
+            "text": "About 1604, at the end of his term, Velasco wrote a report for his successor, the Count of Monterrey. Of Potosí he wrote that 'the greatest and main one' of the province's great things is Potosí, 'because from it flows the substance that supports the whole of Peru'.",
+            "claimIds": [
+              "PT-C32"
+            ]
+          },
+          {
+            "text": "Royal officers in Lima reported that after his rule over a million Potosí pesos a year left without paying the *avería* tax, 'and most of it is sent from Acapulco to China'.",
+            "claimIds": [
+              "PT-C33"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The copy of the memorial we have is addressed to Rodrigo de Aguiar y Acuña, of the Council of the Indies, and its editor dates that copy 1607. A note at its end says Velasco took up 'with great zeal' the remedy of many of the things noted in it. The note does not say which.",
+            "claimIds": [
+              "PT-C43"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 1609 the king, persuaded two years before by the viceroys of Mexico and Peru that the way to curb illegal shipments of Andean silver was to allow it, authorised 200,000 ducados a year to New Spain, and cut the ships between the two viceroyalties from three to two. Del Valle Pavón adds that a viceroy named Luis de Velasco II asked the king, without success, to raise the limit on Peruvian silver sent to Acapulco.",
+            "claimIds": [
+              "PT-C30"
+            ]
+          },
+          {
+            "text": "From at least 1610 the *mita* turned into a payment in cash. The communities that served were shrinking, Barragán writes, mainly from disease, and many Indians left to escape it. For 1608 Cole estimated that a fifth of the annual draft was delivered in money. By 1615, other estimates say, a quarter of those drafted paid to put off their service.",
+            "claimIds": [
+              "PT-C26"
+            ]
+          },
+          {
+            "text": "In 1610 several Jesuits at the Potosí college, with some mine and mill owners, gave an opinion on reform at a meeting the viceroy had asked for. Their paper refused settling Indians near Potosí by order, and proposed asking the Indians and settling those who agreed, of their own free consent. Lane reads it as the same plan the priest had put, with forced labour 'more concentrated'. The paper and its editor describe a plan of free choice.",
+            "claimIds": [
+              "PT-C27"
+            ]
+          },
+          {
+            "text": "About 1610 the corregidor of Potosí, Rafael Ortiz de Sotomayor, reported that very few Indians had gone back to their settlements, that so many had fled that the work of those who stayed was excessive, that many hid in remote places, and that some had gone to the farms of rich Spaniards and Indians in other provinces.",
+            "claimIds": [
+              "PT-C47"
+            ]
+          },
+          {
+            "text": "A census of 1611 registered 160,000 people at Potosí, Mangan writes, 76,000 of them Indians. Under Crown policy, she notes, the Indian population would never have reached 76,000: it would have held only drafted men and a small group of *yanaconas*, Mangan's word.",
+            "claimIds": [
+              "PT-C28"
+            ]
+          },
+          {
+            "text": "In 1617 a headman of Chucuito complained that he could muster only 1,194 of the 1,854 workers demanded of him in 1613. Lane writes that the *mita* was 'slowly killing off one of the highlands' most fecund provinces'.",
+            "claimIds": [
+              "PT-C29"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The draft was outlawed in 1812 by the parliament at Cádiz. It 'sputtered on' until Simón Bolívar declared it over in 1825.",
+            "claimIds": [
+              "PT-C31"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 1951 the memorial's editor, Rubén Vargas Ugarte, judged that on settling Potosí the priest's 'argument falters'. Men of the time, he wrote, admitted that force was done to the Indian and his right as a free man was violated, but appealed to the State's need, a sacrifice that 'today no one would admit'.",
+            "claimIds": [
+              "PT-C42"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "No source we have read says that the count was made, or that the draft ended in these years.",
+            "claimIds": []
+          }
+        ]
+      ],
+      "paragraphDates": [
+        "about 1604 · approximate",
+        "1607 · year",
+        "1608 to 1617 · approximate",
+        "1812 and 1825 · year",
+        "1951 · year",
+        null
+      ]
+    },
+    {
+      "id": "next",
+      "paragraphs": [
+        [
+          {
+            "text": "Silver from Peru went by sea to Acapulco and on to Manila, the letters of the time say. Two historians, Lane and Bonialian, write that some of it was Potosí's. The Story \"The spring ships\" tells how that silver was spent at Manila in 1602.",
+            "claimIds": [
+              "PT-R4",
+              "PT-C34"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "A different count is in \"The port that had money to spare\". The Jesuit José de Acosta wrote about 1590 that a third, even a half, of Potosí's silver never entered the registers and so was never taxed. It is a count of silver, not of people.",
+            "claimIds": [
+              "PT-R6"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "**Not yet researched.** This Story has one researched link, to Manila 1602, and follows the draft to 1825 in dated lines. Where the memorial was written, whether the count was made, which of its points Velasco took up, how silver came down from Potosí to the coast, and the thirty years between this Story and Potosí, 1573, have not been researched as a path, so none is offered as one. When a path is researched, it will appear here with its own Claims and Evidence.",
+            "claimIds": []
+          }
+        ]
+      ]
+    }
+  ],
+  "mainstreamAccountClaimId": "PT-C03",
+  "momentLinks": [
+    {
+      "momentId": "manila-1602",
+      "label": "Another moment: Manila, 1602",
+      "honestyLine": "A researched Connection joins Peru's silver and Manila for about 1590 to 1604. Silver from Peru went by sea to Acapulco for Chinese goods, and most of it was sent on to Manila. The letters of the time say Peru. That Potosí silver was in it is two historians' reading, Lane's and Bonialian's. Lane writes how much is uncertain. Bonialian estimates, with \"if that is the case\", that 30 to 50 per cent of the silver reaching China from 1580 to 1620 was Potosí's. No letter of the time that we have read says Potosí.",
+      "featured": true,
+      "researched": true,
+      "connectionId": "cn-silver-from-peru-reaches-manila-by-acapulco"
+    },
+    {
+      "momentId": "potosi",
+      "label": "Another moment: Potosí, 1573",
+      "honestyLine": "No route joins these two Stories: they are the same place, thirty years apart. The 1573 Story tells how the draft began under Viceroy Toledo, and why the mountain needed mercury. This Story is about a memorial on it in 1603. The years between are not told as a path in either.",
+      "researched": false
+    },
+    {
+      "momentId": "mexico-1602",
+      "label": "Another moment: Mexico City, 1602",
+      "honestyLine": "The viceroy who read the priest's memorial, Luis de Velasco, 'the Younger' in Lane, had been promoted to Lima from Mexico City in 1596. A New Spain viceroy named Luis de Velasco, 'II' in del Valle Pavón, asked the king in vain after 1609 to raise the limit on Peruvian silver sent to Acapulco. The pages give the same name, not the same man. No researched Connection joins the two Stories.",
+      "researched": false
+    },
+    {
+      "momentId": "seville-1603",
+      "label": "Another moment in 1603: Seville",
+      "honestyLine": "In the same year a cardinal in Seville answered the king about the trade from the other end. The priest compared his proposed grain market to those 'in Seville and populous cities of Spain'. No page joins the two letters, and no researched Connection joins the two Stories.",
+      "researched": false
+    }
+  ],
+  "editorialState": "draft",
+  "profile": {
+    "rulesVersion": "0.1-draft",
+    "mode": "draft-preview",
+    "statusLine": "Draft · not yet editorially reviewed. The counts below come from our working records; no historian has checked them yet. Rules version 0.1, draft.",
+    "warnings": [],
+    "components": [
+      {
+        "id": "diversity",
+        "name": "Source diversity",
+        "asks": "Do the Sources come in different forms and languages, from different places, and from people in different positions?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "3 primary documents and 1 scholarly book, in 2 languages as recorded",
+        "valueText": "3 primary documents and 1 scholarly book, in 2 languages as recorded",
+        "stateText": "No number yet · 2 of 4 kinds of information recorded",
+        "origin": "computed",
+        "counted": "Kinds of document: Scholarship (book chapter) 5, Scholarship (journal article) 3, Primary document — manuscript report 1, Primary document (a memorial) 1, Primary document (a report) 1, Primary treatise, in an early English translation (1604 spelling) 1, Scholarly book 1, Scholarship (an editor's introduction) 1, Scholarship (book) 1. Languages, as recorded: English 9, Spanish 6. Where each author stood: later scholarship 11, church 2, colonial elite 1.",
+        "notCounted": "We have not yet recorded where each Source was written, so that is not counted. Where each author stood is described in words on the Source's own card.",
+        "inputsRecorded": [
+          2,
+          4
+        ],
+        "verified": [
+          0,
+          15
+        ],
+        "completeness": "2 of the 4 kinds of detail are recorded for every Source; an editor has checked 0 of 15 Sources. A number appears only once the Story has been editorially reviewed and three of the four kinds of detail are recorded for every Source."
+      },
+      {
+        "id": "independence",
+        "name": "Source independence",
+        "asks": "How many of the Sources actually stand on their own, rather than drawing on one another?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "14 supporting Sources, in 0 separate groups once you trace who drew on whom; 14 not yet traceable",
+        "valueText": "14 supporting Sources, in 0 separate groups once you trace who drew on whom; 14 not yet traceable",
+        "stateText": "No number yet · 0 of 15 Sources traced",
+        "origin": "computed",
+        "counted": "116 supporting citations across 51 Claims, from 14 Sources. Who drew on whom is as our working records have it; no editor has checked it yet.",
+        "notCounted": "Cited only for background, so not counted: PT-S06.",
+        "inputsRecorded": [
+          0,
+          15
+        ],
+        "verified": [
+          0,
+          15
+        ],
+        "completeness": "We know what 0 of 15 Sources draw on; an editor has checked 0 of 15. A number appears only once the Story has been editorially reviewed and we know, and an editor has checked, what every supporting Source draws on.",
+        "independence": {
+          "groups": [],
+          "notPlaced": [
+            {
+              "sourceId": "PT-S01",
+              "text": "Not placed — 14 Sources. Kris Lane PT-S01: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "PT-S02",
+              "text": "Not placed — 14 Sources. Rossana Barragán PT-S02: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "PT-S03",
+              "text": "Not placed — 14 Sources. Jane E. Mangan PT-S03: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "PT-S04",
+              "text": "Not placed — 14 Sources. Linda Newson PT-S04: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "PT-S05",
+              "text": "Not placed — 14 Sources. Guillermina del Valle Pavón PT-S05: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "PT-S07",
+              "text": "Not placed — 14 Sources. Alonso Mesía Venegas PT-S07: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "PT-S08",
+              "text": "Not placed — 14 Sources. Descripción de la villa y minas de Potosí PT-S08: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "PT-S09",
+              "text": "Not placed — 14 Sources. Rubén Vargas Ugarte PT-S09: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "PT-S10",
+              "text": "Not placed — 14 Sources. Paula C. Zagalsky PT-S10: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "PT-S11",
+              "text": "Not placed — 14 Sources. Heidi V. Scott PT-S11: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "PT-S12",
+              "text": "Not placed — 14 Sources. Paula C. Zagalsky PT-S12: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "PT-S13",
+              "text": "Not placed — 14 Sources. Mariano Bonialian PT-S13: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "PT-S14",
+              "text": "Not placed — 14 Sources. Julio Aguilar PT-S14: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "PT-S15",
+              "text": "Not placed — 14 Sources. José de Acosta PT-S15: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            }
+          ],
+          "rows": [
+            {
+              "sourceId": "PT-S01",
+              "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (University of California Press, 2019): ch. 3, \"The Viceroy's Great Machine\", pp. 71–79 and 89–90; ch. 4, \"An Improbable Global City\", pp. 94–95 (all on the page image); notes, pp. 214–215 (ch. 3, nn. 8, 9, 11, 13–19, 21–23) and p. 216 (ch. 4, nn. 3–6)",
+              "group": "not placed",
+              "claimCount": 30,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "PT-S02",
+              "citation": "Rossana Barragán, \"Working Silver for the World: Mining Labor and Popular Economy in Colonial Potosí\", *Hispanic American Historical Review*, May 2017, 193–222 (pp. 200, 202, 203 on the page image; pp. 201, 204, 205 text layer)",
+              "group": "not placed",
+              "claimCount": 6,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "PT-S03",
+              "citation": "Jane E. Mangan, *Trading Roles: Gender, Ethnicity, and the Urban Economy in Colonial Potosí* (Duke University Press, 2005), ch. 1, \"The Largest Population and the Most Commerce\", pp. 40, 43 (on the page image)",
+              "group": "not placed",
+              "claimCount": 3,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "PT-S04",
+              "citation": "Linda Newson, \"The Demographic Impact of Colonization\", in *The Cambridge Economic History of Latin America*, vol. 1 (Cambridge University Press, 2006), ch. 5, p. 172 (on the page image)",
+              "group": "not placed",
+              "claimCount": 4,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "PT-S05",
+              "citation": "Guillermina del Valle Pavón, \"Los mercaderes de México y la transgresión de los límites al comercio pacífico en Nueva España, 1550–1620\", *Revista de Historia Económica* 23, S1 (2005), 213–240 (pp. 218, 219, 225, 227, 231–232, 234 on the page image). In Spanish.",
+              "group": "not placed",
+              "claimCount": 3,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "full text reviewed"
+            },
+            {
+              "sourceId": "PT-S07",
+              "citation": "Alonso Mesía Venegas, \"Memorial del P. Alfonso Mesía Venegas, sobre la Cédula del servicio personal de los indios\", 1603 (the editor's date; the copy printed is addressed to Rodrigo de Aguiar y Acuña and dated 1607 by the editor), in Rubén Vargas Ugarte, \"Pareceres jurídicos en asuntos de Indias (Conclusión)\", *Derecho* (PUCP) 12 (1952), pp. 10–31, and the Jesuit paper of 1610 printed in the same volume, pp. 39–43 (on the page image). DOI 10.18800/derechopucp.195201.001. CC BY 4.0 per Crossref. Also in the Lima book of 1951 (about pp. 112–113 for the headman, by the journal's 84-page gap); earlier printed, with many errors, in Lorente, *Relaciones de los Virreyes*, vol. 2; and, per Zagalsky, in Torres de Mendoza, ed., 1866, vol. 6, pp. 118–165.",
+              "group": "not placed",
+              "claimCount": 11,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "PT-S08",
+              "citation": "Descripción de la villa y minas de Potosí, año de 1603 (anonymous), in M. Jiménez de la Espada, ed., *Relaciones geográficas de Indias: Perú*, vol. 2 (Madrid, 1885), pp. 113–136 (pp. 121–124, 129–131, 134, 136 on the page image). A copy by Muñoz, made at Seville on 8 April 1784, which the editor calls \"bastante incorrecta\"; a second copy is collated in the notes.",
+              "group": "not placed",
+              "claimCount": 5,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "PT-S09",
+              "citation": "Rubén Vargas Ugarte, introduction to \"Pareceres jurídicos en asuntos de Indias\", *Derecho* (PUCP) 11 (1951), pp. 7, 23–24 (on the page image). DOI 10.18800/derechopucp.195101.001. CC BY 4.0 per Crossref.",
+              "group": "not placed",
+              "claimCount": 7,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "PT-S10",
+              "citation": "Paula C. Zagalsky, \"La mita de Potosí: una imposición colonial invariable en un contexto de múltiples transformaciones (siglos XVI-XVII; Charcas, virreinato del Perú)\", *Chungará* 46, no. 3 (2014), 375–395 (pp. 375, 378, 388, 389 on the page image). DOI 10.4067/s0717-73562014000300005.",
+              "group": "not placed",
+              "claimCount": 9,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "PT-S11",
+              "citation": "Heidi V. Scott, \"The Potosí Mita and the Geological Foundations of a Colonial Debate\", in Rossana Barragán and Paula C. Zagalsky, eds., *Potosí in the Global Silver Age (16th–19th Centuries)* (Leiden: Brill, 2023), p. 125 (on the page image). CC BY-NC-ND 4.0.",
+              "group": "not placed",
+              "claimCount": 1,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "PT-S12",
+              "citation": "Paula C. Zagalsky, \"Lords of Mines and Mills during the First Great Silver Boom of Potosí (1569–1610)\", same volume, pp. 299–300 (p. 299 on the page image; the table on p. 300 text layer)",
+              "group": "not placed",
+              "claimCount": 1,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "PT-S13",
+              "citation": "Mariano Bonialian, \"The Silver of Potosí, 1580–1630\", same volume, pp. 250, 259–260 (on the page image)",
+              "group": "not placed",
+              "claimCount": 4,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "PT-S14",
+              "citation": "Julio Aguilar, \"Water for the Monarchy of the World\", same volume, pp. 190–191 and note 60 (p. 190 on the page image; p. 191 text layer)",
+              "group": "not placed",
+              "claimCount": 1,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            },
+            {
+              "sourceId": "PT-S15",
+              "citation": "José de Acosta, *Historia natural y moral de las Indias* (Seville, 1590). English: *The Natural and Moral History of the Indies*, from Edward Grimston's 1604 translation, ed. Clements R. Markham (Hakluyt Society, London, 1880), vol. 1, Book 4, ch. 7, pp. 201–203.",
+              "group": "not placed",
+              "claimCount": 1,
+              "onConnection": false,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
+            }
+          ],
+          "byClaimSentence": "0 of the 51 Claims rest on a single group; 0 on two; 0 on three; for 51 we cannot tell (PT-C01, PT-C02, PT-C03, PT-C04, PT-C05, PT-C06, PT-C07, PT-C08, PT-C09, PT-C10, PT-C11, PT-C12, PT-C13, PT-C14, PT-C15, PT-C16, PT-C17, PT-C18, PT-C19, PT-C20, PT-C21, PT-C22, PT-C23, PT-C24, PT-C25, PT-C26, PT-C27, PT-C28, PT-C29, PT-C30, PT-C31, PT-C32, PT-C33, PT-C34, PT-C35, PT-C36, PT-C37, PT-C39, PT-C40, PT-C41, PT-C42, PT-C43, PT-C44, PT-C45, PT-C46, PT-C47, PT-C48, PT-R1, PT-R4, PT-R5, PT-R6). 116 citations are not 116 confirmations. And independent does not mean reliable: this check counts how many Sources stand on their own, not how good any one of them is."
+        }
+      },
+      {
+        "id": "coverage",
+        "name": "Perspective coverage",
+        "asks": "Of the viewpoints this Story needs, how many have evidence we can actually use?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "An editor has not yet listed which viewpoints this Story needs",
+        "valueText": "An editor has not yet listed which viewpoints this Story needs",
+        "stateText": "No number yet · 0 of 2 things in place",
+        "origin": "computed",
+        "counted": "Nothing yet. Until an editor lists the viewpoints this Story needs, there is nothing to measure against.",
+        "notCounted": "The standpoints we do have among the supporting Sources: church, later scholarship.",
+        "inputsRecorded": [
+          0,
+          2
+        ],
+        "verified": [
+          0,
+          15
+        ],
+        "completeness": "0 of the 2 things this check needs are in place; an editor has checked 0 of 15 Sources. A number appears only once the Story has been editorially reviewed and an editor has listed the viewpoints this Story needs and every supporting Source has a standpoint recorded."
+      },
+      {
+        "id": "agreement",
+        "name": "Scholarly agreement",
+        "asks": "Do the historians who have studied this agree with one another?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "Not assessed",
+        "valueText": "Not assessed",
+        "stateText": "0 of 2 recorded",
+        "origin": "computed",
+        "counted": "We have not yet recorded what different historians make of this Story. The one mainstream account (`PT-C03`) does not yet say which field it comes from or when it was made. Agreement among historians is not proof. It shows where the field stands today, and fields move.",
+        "notCounted": "We have not yet recorded which historians accept the mainstream account.",
+        "inputsRecorded": [
+          0,
+          2
+        ],
+        "completeness": "0 of 2 recorded."
+      },
+      {
+        "id": "uncertainty",
+        "name": "Historical uncertainty",
+        "asks": "How sure are we about the key dates and places, how things worked, and who was involved?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "Medium uncertainty about the dates and places only; nothing else graded yet",
+        "valueText": "Medium uncertainty about the dates and places only; nothing else graded yet",
+        "stateText": "1 of 3 recorded",
+        "origin": "computed",
+        "counted": "How precisely the 51 Claims this Story cites are dated: to the year: 32; roughly: 15; to the century: 4; not tied to a date: 0; disputed or unknown: 0. The Event itself is dated 1603 · year.",
+        "notCounted": "Nobody has yet assessed how things worked or who was involved.",
+        "inputsRecorded": [
+          1,
+          3
+        ],
+        "completeness": "1 of 3 recorded."
+      },
+      {
+        "id": "controversy",
+        "name": "Controversy",
+        "asks": "Is this account still being argued over, and does the argument change anything?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "Not assessed",
+        "valueText": "Not assessed",
+        "stateText": "0 of 1 recorded",
+        "origin": "computed",
+        "counted": "Nobody has yet recorded whether this account is argued over. \"Not assessed\" does not mean \"low\".",
+        "notCounted": "No editor has yet assessed how actively it is disputed.",
+        "inputsRecorded": [
+          0,
+          1
+        ],
+        "completeness": "0 of 1 recorded."
+      },
+      {
+        "id": "missing",
+        "name": "Missing Voices",
+        "asks": "Who was involved or affected, but barely shows up in the evidence?",
+        "lastReview": "Not yet editorially reviewed",
+        "reading": "5 voices listed · we are still looking",
+        "valueText": "5 voices listed · we are still looking",
+        "stateText": "editor's list",
+        "origin": "editorial",
+        "counted": "Each voice below says why it is missing and which Claims it bears on.",
+        "notCounted": "A voice is listed only once we can say why it is missing and which Claim it bears on. Names we have not verified stay with the editor.",
+        "inputsRecorded": [
+          5,
+          5
+        ],
+        "completeness": "5 of 5 recorded.",
+        "voices": [
+          {
+            "voice": "Men drafted for the *mita*, in their own words",
+            "reason": "Not identified in this documented search",
+            "basisClaimIds": [
+              "PT-C48",
+              "PT-C22",
+              "PT-C13"
+            ]
+          },
+          {
+            "voice": "Women and children at work in the mills and on the waste heaps",
+            "reason": "Not identified in this documented search",
+            "basisClaimIds": [
+              "PT-C37"
+            ]
+          },
+          {
+            "voice": "Enslaved Africans at Potosí",
+            "reason": "Not identified in this documented search",
+            "basisClaimIds": [
+              "PT-C09",
+              "PT-C21"
+            ]
+          },
+          {
+            "voice": "Velasco, in reply to the priest",
+            "reason": "Search not yet complete",
+            "basisClaimIds": [
+              "PT-C16",
+              "PT-C43"
+            ]
+          },
+          {
+            "voice": "Andean headmen other than the one of 1601, in their own papers (Colque Guarache in 1576, the Chucuito headman in 1617)",
+            "reason": "Search not yet complete",
+            "basisClaimIds": [
+              "PT-C21",
+              "PT-C29",
+              "PT-C45"
+            ]
+          }
+        ],
+        "closing": "A voice listed here is missing from the records we have gathered. Absence from the record is not absence from history."
+      }
+    ],
+    "compactLine": [
+      {
+        "kind": "missing-voices",
+        "text": "Some voices missing",
+        "strong": true
+      },
+      {
+        "kind": "not-scored",
+        "text": "No number yet",
+        "strong": false
+      }
+    ]
+  }
+}

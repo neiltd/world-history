@@ -606,6 +606,12 @@
       "honestyLine": "Where the fleets came from, by way of Veracruz, New Spain's main seaport, and where the raw silk went on to. That Story is the archbishop's letter of October 1603, which this one also reports.",
       "researched": true,
       "connectionId": "cn-the-fleets-of-seville-and-the-silk-of-china"
+    },
+    {
+      "momentId": "potosi-1603",
+      "label": "Another moment: Potosí, 1603",
+      "honestyLine": "The place the silver came from, and a priest's memorial of 1603 on the labour that dug it. The viceroy who read it, Luis de Velasco, had been promoted to Lima from Mexico City in 1596. No researched Connection joins the two Stories.",
+      "researched": false
     }
   ],
   "editorialState": "draft",

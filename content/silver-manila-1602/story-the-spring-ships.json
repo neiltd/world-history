@@ -533,7 +533,14 @@
     {
       "momentId": "potosi",
       "label": "Another moment: Potosí, 1573",
-      "honestyLine": "A researched Connection joins Peru's silver and Manila for about 1590 to 1604, some twenty years after the Potosí Story. Silver from Peru went by sea to Acapulco for Chinese goods, and most of it was sent on to Manila. The letters of the time say Peru. That Potosí silver was in it is one historian's reading, Kris Lane's, and he writes that how much is uncertain.",
+      "honestyLine": "A researched Connection joins Peru's silver and Manila for about 1590 to 1604, some twenty years after the Potosí Story. Silver from Peru went by sea to Acapulco for Chinese goods, and most of it was sent on to Manila. The letters of the time say Peru. That Potosí silver was in it is two historians' reading, Lane's and Bonialian's. Lane writes that how much is uncertain; Bonialian gives a hedged estimate.",
+      "researched": true,
+      "connectionId": "cn-silver-from-peru-reaches-manila-by-acapulco"
+    },
+    {
+      "momentId": "potosi-1603",
+      "label": "Another moment: Potosí, 1603",
+      "honestyLine": "The same Connection from the other end. In 1603 a priest wrote to the viceroy of Peru about the draft that dug Potosí's silver. That Potosí silver was on the ships is two historians' reading, Lane's and Bonialian's. Lane writes how much is uncertain.",
       "researched": true,
       "connectionId": "cn-silver-from-peru-reaches-manila-by-acapulco"
     },
@@ -591,7 +598,7 @@
         "valueText": "4 primary documents and 0 scholarly books, in 2 languages as recorded",
         "stateText": "No number yet · 2 of 4 kinds of information recorded",
         "origin": "computed",
-        "counted": "Kinds of document: Scholarship (journal article) 7, Scholarship (book chapter) 6, Primary document, letter 2, Institutional record (city council minutes), printed edition 1, Primary document, court record, English translation by a named translator 1, Primary document, printed memorial 1, Primary letters, in a nineteenth-century printed collection 1, Primary narrative, English translation 1. Languages, as recorded: English 17, Spanish 3. Where each author stood: later scholarship 13, colonial state 5, colonial elite 1.",
+        "counted": "Kinds of document: Scholarship (book chapter) 7, Scholarship (journal article) 7, Primary document, letter 2, Institutional record (city council minutes), printed edition 1, Primary document, court record, English translation by a named translator 1, Primary document, printed memorial 1, Primary letters, in a nineteenth-century printed collection 1, Primary narrative, English translation 1. Languages, as recorded: English 18, Spanish 3. Where each author stood: later scholarship 14, colonial state 5, colonial elite 1.",
         "notCounted": "We have not yet recorded where each Source was written, so that is not counted. Where each author stood is described in words on the Source's own card.",
         "inputsRecorded": [
           2,
@@ -599,30 +606,30 @@
         ],
         "verified": [
           0,
-          20
+          21
         ],
-        "completeness": "2 of the 4 kinds of detail are recorded for every Source; an editor has checked 0 of 20 Sources. A number appears only once the Story has been editorially reviewed and three of the four kinds of detail are recorded for every Source."
+        "completeness": "2 of the 4 kinds of detail are recorded for every Source; an editor has checked 0 of 21 Sources. A number appears only once the Story has been editorially reviewed and three of the four kinds of detail are recorded for every Source."
       },
       {
         "id": "independence",
         "name": "Source independence",
         "asks": "How many of the Sources actually stand on their own, rather than drawing on one another?",
         "lastReview": "Not yet editorially reviewed",
-        "reading": "18 supporting Sources, in 6 separate groups once you trace who drew on whom; 7 not yet traceable",
-        "valueText": "18 supporting Sources, in 6 separate groups once you trace who drew on whom; 7 not yet traceable",
-        "stateText": "No number yet · 12 of 20 Sources traced",
+        "reading": "19 supporting Sources, in 6 separate groups once you trace who drew on whom; 8 not yet traceable",
+        "valueText": "19 supporting Sources, in 6 separate groups once you trace who drew on whom; 8 not yet traceable",
+        "stateText": "No number yet · 12 of 21 Sources traced",
         "origin": "computed",
-        "counted": "62 supporting citations across 36 Claims and the Connection, from 18 Sources. Who drew on whom is as our working records have it; no editor has checked it yet.",
+        "counted": "64 supporting citations across 36 Claims and the Connection, from 19 Sources. Who drew on whom is as our working records have it; no editor has checked it yet.",
         "notCounted": "Cited only for background, so not counted: SR08, SR20.",
         "inputsRecorded": [
           12,
-          20
+          21
         ],
         "verified": [
           0,
-          20
+          21
         ],
-        "completeness": "We know what 12 of 20 Sources draw on; an editor has checked 0 of 20. A number appears only once the Story has been editorially reviewed and we know, and an editor has checked, what every supporting Source draws on.",
+        "completeness": "We know what 12 of 21 Sources draw on; an editor has checked 0 of 21. A number appears only once the Story has been editorially reviewed and we know, and an editor has checked, what every supporting Source draws on.",
         "independence": {
           "groups": [
             {
@@ -676,31 +683,35 @@
           "notPlaced": [
             {
               "sourceId": "SR10",
-              "text": "Not placed — 7 Sources. Kris Lane SR10: we do not yet know what it draws on. It joins no group and is not counted as independent."
+              "text": "Not placed — 8 Sources. Kris Lane SR10: we do not yet know what it draws on. It joins no group and is not counted as independent."
             },
             {
               "sourceId": "SR13",
-              "text": "Not placed — 7 Sources. Katharine Bjork SR13: we do not yet know what it draws on. It joins no group and is not counted as independent."
+              "text": "Not placed — 8 Sources. Katharine Bjork SR13: we do not yet know what it draws on. It joins no group and is not counted as independent."
             },
             {
               "sourceId": "SR14",
-              "text": "Not placed — 7 Sources. José Luis Gasch-Tomás SR14: we do not yet know what it draws on. It joins no group and is not counted as independent."
+              "text": "Not placed — 8 Sources. José Luis Gasch-Tomás SR14: we do not yet know what it draws on. It joins no group and is not counted as independent."
             },
             {
               "sourceId": "SR16",
-              "text": "Not placed — 7 Sources. Woodrow Borah SR16: we do not yet know what it draws on. It joins no group and is not counted as independent."
+              "text": "Not placed — 8 Sources. Woodrow Borah SR16: we do not yet know what it draws on. It joins no group and is not counted as independent."
             },
             {
               "sourceId": "SR17",
-              "text": "Not placed — 7 Sources. Guillermina del Valle Pavón SR17: we do not yet know what it draws on. It joins no group and is not counted as independent."
+              "text": "Not placed — 8 Sources. Guillermina del Valle Pavón SR17: we do not yet know what it draws on. It joins no group and is not counted as independent."
             },
             {
               "sourceId": "SR18",
-              "text": "Not placed — 7 Sources. Kris Lane SR18: we do not yet know what it draws on. It joins no group and is not counted as independent."
+              "text": "Not placed — 8 Sources. Kris Lane SR18: we do not yet know what it draws on. It joins no group and is not counted as independent."
             },
             {
               "sourceId": "SR19",
-              "text": "Not placed — 7 Sources. Philip III to the Cardinal-Archbishop of Seville SR19: we do not yet know what it draws on. It joins no group and is not counted as independent."
+              "text": "Not placed — 8 Sources. Philip III to the Cardinal-Archbishop of Seville SR19: we do not yet know what it draws on. It joins no group and is not counted as independent."
+            },
+            {
+              "sourceId": "SR21",
+              "text": "Not placed — 8 Sources. Mariano Bonialian SR21: we do not yet know what it draws on. It joins no group and is not counted as independent."
             }
           ],
           "rows": [
@@ -865,9 +876,18 @@
               "onConnection": false,
               "subjectOnly": false,
               "accessLevel": "full text reviewed"
+            },
+            {
+              "sourceId": "SR21",
+              "citation": "Mariano Bonialian, \"The Silver of Potosí, 1580–1630\", same volume, pp. 250, 259–260 (on the page image)",
+              "group": "not placed",
+              "claimCount": 1,
+              "onConnection": true,
+              "subjectOnly": false,
+              "accessLevel": "excerpt reviewed"
             }
           ],
-          "byClaimSentence": "26 of the 36 Claims rest on a single group; 2 on two; 0 on three; for 8 we cannot tell (MR-C09, MR-C11, MR-C12, MR-C17, MR-C34, MR-C35, MR-C36, MR-C39). Sixty-two citations are not sixty-two confirmations. And independent does not mean reliable: this check counts how many Sources stand on their own, not how good any one of them is."
+          "byClaimSentence": "26 of the 36 Claims rest on a single group; 2 on two; 0 on three; for 8 we cannot tell (MR-C09, MR-C11, MR-C12, MR-C17, MR-C34, MR-C35, MR-C36, MR-C39). Sixty-four citations are not sixty-four confirmations. And independent does not mean reliable: this check counts how many Sources stand on their own, not how good any one of them is."
         }
       },
       {
@@ -887,9 +907,9 @@
         ],
         "verified": [
           0,
-          20
+          21
         ],
-        "completeness": "0 of the 2 things this check needs are in place; an editor has checked 0 of 20 Sources. A number appears only once the Story has been editorially reviewed and an editor has listed the viewpoints this Story needs and every supporting Source has a standpoint recorded."
+        "completeness": "0 of the 2 things this check needs are in place; an editor has checked 0 of 21 Sources. A number appears only once the Story has been editorially reviewed and an editor has listed the viewpoints this Story needs and every supporting Source has a standpoint recorded."
       },
       {
         "id": "agreement",

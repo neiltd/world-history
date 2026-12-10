@@ -461,6 +461,25 @@
         "recorded": false
       },
       "editorialState": "draft"
+    },
+    {
+      "id": "SR21",
+      "record": "Mariano Bonialian, \"The Silver of Potosí, 1580–1630\", same volume, pp. 250, 259–260 (on the page image)",
+      "form": "Scholarship (book chapter)",
+      "language": "English",
+      "accessLevel": "excerpt reviewed",
+      "locator": "EDITORIAL-TODO",
+      "perspective": "Argues for Potosí silver on the Pacific ships; hedges. A figure of his comes from Borah.",
+      "position": {
+        "proximity": "Appeared in 2023",
+        "category": "later scholarship"
+      },
+      "lineage": {
+        "isRoot": false,
+        "lineageIds": [],
+        "recorded": false
+      },
+      "editorialState": "draft"
     }
   ]
 }

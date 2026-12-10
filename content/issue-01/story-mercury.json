@@ -196,7 +196,7 @@
       "paragraphs": [
         [
           {
-            "text": "**Not yet researched.** This Story has one Connection of its own, from Huancavelica. What came before it, what followed it here, and what was happening elsewhere in 1573 have not been researched, so none is offered as a researched path. A later Story, Manila 1602, has a Connection from Peru's silver to Manila; it is listed below with its own honesty line. The other Places on the map are in view to locate this Story, not to begin another. When a path is researched, it will appear here with its own Claims and Evidence.",
+            "text": "**Not yet researched.** This Story has one Connection of its own, from Huancavelica. What came before it, and what was happening elsewhere in 1573, have not been researched, so none is offered as a researched path. What followed it here is told for one later year only. Potosí, 1603, is a Story about a priest's memorial on the labour draft that began here in 1573. It is listed below, and no route joins the two. A later Story, Manila 1602, has a Connection from Peru's silver to Manila; it is listed below with its own honesty line. The other Places on the map are in view to locate this Story, not to begin another. When a path is researched, it will appear here with its own Claims and Evidence.",
             "claimIds": []
           }
         ]
@@ -277,7 +277,7 @@
     {
       "momentId": "manila-1602",
       "label": "Another moment: Manila, 1602",
-      "honestyLine": "A researched Connection joins Peru's silver and Manila for about 1590 to 1604, some twenty years after the Potosí Story. Silver from Peru went by sea to Acapulco for Chinese goods, and most of it was sent on to Manila. The letters of the time say Peru. That Potosí silver was in it is one historian's reading, Kris Lane's, and he writes that how much is uncertain.",
+      "honestyLine": "A researched Connection joins Peru's silver and Manila for about 1590 to 1604, some twenty years after the Potosí Story. Silver from Peru went by sea to Acapulco for Chinese goods, and most of it was sent on to Manila. The letters of the time say Peru. That Potosí silver was in it is two historians' reading, Lane's and Bonialian's. Lane writes that how much is uncertain; Bonialian gives a hedged estimate.",
       "researched": true,
       "connectionId": "cn-silver-from-peru-reaches-manila-by-acapulco"
     },
@@ -285,6 +285,12 @@
       "momentId": "macao-1590",
       "label": "Another moment: Macao, 1590",
       "honestyLine": "No researched Connection joins these two Stories. They are about two different sources of silver: Potosí's mines and Japan's.",
+      "researched": false
+    },
+    {
+      "momentId": "potosi-1603",
+      "label": "Another moment: Potosí, 1603",
+      "honestyLine": "No route joins these two Stories: they are the same place, thirty years apart. The labour draft that began here in 1573 is the subject of a priest's memorial of 1603. It was written about a royal order of 1601 that forbade sending Indians to the mines. The Potosí 1603 Story tells that. This one says nothing of the years between.",
       "researched": false
     }
   ],

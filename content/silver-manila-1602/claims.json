@@ -1650,17 +1650,17 @@
       "id": "MR-C35",
       "claimClass": "Mainstream interpretation",
       "sensitive": false,
-      "wording": "The letters of the time say Peru. Two historians name Potosí as the mine behind Peru's silver and as a market for the goods. Woodrow Borah (1954) writes that Peru was short of goods \"in the very years that the silver output at Potosí was reaching previously unheard-of sums\", and that the Philippine trade met a demand in Lima and Potosí that neither Spain nor Mexico could. Guillermina del Valle Pavón (2005) writes that Lima and Potosí produced three or four times as much silver as New Spain, and that this made Acapulco the place where goods from Asia passed on to Peru. One historian goes further. Kris Lane (2019) writes that Lima's merchants sent \"feeder ships\" with Potosí silver to supply the ships for Manila. That is his reading; he adds that how much Potosí silver reached Asia this way remains uncertain.",
+      "wording": "The letters of the time say Peru. Two historians name Potosí as the mine behind Peru's silver and as a market for the goods. Woodrow Borah (1954) writes that Peru was short of goods \"in the very years that the silver output at Potosí was reaching previously unheard-of sums\", and that the Philippine trade met a demand in Lima and Potosí that neither Spain nor Mexico could. Guillermina del Valle Pavón (2005) writes that Lima and Potosí produced three or four times as much silver as New Spain, and that this made Acapulco the place where goods from Asia passed on to Peru. Two others go further. Kris Lane (2019) writes that Lima's merchants sent \"feeder ships\" with Potosí silver to supply the ships for Manila. That is his reading; he adds that how much Potosí silver reached Asia this way remains uncertain. Mariano Bonialian (2023) writes that Peruvian merchants took Potosí silver to the Philippines. He estimates that 1 to 1.5 million Potosí pesos a year might have reached them and, \"if that is the case\", that 30 to 50 per cent of the silver that flowed to China from 1580 to 1620 was from Cerro Rico.",
       "temporal": {
         "precision": "approximate",
         "label": "late 16th century · approximate"
       },
-      "notes": "Quote: \"Peru was short of manufactures and luxury goods in the very years that the silver output at Potosí was reaching previously unheard-of sums.\" (Borah, p. 117); \"Neither the galleons from Spain nor shipments of Mexican manufactures were able to meet the demands of the markets in Lima and Potosí.\" (Borah, p. 117); \"Lima y Potosí, donde la producción de plata era tres o cuatro veces superior a la novohispana\" (del Valle Pavón, p. 218); \"Esta circunstancia transformó el puerto de Acapulco en el sitio de tránsito de bienes orientales a Perú.\" (del Valle Pavón, p. 218); \"Lima's merchants began sending feeder ships to supply the transpacific galleons with Potosí silver in exchange for silk and other fine Asian goods.\" (Lane, p. 90); \"we remain uncertain as to how much Potosí silver reached Asia via this route\" (Lane, p. 89)\nCheck: Image",
+      "notes": "Quote: \"Peru was short of manufactures and luxury goods in the very years that the silver output at Potosí was reaching previously unheard-of sums.\" (Borah, p. 117); \"Neither the galleons from Spain nor shipments of Mexican manufactures were able to meet the demands of the markets in Lima and Potosí.\" (Borah, p. 117); \"Lima y Potosí, donde la producción de plata era tres o cuatro veces superior a la novohispana\" (del Valle Pavón, p. 218); \"Esta circunstancia transformó el puerto de Acapulco en el sitio de tránsito de bienes orientales a Perú.\" (del Valle Pavón, p. 218); \"Lima's merchants began sending feeder ships to supply the transpacific galleons with Potosí silver in exchange for silk and other fine Asian goods.\" (Lane, p. 90); \"we remain uncertain as to how much Potosí silver reached Asia via this route\" (Lane, p. 89); \"It is difficult to discern what percentage\" (Bonialian, p. 260); \"an average of 1 to 1.5 million Potosinean pesos per year might have reached the Philippine pancada\" (Bonialian, p. 260); \"30% to 50% of the silver that flowed to China was from Cerro Rico\" (Bonialian, p. 260)\nCheck: Image",
       "confidence": {
         "level": "medium",
-        "rationale": "medium: an explanation, not a record. That Potosí silver was on the ships rests on Lane alone, and his notes 40 and 41 have not been read. Borah and del Valle Pavón name Potosí as the mine and the market only."
+        "rationale": "medium: an explanation, not a record. That Potosí silver was on the ships rests on Lane and Bonialian, and Lane's notes 40 and 41 have not been read. Borah and del Valle Pavón name Potosí as the mine and the market only."
       },
-      "independenceNote": "3 Sources cited; lineage as recorded: Borah; del Valle Pavón; Lane.",
+      "independenceNote": "4 Sources cited; lineage as recorded: Borah; del Valle Pavón; Lane; Bonialian.",
       "editorialState": "draft",
       "spatial": {
         "precision": "settlement",
@@ -1716,6 +1716,18 @@
               "text": "p. 89"
             },
             "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (Oakland: University of California Press, 2019), ch. 3, \"The Viceroy's Great Machine\", read pp. 89–90.",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "SR21",
+            "stance": "supports",
+            "locator": {
+              "status": "verified",
+              "text": "pp. 259 to 260"
+            },
+            "citation": "Mariano Bonialian, \"The Silver of Potosí, 1580–1630\", same volume, pp. 250, 259–260 (on the page image)",
             "form": "Scholarship (book chapter)",
             "language": "English",
             "accessLevel": "excerpt reviewed"

@@ -650,6 +650,12 @@
       "label": "Another moment: Singapore Strait, 1603",
       "honestyLine": "The same year, far to the east. There a Dutch fleet took a Portuguese ship from Macao; here Seville's merchants argued over the silk of China. No researched Connection joins the two Stories, and no Source we have read joins them.",
       "researched": false
+    },
+    {
+      "momentId": "potosi-1603",
+      "label": "Another moment in 1603: Potosí",
+      "honestyLine": "The same year, at the source of the silver. A priest wrote to the viceroy of Peru about the draft that dug it. No page joins the two letters, and no researched Connection joins the two Stories.",
+      "researched": false
     }
   ],
   "editorialState": "draft",

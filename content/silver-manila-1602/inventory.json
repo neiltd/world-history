@@ -507,12 +507,12 @@
         "label": "c. 1590–1604 · approximate"
       },
       "spatial": {
-        "originText": "Potosí · settlement precision · the letters of the time say Peru; that Potosí silver was in it is one historian's reading, Kris Lane's",
+        "originText": "Potosí · settlement precision · the letters of the time say Peru; that Potosí silver was in it is two historians' reading, Lane's and Bonialian's",
         "targetText": "Manila · settlement precision · by way of Acapulco",
-        "routeStatement": "In the 1590s merchants from Peru took silver by sea to Acapulco and bought the Chinese goods landed there by the ships from Manila. The viceroy of Peru reported that a dozen ships sailed for Mexico in 1593 and early 1594 and left Peru bare of silver. Two or three million pesos a year went out this way, historians write, and most of it was sent on to the Philippines. In June 1582 the crown forbade ships to sail between Peru and the Philippines, and the sale of Philippine goods in Peru. The limits on ships between Peru and New Spain came later, from 1604. Before that, one ship from the Philippines is known to have reached Peru, in 1582, with goods. No Source of the time that we have read names Potosí silver on a ship. One historian, Kris Lane, writes that it was there, and that how much is uncertain. No Source we have read says how the silver came down from Potosí to the coast."
+        "routeStatement": "In the 1590s merchants from Peru took silver by sea to Acapulco and bought the Chinese goods landed there by the ships from Manila. The viceroy of Peru reported that a dozen ships sailed for Mexico in 1593 and early 1594 and left Peru bare of silver. Two or three million pesos a year went out this way, historians write, and most of it was sent on to the Philippines. In June 1582 the crown forbade ships to sail between Peru and the Philippines, and the sale of Philippine goods in Peru. The limits on ships between Peru and New Spain came later, from 1604. Before that, one ship from the Philippines is known to have reached Peru, in 1582, with goods. No Source of the time that we have read names Potosí silver on a ship. Two historians, Kris Lane and Mariano Bonialian, write that it was there. Lane writes that how much is uncertain; Bonialian gives a hedged estimate. No Source we have read says how the silver came down from Potosí to the coast."
       },
       "interpretationClass": "Mainstream interpretation",
-      "scholarlyStanding": "Woodrow Borah (1954), Guillermina del Valle Pavón (2005) and Kris Lane (2019) all describe silver from Peru going to Acapulco for Chinese goods and on to Manila. That Potosí silver was on the ships is Lane's reading alone. Borah and del Valle Pavón name Potosí as the mine behind Peru's wealth and as a market for the goods. Del Valle Pavón cites Borah, so these are not two separate readings. Lane writes that how much Potosí silver reached Asia this way remains uncertain.",
+      "scholarlyStanding": "Woodrow Borah (1954), Guillermina del Valle Pavón (2005) and Kris Lane (2019) all describe silver from Peru going to Acapulco for Chinese goods and on to Manila. That Potosí silver was on the ships is the reading of two historians, Lane (2019) and Bonialian (2023). Borah and del Valle Pavón name Potosí as the mine behind Peru's wealth and as a market for the goods. Del Valle Pavón cites Borah, so these are not two separate readings. Lane writes that how much Potosí silver reached Asia this way remains uncertain; Bonialian gives a hedged estimate, 30 to 50 per cent of the silver reaching China from 1580 to 1620.",
       "mechanismClaimIds": [
         "MR-C35",
         "MR-C17",
@@ -527,6 +527,7 @@
         "SR16",
         "SR17",
         "SR18",
+        "SR21",
         "SR01",
         "SR03"
       ],
@@ -588,13 +589,13 @@
           ]
         },
         {
-          "text": "Kris Lane (2019) writes that Potosí silver went on these ships, and that how much reached Asia is uncertain. That is his reading. No letter of the time that we have read says Potosí.",
+          "text": "Kris Lane (2019) and Mariano Bonialian (2023) write that Potosí silver went on these ships. Lane writes that how much reached Asia is uncertain; Bonialian gives a hedged estimate. That is their reading. No letter of the time that we have read says Potosí.",
           "claimIds": [
             "MR-C35"
           ]
         },
         {
-          "text": "This is how silver from Peru came to be spent at Manila. The Claims it rests on are listed beneath it. The letters of the time say Peru; that some of it was Potosí's is Lane's reading.",
+          "text": "This is how silver from Peru came to be spent at Manila. The Claims it rests on are listed beneath it. The letters of the time say Peru; that some of it was Potosí's is two historians' reading, Lane's and Bonialian's.",
           "claimIds": []
         }
       ],
@@ -626,7 +627,7 @@
           ]
         }
       ],
-      "evidenceIndependenceNote": "No eyewitness of the whole route. The viceroy of Peru's report reaches us through two historians, and the second cites the first. The king repeats his viceroys' letters. Morga and Fernández de Castro wrote at Manila and say \"Peru\", not Potosí. Lane names Potosí; we have not read the notes he rests on. No Andean Source, no merchant's account book and no ship's register is among them. The miners and mill workers of Potosí are in none of them.",
+      "evidenceIndependenceNote": "No eyewitness of the whole route. The viceroy of Peru's report reaches us through two historians, and the second cites the first. The king repeats his viceroys' letters. Morga and Fernández de Castro wrote at Manila and say \"Peru\", not Potosí. Lane and Bonialian name Potosí; we have not read the notes Lane rests on, and one figure in Bonialian's chapter comes from Borah, which we do not use. No Andean Source, no merchant's account book and no ship's register is among them. The miners and mill workers of Potosí are in none of them.",
       "reverseDisclosure": {
         "summary": "What about the other direction?",
         "body": "Chinese goods went the other way, from Acapulco to Peru and up to Potosí's shops. That leg has a Claim here but is a different Connection, not researched."
@@ -664,6 +665,17 @@
               "status": "pending"
             },
             "citation": "Kris Lane, *Potosí: The Silver City That Changed the World* (Oakland: University of California Press, 2019), ch. 3, \"The Viceroy's Great Machine\", read pp. 89–90.",
+            "form": "Scholarship (book chapter)",
+            "language": "English",
+            "accessLevel": "excerpt reviewed"
+          },
+          {
+            "sourceId": "SR21",
+            "stance": "supports",
+            "locator": {
+              "status": "pending"
+            },
+            "citation": "Mariano Bonialian, \"The Silver of Potosí, 1580–1630\", same volume, pp. 250, 259–260 (on the page image)",
             "form": "Scholarship (book chapter)",
             "language": "English",
             "accessLevel": "excerpt reviewed"
@@ -1079,6 +1091,10 @@
         "name": "Seville, 1603",
         "action": "Go to this moment."
       },
+      "potosi-1603": {
+        "name": "Potosí, 1603",
+        "action": "Go to this moment."
+      },
       "hirado-1613": {
         "name": "Hirado, 1613",
         "action": "Go to this moment."
@@ -1185,7 +1201,7 @@
       "MS-7": "The selected Event and its connected Place are outside the current view. Reset the view to show all four markers.",
       "MS-8": "Loading Manila, 1602.",
       "MS-9": "The basemap could not be loaded. The marker and the list beneath the map are still available.",
-      "MS-10": "The world. Three 1602 moments: Manila, Mexico City and Haicheng. Mexico City has its own ring. Haicheng, home port of the ships that came to Manila, lies too close to Manila to be drawn apart, so the two share one ring; choose it to see both. Researched legs are drawn: Fujian to Manila and back, and Manila to Haicheng (two Connections drawn as one line); Peru by sea to Acapulco and west to Manila; Manila by sea to Acapulco and by road to Mexico City; and Seville to Veracruz and home by Havana. Sea legs are approximate. A dotted tie to Potosí is one historian's reading. Select a moment to go to it, or choose Haicheng, 1602 from the index.",
+      "MS-10": "The world. Three 1602 moments: Manila, Mexico City and Haicheng. Mexico City has its own ring. Haicheng, home port of the ships that came to Manila, lies too close to Manila to be drawn apart, so the two share one ring; choose it to see both. Researched legs are drawn: Fujian to Manila and back, and Manila to Haicheng (two Connections drawn as one line); Peru by sea to Acapulco and west to Manila; Manila by sea to Acapulco and by road to Mexico City; and Seville to Veracruz and home by Havana. Sea legs are approximate. A dotted tie to Potosí is two historians' reading. Select a moment to go to it, or choose Haicheng, 1602 from the index.",
       "MS-11": "East and Southeast Asia. The 1602 view is two points at this scale: Manila, and Haicheng in Fujian, which a historian names as the home port of the ships. Zoom in or reset the view to see Manila's marker.",
       "MS-12": "Luzon and the South China Sea. The 1602 view is one point at Manila at this scale. Zoom in or reset the view to see its marker."
     },
@@ -1289,7 +1305,7 @@
       "id": "wwdk-1602-potosi",
       "segments": [
         {
-          "text": "No Source of the time that we have read names Potosí silver on a ship at Acapulco. They say Peru. One historian, Kris Lane, writes that Potosí silver was there, and that how much is uncertain.",
+          "text": "No Source of the time that we have read names Potosí silver on a ship at Acapulco. They say Peru. Two historians, Kris Lane and Mariano Bonialian, write that Potosí silver was there. Lane writes that how much is uncertain; Bonialian gives a hedged estimate.",
           "claimIds": [
             "MR-C35"
           ]
